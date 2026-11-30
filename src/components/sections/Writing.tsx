@@ -38,16 +38,9 @@ export function Writing() {
       <div className="writing-grid">
         {articles.map(article => (
           <article key={article.id} className="article-card">
-            <a href={article.url} target="_blank" rel="noopener noreferrer" className="article-thumb" aria-hidden="true" tabIndex={-1}>
-              <img
-                src={article.thumbnail}
-                alt={article.thumbnailAlt}
-                loading="lazy"
-                onError={e => {
-                  const img = e.currentTarget;
-                  if (!img.src.endsWith(article.fallbackThumbnail)) img.src = article.fallbackThumbnail;
-                }}
-              />
+            <a href={article.diagramFull} target="_blank" rel="noopener noreferrer" className="article-thumb" aria-label={`Open full-size diagram: ${article.title}`}>
+              <img src={article.thumbnail} alt={article.thumbnailAlt} loading="lazy" decoding="async" width={1600} height={900} />
+              <span className="article-thumb-hint mono"><i className="fa-solid fa-up-right-and-down-left-from-center"></i> Full diagram</span>
             </a>
             <div className="article-body">
               <div className="article-meta mono">
