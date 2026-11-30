@@ -681,3 +681,33 @@ code, kbd, pre, .mono { font-family: var(--font-mono); }
 
 .arch-flow-step { align-items: stretch; }
 .arch-edge { align-self: center; }
+
+/* ---------- Article diagrams (self-hosted) ---------- */
+.article-thumb { position: relative; aspect-ratio: 16 / 9; background: #f8fafc; }
+.article-thumb img { object-fit: contain; }
+.article-thumb-hint {
+    position: absolute; right: 10px; bottom: 10px;
+    font-size: 0.7rem; padding: 5px 8px; border-radius: 6px;
+    background: rgba(12, 17, 24, 0.78); color: #e8edf3;
+    opacity: 0; transition: opacity 0.15s ease;
+}
+.article-thumb:hover .article-thumb-hint,
+.article-thumb:focus-visible .article-thumb-hint { opacity: 1; }
+
+.modal-article-diagram {
+    margin: 20px 0 0;
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    overflow: hidden;
+    background: #f8fafc;
+}
+.modal-article-diagram img { display: block; width: 100%; height: auto; }
+.modal-article-diagram figcaption {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px 14px;
+    padding: 10px 14px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    background: var(--surface);
+    border-top: 1px solid var(--card-border);
+}
+.modal-article-diagram figcaption a { color: var(--primary-color); font-weight: 600; }

@@ -105,9 +105,9 @@ export const skillsMetrics = [
   },
   {
     icon: 'fa-solid fa-server',
-    num: '5',
+    num: '7',
     label: 'Featured Systems',
-    sub: 'Full-Stack, Microservices & Offline Sync'
+    sub: 'Full-Stack, Microservices, QA & Robotics'
   },
   {
     icon: 'fa-solid fa-vial-circle-check',
