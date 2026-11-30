@@ -1,11 +1,12 @@
 import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { articles, bugAuditsData } from '../data';
 
 export interface CommandItem {
   id: string;
   title: string;
   subtitle?: string;
-  category: 'Projects' | 'Navigation' | 'Actions' | 'Social';
+  category: 'Projects' | 'Articles' | 'Case Studies' | 'Navigation' | 'Actions' | 'Social';
   icon: string;
   badge?: string;
   action: () => void;
@@ -17,6 +18,8 @@ interface CommandPaletteProps {
   onClose: () => void;
   onSelectProject: (projectId: string) => void;
   onDownloadCV: (e: React.MouseEvent) => void;
+  onPreviewCV: () => void;
+  onOpenBugAudit: (auditId: string) => void;
   toggleTheme: () => void;
   theme: string;
   showToast: (message: string, type?: 'success' | 'info' | 'warning') => void;
@@ -27,6 +30,8 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
   onClose,
   onSelectProject,
   onDownloadCV,
+  onPreviewCV,
+  onOpenBugAudit,
   toggleTheme,
   theme,
   showToast,
@@ -133,6 +138,20 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       }
     },
     {
+      id: 'proj-automation-qa',
+      title: 'AutomationExercise QA Framework — Playwright E2E & REST API Tests',
+      subtitle: 'Playwright, TypeScript, Page Object Model, REST APIs, GitHub Actions CI/CD · 25s video demo',
+      category: 'Projects',
+      icon: 'fa-solid fa-vial-circle-check',
+      badge: 'Individual',
+      keywords: ['qa', 'playwright', 'automation', 'e2e', 'sdet', 'pom', 'api', 'testing', 'video', 'ci'],
+      action: () => {
+        onClose();
+        onSelectProject('automation-qa');
+        navigateTo('#projects');
+      }
+    },
+    {
       id: 'proj-robotics',
       title: 'Automated Robotic Sorting System — 4-DOF Microcontroller Conveyor',
       subtitle: 'Arduino Mega, Stepper Motors NEMA 17, Sensors, Hardware Integration',
@@ -146,6 +165,36 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
         navigateTo('#projects');
       }
     },
+
+    // 1b. Technical writing (Medium)
+    ...articles.map((article): CommandItem => ({
+      id: `article-${article.id}`,
+      title: article.title,
+      subtitle: `Medium · ${article.readTime} · ${article.tags.slice(0, 3).join(', ')}`,
+      category: 'Articles',
+      icon: 'fa-brands fa-medium',
+      badge: 'Article',
+      keywords: ['medium', 'article', 'blog', 'writing', ...article.tags],
+      action: () => {
+        onClose();
+        window.open(article.url, '_blank', 'noopener,noreferrer');
+      }
+    })),
+
+    // 1c. Public RCA bug audit case studies
+    ...Object.entries(bugAuditsData).map(([key, audit]): CommandItem => ({
+      id: `rca-${key}`,
+      title: `RCA Case Study — ${audit.platform}: ${audit.category}`,
+      subtitle: audit.title,
+      category: 'Case Studies',
+      icon: 'fa-solid fa-magnifying-glass-chart',
+      badge: audit.severity,
+      keywords: ['rca', 'bug', 'audit', 'qa', 'incident', 'postmortem', audit.platform],
+      action: () => {
+        onClose();
+        onOpenBugAudit(key);
+      }
+    })),
 
     // 2. Navigation
     {
@@ -181,6 +230,14 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       action: () => navigateTo('#certifications')
     },
     {
+      id: 'nav-writing',
+      title: 'Technical Writing & Architecture Notes',
+      subtitle: 'Medium articles: offline-first POS sync, AWS 3-tier cloud lessons',
+      category: 'Navigation',
+      icon: 'fa-solid fa-pen-nib',
+      action: () => navigateTo('#writing')
+    },
+    {
       id: 'nav-leadership',
       title: 'Leadership & Extracurriculars',
       subtitle: 'UoM Career Fair Organizing Committee, FIT Moments, Legal Youth',
@@ -198,6 +255,19 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
     },
 
     // 3. Actions
+    {
+      id: 'act-preview-cv',
+      title: 'Preview CV in browser',
+      subtitle: 'Open the 2-page Software Engineering CV without downloading',
+      category: 'Actions',
+      icon: 'fa-regular fa-eye',
+      badge: 'Quick look',
+      keywords: ['cv', 'resume', 'preview', 'pdf'],
+      action: () => {
+        onClose();
+        onPreviewCV();
+      }
+    },
     {
       id: 'act-download-cv',
       title: 'Download Software Engineering CV (PDF)',
@@ -262,7 +332,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
         window.open('https://linkedin.com/in/sithum-manusha', '_blank');
       }
     }
-  ], [onClose, onSelectProject, onDownloadCV, toggleTheme, theme, showToast]);
+  ], [onClose, onSelectProject, onDownloadCV, onPreviewCV, onOpenBugAudit, toggleTheme, theme, showToast]);
 
   // Filter commands by query
   const filteredCommands = useMemo(() => {
@@ -372,7 +442,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
             <div className="cmd-list" ref={listRef}>
               {filteredCommands.length === 0 ? (
                 <div className="cmd-empty">
-                  <i className="fa-solid fa-meteor" style={{ fontSize: '1.8rem', color: '#6366f1', marginBottom: '10px' }}></i>
+                  <i className="fa-solid fa-meteor" style={{ fontSize: '1.8rem', color: 'var(--primary-color)', marginBottom: '10px' }}></i>
                   <p>No results found for "<strong>{query}</strong>"</p>
                   <span>Try searching for "POS", "Spring Boot", "Resume", "CV", or "Contact".</span>
                 </div>
@@ -413,7 +483,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
                 <span><kbd>ESC</kbd> Close</span>
               </div>
               <div className="cmd-footer-branding">
-                <i className="fa-solid fa-terminal" style={{ color: '#6366f1', marginRight: '4px' }}></i>
+                <i className="fa-solid fa-terminal" style={{ color: 'var(--primary-color)', marginRight: '4px' }}></i>
                 <span>Sithum Manusha Spotlight</span>
               </div>
             </div>

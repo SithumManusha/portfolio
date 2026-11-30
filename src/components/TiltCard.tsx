@@ -13,7 +13,7 @@ export const TiltCard: React.FC<TiltCardProps> = ({
   children,
   tiltMaxAngle = 6,
   scale = 1.015,
-  glowColor = 'rgba(99, 102, 241, 0.20)',
+  glowColor = 'rgba(var(--primary-rgb), 0.20)',
   className = '',
   style = {},
   ...props
