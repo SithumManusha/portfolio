@@ -1034,15 +1034,7 @@ export function ProjectModal() {
                       </div>
                     </div>
 
-                    <figure className="modal-article-diagram">
-                      <a href="/article_pos_diagram.png" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size offline-first sync architecture diagram">
-                        <img src="/assets/articles/pos-offline-sync-diagram-1600.webp" alt="Offline-first retail POS sync architecture: Next.js cashier terminal with IndexedDB queue, network bridge with idempotent batch sync, and NestJS + PostgreSQL cloud backend with conflict resolution" loading="lazy" decoding="async" />
-                      </a>
-                      <figcaption>
-                        <span>Offline-first sync architecture, from my Medium write-up</span>
-                        <a href="https://medium.com/@sithummanusha/zero-downtime-at-checkout-offline-first-with-next-js-indexeddb-postgresql-5c2c75225a66" target="_blank" rel="noopener noreferrer">Read the article <i className="fa-solid fa-arrow-up-right-from-square"></i></a>
-                      </figcaption>
-                    </figure>
+                    <ArchitectureFlow projectId="ryzera" />
                     {/* My Key Contributions Card */}
                     <div style={{
                       background: theme === 'light' ? 'rgba(16, 185, 129, 0.04)' : 'rgba(16, 185, 129, 0.03)',
