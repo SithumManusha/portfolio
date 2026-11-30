@@ -711,3 +711,15 @@ code, kbd, pre, .mono { font-family: var(--font-mono); }
     border-top: 1px solid var(--card-border);
 }
 .modal-article-diagram figcaption a { color: var(--primary-color); font-weight: 600; }
+
+/* Solid nav: page text must never show through the sticky bar */
+.navbar,
+.navbar.scrolled,
+[data-theme="dark"] .navbar.scrolled,
+[data-theme="light"] .navbar,
+[data-theme="light"] .navbar.scrolled {
+    background: var(--bg-primary) !important;
+}
+
+/* Anchor jumps land below the 64px sticky nav */
+section[id], [id="home"] { scroll-margin-top: 72px; }
