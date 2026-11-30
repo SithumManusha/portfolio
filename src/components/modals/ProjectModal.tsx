@@ -1043,7 +1043,6 @@ export function ProjectModal() {
                         <a href="https://medium.com/@sithummanusha/zero-downtime-at-checkout-offline-first-with-next-js-indexeddb-postgresql-5c2c75225a66" target="_blank" rel="noopener noreferrer">Read the article <i className="fa-solid fa-arrow-up-right-from-square"></i></a>
                       </figcaption>
                     </figure>
-                    <ArchitectureFlow projectId="ryzera" />
                     {/* My Key Contributions Card */}
                     <div style={{
                       background: theme === 'light' ? 'rgba(16, 185, 129, 0.04)' : 'rgba(16, 185, 129, 0.03)',
