@@ -10,7 +10,7 @@ export function Contact() {
         variants={sectionVariants} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}
       >
         <div className="section-header-editorial">
-          <span className="section-eyebrow">// 07 &bull; GET IN TOUCH</span>
+          <span className="section-eyebrow">// 06 &bull; GET IN TOUCH</span>
           <h2 className="section-title">Get In Touch</h2>
           <p className="section-subtitle">Have an internship opportunity, project collaboration, or engineering discussion? Feel free to reach out directly.</p>
           <div className="section-accent-bar"></div>

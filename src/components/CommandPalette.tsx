@@ -1,12 +1,12 @@
 import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { articles, bugAuditsData } from '../data';
+import { bugAuditsData } from '../data';
 
 export interface CommandItem {
   id: string;
   title: string;
   subtitle?: string;
-  category: 'Projects' | 'Articles' | 'Case Studies' | 'Navigation' | 'Actions' | 'Social';
+  category: 'Projects' | 'Case Studies' | 'Navigation' | 'Actions' | 'Social';
   icon: string;
   badge?: string;
   action: () => void;
@@ -166,20 +166,6 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       }
     },
 
-    // 1b. Technical writing (Medium)
-    ...articles.map((article): CommandItem => ({
-      id: `article-${article.id}`,
-      title: article.title,
-      subtitle: `Medium · ${article.readTime} · ${article.tags.slice(0, 3).join(', ')}`,
-      category: 'Articles',
-      icon: 'fa-brands fa-medium',
-      badge: 'Article',
-      keywords: ['medium', 'article', 'blog', 'writing', ...article.tags],
-      action: () => {
-        onClose();
-        window.open(article.url, '_blank', 'noopener,noreferrer');
-      }
-    })),
 
     // 1c. Public RCA bug audit case studies
     ...Object.entries(bugAuditsData).map(([key, audit]): CommandItem => ({
@@ -228,14 +214,6 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       category: 'Navigation',
       icon: 'fa-solid fa-certificate',
       action: () => navigateTo('#certifications')
-    },
-    {
-      id: 'nav-writing',
-      title: 'Technical Writing & Architecture Notes',
-      subtitle: 'Medium articles: offline-first POS sync, AWS 3-tier cloud lessons',
-      category: 'Navigation',
-      icon: 'fa-solid fa-pen-nib',
-      action: () => navigateTo('#writing')
     },
     {
       id: 'nav-leadership',
