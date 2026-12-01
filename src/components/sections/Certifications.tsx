@@ -15,7 +15,7 @@ export function Certifications() {
             <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '8px' }}>Certifications</h2>
             <div className="section-accent-bar" style={{ margin: '6px 0 12px 0' }}></div>
             <p className="section-subtitle" style={{ textAlign: 'left', margin: 0, maxWidth: '640px' }}>
-              Verified professional credentials, cloud specializations, and university coursework demonstrating practical technical proficiency.
+              Course certificates in software testing, cloud, security and AI, plus short courses from the University of Moratuwa.
             </p>
           </div>
 

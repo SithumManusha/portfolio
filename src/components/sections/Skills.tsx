@@ -1,4 +1,3 @@
-import { GitHubTelemetry } from '../features/GitHubTelemetry';
 import { motion } from 'framer-motion';
 import { marqueeSkillsRow1, marqueeSkillsRow2, skillsCategories, skillsMetrics } from '../../data';
 import { usePortfolio } from '../../context/PortfolioContext';
@@ -16,7 +15,7 @@ export function Skills() {
           <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '8px' }}>Technical Stack &amp; Skills</h2>
           <div className="section-accent-bar" style={{ margin: '6px 0 12px 0' }}></div>
           <p className="section-subtitle" style={{ textAlign: 'left', margin: 0, maxWidth: '680px' }}>
-            Production-grade technologies across full-stack development, distributed backend APIs, and automated test pipelines.
+            Technologies I have used to build and test full-stack apps, backend APIs, and automated test pipelines.
           </p>
         </div>
 
@@ -36,8 +35,12 @@ export function Skills() {
           ))}
         </div>
 
-        {/* Live GitHub proof-of-work */}
-        <GitHubTelemetry />
+        {/* GitHub repositories */}
+        <div className="gh-repos-link">
+          <a href="https://github.com/SithumManusha?tab=repositories" target="_blank" rel="noopener noreferrer" className="btn btn-secondary">
+            <i className="fa-brands fa-github"></i> View repositories <i className="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
 
         {/* Infinite Dual-Direction Tech Marquee */}
         <div className="infinite-marquee-wrapper">

@@ -625,13 +625,13 @@ export function ProjectModal() {
                       <i className="fa-solid fa-layer-group" style={{ color: theme === 'light' ? '#0d9488' : '#2dd4bf' }}></i> Architecture &amp; System Overview
                     </h4>
                     <p style={{ margin: '0 0 16px 0', fontSize: '0.92rem', lineHeight: 1.65, color: 'var(--text-secondary)' }}>
-                      SwiftDrop is a distributed enterprise courier and parcel logistics platform engineered for high-concurrency island-wide package tracking across Sri Lanka. Built on a resilient event-driven microservices architecture, all incoming traffic traverses a <strong>Spring Cloud Gateway</strong> with role-based routing and IP rate-limiting, dispatching requests across <strong>8 decoupled Spring Boot microservices</strong> with dedicated PostgreSQL schemas. Cross-service state transitions are coordinated asynchronously via <strong>RabbitMQ topic exchanges</strong> using the <strong>Transactional Outbox pattern</strong> to eliminate distributed transaction failures.
+                      SwiftDrop is a distributed courier and parcel logistics platform engineered for high-concurrency island-wide package tracking across Sri Lanka. Built on a resilient event-driven microservices architecture, all incoming traffic traverses a <strong>Spring Cloud Gateway</strong> with role-based routing and IP rate-limiting, dispatching requests across <strong>8 decoupled Spring Boot microservices</strong> with dedicated PostgreSQL schemas. Cross-service state transitions are coordinated asynchronously via <strong>RabbitMQ topic exchanges</strong> using the <strong>Transactional Outbox pattern</strong> to eliminate distributed transaction failures.
                     </p>
 
-                    {/* 5 Core Enterprise Platform Modules */}
+                    {/* 5 Core Platform Modules */}
                     <div style={{ marginBottom: '24px' }}>
                       <h4 style={{ margin: '0 0 12px 0', fontSize: '1.05rem', fontWeight: 700, color: 'var(--text-primary)', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                        <i className="fa-solid fa-cubes" style={{ color: theme === 'light' ? '#0d9488' : '#2dd4bf' }}></i> 5 Core Enterprise Subsystems
+                        <i className="fa-solid fa-cubes" style={{ color: theme === 'light' ? '#0d9488' : '#2dd4bf' }}></i> 5 Core Subsystems
                       </h4>
                       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '10px' }}>
                         {[
@@ -975,10 +975,10 @@ export function ProjectModal() {
                         Engineered as a <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Turborepo</strong> monorepo combining <strong style={{ color: theme === 'light' ? 'var(--primary-color)' : '#38bdf8', fontWeight: 700 }}>Next.js, React, TypeScript, and Tailwind CSS</strong> with a <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>NestJS &amp; Node.js</strong> backend, <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>PostgreSQL (Supabase)</strong> via <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Prisma ORM</strong>, client-side <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>IndexedDB</strong>, and real-time <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Socket.io</strong> telemetry.
                       </p>
 
-                      {/* 5 Core Enterprise Modules Breakdown */}
+                      {/* 5 Core Modules Breakdown */}
                       <div style={{ marginTop: '6px', paddingTop: '12px', borderTop: '1px dashed rgba(var(--primary-rgb), 0.25)' }}>
                         <div style={{ fontSize: '0.84rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.05em', color: theme === 'light' ? '#0284c7' : '#38bdf8', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
-                          <i className="fa-solid fa-cubes"></i> 5 Core Enterprise Platform Modules:
+                          <i className="fa-solid fa-cubes"></i> 5 Core Platform Modules:
                         </div>
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
                           <div style={{ display: 'flex', alignItems: 'flex-start', gap: '8px', fontSize: '0.88rem', lineHeight: 1.5 }}>
