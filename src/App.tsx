@@ -1,6 +1,6 @@
-import { AnimatePresence } from 'framer-motion';
+import { lazy, Suspense, useEffect, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { PortfolioProvider, usePortfolio } from './context/PortfolioContext';
-import { LinearVercelPreloader } from './components/Preloader';
 import { Navbar } from './components/sections/Navbar';
 import { Hero } from './components/sections/Hero';
 import { Education } from './components/sections/Education';
@@ -10,24 +10,44 @@ import { Projects } from './components/sections/Projects';
 import { Leadership } from './components/sections/Leadership';
 import { Contact } from './components/sections/Contact';
 import { Footer } from './components/sections/Footer';
-import { ProjectModal } from './components/modals/ProjectModal';
-import { BugAuditModal } from './components/modals/BugAuditModal';
-import { CertificatePreviewModal } from './components/modals/CertificatePreviewModal';
-import { CvPreviewModal } from './components/modals/CvPreviewModal';
 import { Toasts } from './components/Toasts';
 import { GlobalCommandPalette } from './components/GlobalCommandPalette';
 
+// Modals are code-split: their chunks load only the first time they are opened.
+const ProjectModal = lazy(() => import('./components/modals/ProjectModal').then(m => ({ default: m.ProjectModal })));
+const BugAuditModal = lazy(() => import('./components/modals/BugAuditModal').then(m => ({ default: m.BugAuditModal })));
+const CertificatePreviewModal = lazy(() => import('./components/modals/CertificatePreviewModal').then(m => ({ default: m.CertificatePreviewModal })));
+const CvPreviewModal = lazy(() => import('./components/modals/CvPreviewModal').then(m => ({ default: m.CvPreviewModal })));
+
+/** Stays true once `open` has been true, so a modal keeps its exit animation after first use. */
+function useMountedOnce(open: boolean) {
+  const [mounted, setMounted] = useState(open);
+  useEffect(() => {
+    if (open) setMounted(true);
+  }, [open]);
+  return mounted || open;
+}
+
+function LazyModals() {
+  const { activeProjectId, activeBugAuditId, previewCert, isCvPreviewOpen } = usePortfolio();
+  const showProject = useMountedOnce(activeProjectId !== null);
+  const showBugAudit = useMountedOnce(activeBugAuditId !== null);
+  const showCert = useMountedOnce(previewCert !== null);
+  const showCv = useMountedOnce(isCvPreviewOpen);
+
+  return (
+    <Suspense fallback={null}>
+      {showProject && <ProjectModal />}
+      {showBugAudit && <BugAuditModal />}
+      {showCert && <CertificatePreviewModal />}
+      {showCv && <CvPreviewModal />}
+    </Suspense>
+  );
+}
+
 function PortfolioPage() {
-  const { isLoading, setIsLoading } = usePortfolio();
   return (
     <>
-      {/* Linear / Vercel Modern Monogram & Precision Counter Preloader */}
-      <AnimatePresence>
-        {isLoading && (
-          <LinearVercelPreloader onComplete={() => setIsLoading(false)} />
-        )}
-      </AnimatePresence>
-
       <Navbar />
       <Hero />
       <Education />
@@ -38,12 +58,10 @@ function PortfolioPage() {
       <Contact />
       <Footer />
 
-      <ProjectModal />
-      <BugAuditModal />
-      <CertificatePreviewModal />
-      <CvPreviewModal />
+      <LazyModals />
       <Toasts />
       <GlobalCommandPalette />
+      <Analytics />
     </>
   );
 }

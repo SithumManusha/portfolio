@@ -78,7 +78,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       action: () => {
         onClose();
         onSelectProject('ryzera');
-        navigateTo('#projects');
+        navigateTo('#project-ryzera');
       }
     },
     {
@@ -92,7 +92,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       action: () => {
         onClose();
         onSelectProject('swiftdrop');
-        navigateTo('#projects');
+        navigateTo('#project-swiftdrop');
       }
     },
     {
@@ -106,7 +106,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       action: () => {
         onClose();
         onSelectProject('careerflow');
-        navigateTo('#projects');
+        navigateTo('#project-careerflow');
       }
     },
     {
@@ -120,7 +120,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       action: () => {
         onClose();
         onSelectProject('ledgerly');
-        navigateTo('#projects');
+        navigateTo('#project-ledgerly');
       }
     },
     {
@@ -134,7 +134,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       action: () => {
         onClose();
         onSelectProject('pulse-ai');
-        navigateTo('#projects');
+        navigateTo('#project-pulse-ai');
       }
     },
     {
@@ -148,7 +148,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       action: () => {
         onClose();
         onSelectProject('automation-qa');
-        navigateTo('#projects');
+        navigateTo('#project-automation-qa');
       }
     },
     {
@@ -162,7 +162,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       action: () => {
         onClose();
         onSelectProject('robotic-sorting');
-        navigateTo('#projects');
+        navigateTo('#project-robotic-sorting');
       }
     },
 

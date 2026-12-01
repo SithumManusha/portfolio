@@ -25,7 +25,7 @@ export function Education() {
           >
             <div className="edu-head">
               <div className="edu-logo">
-                <img src="/uom_logo.png" alt="University of Moratuwa Logo" />
+                <img loading="lazy" decoding="async" src="/uom_logo.webp" alt="University of Moratuwa Logo" />
               </div>
               <div className="edu-head-copy">
                 <span className="edu-kicker">3rd-Year Undergraduate Degree &bull; University of Moratuwa</span>
@@ -47,7 +47,7 @@ export function Education() {
           >
             <div className="edu-head">
               <div className="edu-logo">
-                <img src="/ousl_logo.png" alt="Open University of Sri Lanka Logo" />
+                <img loading="lazy" decoding="async" src="/ousl_logo.webp" alt="Open University of Sri Lanka Logo" />
               </div>
               <div className="edu-head-copy">
                 <span className="edu-kicker">Undergraduate Law Degree</span>
@@ -68,7 +68,7 @@ export function Education() {
           >
             <div className="edu-head">
               <div className="edu-logo">
-                <img src="/vaz_logo.ico" alt="St. Joseph's Vaz College Logo" />
+                <img loading="lazy" decoding="async" src="/vaz_logo.ico" alt="St. Joseph's Vaz College Logo" />
               </div>
               <div className="edu-head-copy">
                 <span className="edu-kicker">Secondary &amp; High School Education</span>

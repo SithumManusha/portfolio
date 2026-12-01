@@ -797,7 +797,7 @@ export function ProjectModal() {
                         controls
                         playsInline
                         preload="auto"
-                        poster="/playwright_demo_thumbnail.png"
+                        poster="/playwright_demo_thumbnail.webp"
                         style={{ width: '100%', maxHeight: '420px', display: 'block', outline: 'none' }}
                       >
                         <source src="/playwright_e2e_full_showcase_extended.mp4" type="video/mp4" />

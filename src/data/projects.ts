@@ -34,7 +34,7 @@ export const projectsData: ProjectItem[] = [
       'Background Sync & Three-Way Conflict Resolution: Implemented Last-Write-Wins (LWW) conflict detection and an interactive three-way resolver for cross-branch consistency.',
       'Real-Time Node Fleet Monitor: Developed Socket.io telemetry for regional status tracking, fleet-wide broadcast alerts, and automated audit report exports.'
     ],
-    image: '/ryzera_real_showcase.png?v=3d',
+    image: '/ryzera_real_showcase.webp?v=3d',
     alt: 'Super POS Multi-Branch Offline-First Retail POS Showcase',
     tags: ['Next.js', 'React', 'TypeScript', 'NestJS', 'Node.js', 'PostgreSQL', 'Prisma ORM', 'Socket.io', 'IndexedDB', 'Tailwind CSS', 'Turborepo'],
     liveUrl: 'https://pos-system-pos-web-app.vercel.app',
@@ -60,7 +60,7 @@ export const projectsData: ProjectItem[] = [
       'Dynamic Volumetric Quoting & QR Tracking: Developed volumetric pricing, automated ZXing QR code shipping labels, and public tracking in Next.js 15 & TypeScript across island-wide delivery zones with PostGIS spatial queries.',
       'Transactional Outbox & Automated Tests: Integrated asynchronous event publishing via RabbitMQ topic exchanges with transactional outbox guarantees, backed by 31 backend JUnit tests and 97 frontend Vitest tests.'
     ],
-    image: '/swiftdrop_3d_showcase.png?v=real_home_v3',
+    image: '/swiftdrop_3d_showcase.webp?v=real_home_v3',
     alt: 'SwiftDrop Microservices Logistics Platform 3D Interface Showcase',
     tags: ['Java 21', 'Spring Boot 3.5', 'Spring Data JPA', 'Next.js 15', 'TypeScript', 'PostgreSQL (PostGIS)', 'RabbitMQ', 'Docker Compose', 'JUnit 5', 'Vitest', 'Tailwind CSS'],
     githubUrl: 'https://github.com/RJSoori/SwiftDrop',
@@ -81,7 +81,7 @@ export const projectsData: ProjectItem[] = [
       role: 'Full-Stack Software Engineer'
     },
     desc: 'A full-stack ATS resume analyzer and mock interview platform with a decoupled microservices backend: a Java 21 Spring Boot 3 gateway with token-bucket rate limiting (10 req/min), a Python 3.12 FastAPI worker computing 0–100% job match scores via Scikit-learn TF-IDF & Cosine Similarity, an interactive 5-round technical mock interview simulator using the Google Gemini API against STAR rubrics, multi-stage Docker CI/CD, and 26 automated tests.',
-    image: '/careerflow_showcase.png?v=3d',
+    image: '/careerflow_showcase.webp?v=3d',
     alt: 'CareerFlow Full-Stack ATS Resume Analyzer & Mock Interview Platform',
     tags: ['Java 21', 'Spring Boot 3', 'Python 3.12', 'FastAPI', 'Next.js 14', 'Google Gemini API', 'Scikit-learn', 'PostgreSQL', 'Docker', 'GitHub Actions', 'JUnit 5', 'Pytest'],
     liveUrl: 'https://careerflow-pink.vercel.app',
@@ -102,7 +102,7 @@ export const projectsData: ProjectItem[] = [
       role: 'Full-Stack Software Engineer'
     },
     desc: 'A personal finance analytics platform and collaborative ledger featuring a 0–100 financial health scoring engine with spending velocity anomaly detection and LLM-assisted insights and statement parsing (OpenAI API), an interactive Recharts 6-month runway simulator, Greedy Two-Pointer debt simplification across 4 split models (Equal, Percentage, Exact, Occupancy Days) with real-time SSE alerts and PDF settlement exports, JWT authentication (HttpOnly cookies & bcrypt hashing), and 68 automated Vitest tests.',
-    image: '/ledgerly_showcase.png?v=3d',
+    image: '/ledgerly_showcase.webp?v=3d',
     alt: 'Ledgerly Personal Finance Analytics & Collaborative Ledger Showcase',
     tags: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Drizzle ORM', 'OpenAI API', 'SSE', 'Recharts', 'Vitest (68 Tests)', 'Render'],
     liveUrl: 'https://ledgerly-nine-rust.vercel.app',
@@ -124,7 +124,7 @@ export const projectsData: ProjectItem[] = [
       role: 'Full-Stack Software Engineer'
     },
     desc: 'A PHP 8 MVC content publishing platform integrating the Google Gemini API for one-click summaries, article drafting, and automated taxonomy tagging. Includes an in-browser audio narration player with variable speed controls via the Web Speech API, and is secured against SQL injection and XSS using PDO prepared statements, session-based form protection, HTML sanitization, and automated CodeQL scanning.',
-    image: '/pulse_ai_3d_showcase.png?v=3d',
+    image: '/pulse_ai_3d_showcase.webp?v=3d',
     alt: 'Pulse AI Blog Engine Content Publishing Platform & MVC Showcase',
     tags: ['PHP 8', 'MySQL', 'SQLite (PDO)', 'Google Gemini API', 'Docker', 'GitHub Actions', 'CodeQL', 'Tailwind CSS', 'Web Speech API'],
     liveUrl: 'https://pulse-ai-blog-engine-enh6hzeebedkgpag.eastasia-01.azurewebsites.net',
@@ -146,7 +146,7 @@ export const projectsData: ProjectItem[] = [
       role: 'Lead Automation Engineer / SDET'
     },
     desc: 'An enterprise-grade test automation suite for AutomationExercise.com built with Playwright, TypeScript, and the Page Object Model (POM). Features custom network route interception to eliminate flaky third-party ad scripts, dynamic timestamp-based fixtures, multi-layer UI and REST API test suites (status codes, JSON schemas, negative scenarios), and a continuous GitHub Actions CI/CD pipeline.',
-    image: '/playwright_demo_thumbnail.png',
+    image: '/playwright_demo_thumbnail.webp',
     alt: 'AutomationExercise QA Framework Playwright TypeScript Showcase',
     tags: ['Playwright', 'TypeScript', 'Page Object Model (POM)', 'REST APIs', 'CI/CD', 'GitHub Actions', 'HTML Reports', 'Node.js'],
     githubUrl: 'https://github.com/SithumManusha/AutomationExercise-Playwright-TS',
@@ -172,7 +172,7 @@ export const projectsData: ProjectItem[] = [
       'Precision Firmware Calibration: Programmed Arduino C++ step routines (openGripper/closeGripper) achieving 98% pick-and-place precision without slipping or crushing.',
       'Conveyor Assembly & Timing Sync: Built structural conveyor frame, aligned roller pulley tension, and synchronized item drop timing with continuous belt feed.'
     ],
-    image: '/robotic_sorting_3d_showcase.png?v=3d',
+    image: '/robotic_sorting_3d_showcase.webp?v=3d',
     alt: 'Automated Robotic Sorting System 3D CAD, Robotic Arm & Full Conveyor Belt Showcase',
     tags: ['Embedded C++', 'Arduino Mega', 'Arduino Uno', 'UART Serial', 'NEMA 17 Stepper', 'RFID (SPI)', 'HC-SR04 Ultrasonic', 'EasyEDA PCB'],
     githubUrl: 'https://github.com/SithumManusha/robotic-sorting-system',
