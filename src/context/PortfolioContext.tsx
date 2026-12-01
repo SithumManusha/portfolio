@@ -27,7 +27,7 @@ function usePortfolioState() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   // Loading / Splash screen state
-  const [isLoading, setIsLoading] = useState(true);
+  const [isLoading, setIsLoading] = useState(false);
 
   // Modals state
   const [activeProjectId, setActiveProjectId] = useState<string | null>(null);

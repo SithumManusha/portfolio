@@ -9,7 +9,7 @@ export function Hero() {
       <motion.section className="hero" id="home"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        transition={{ duration: 0.8 }}
+        transition={{ duration: 0.4 }}
       >
         <div className="hero-glow hero-glow-1"></div>
         <div className="hero-glow hero-glow-2"></div>
@@ -42,21 +42,23 @@ export function Hero() {
             >
               Download CV <i className="fa-solid fa-download"></i>
             </a>
-            <button type="button" className="btn btn-secondary" onClick={() => setIsCvPreviewOpen(true)}>
-              Preview CV <i className="fa-regular fa-eye"></i>
-            </button>
-            <a href="https://linkedin.com/in/sithum-manusha" target="_blank" rel="noopener noreferrer" className="btn btn-secondary" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-              <i className="fa-brands fa-linkedin-in"></i> LinkedIn
-            </a>
-            <a href="https://github.com/SithumManusha" target="_blank" rel="noopener noreferrer" className="btn btn-secondary" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-              <i className="fa-brands fa-github"></i> GitHub
-            </a>
+            <div className="hero-icon-links" aria-label="More links">
+              <button type="button" className="hero-icon-btn" onClick={() => setIsCvPreviewOpen(true)} aria-label="Preview CV" title="Preview CV">
+                <i className="fa-regular fa-eye"></i>
+              </button>
+              <a href="https://linkedin.com/in/sithum-manusha" target="_blank" rel="noopener noreferrer" className="hero-icon-btn" aria-label="LinkedIn profile" title="LinkedIn">
+                <i className="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="https://github.com/SithumManusha" target="_blank" rel="noopener noreferrer" className="hero-icon-btn" aria-label="GitHub profile" title="GitHub">
+                <i className="fa-brands fa-github"></i>
+              </a>
+            </div>
           </div>
         </div>
 
         <div className="hero-img-wrapper" style={{ display: 'flex', justifyContent: 'flex-end', width: '100%' }}>
           <div className="hero-img-container" style={{ marginLeft: 'auto', marginRight: 0 }}>
-            <img src="/sithum_full.jpg" alt="Sithum Manusha" style={{ objectPosition: 'center 12%', width: '100%', height: '100%', objectFit: 'cover' }} />
+            <img fetchPriority="high" src="/sithum_full.jpg" alt="Sithum Manusha" style={{ objectPosition: 'center 12%', width: '100%', height: '100%', objectFit: 'cover' }} />
           </div>
           <div className="hero-bg-shapes">
             <div className="shape shape-1"></div>

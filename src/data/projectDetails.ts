@@ -161,7 +161,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       tables: ["01_auth.spec.ts (User Lifecycle)", "02_products.spec.ts (Catalog & Search)", "03_cart_checkout.spec.ts (Cart E2E)", "04_contact_us.spec.ts (Dialog & Upload)", "05_api.spec.ts (5 REST API Endpoints)"],
       description: "Comprehensive multi-tier test suite covering both end-to-end browser workflows and backend API contracts."
     },
-    image: "/playwright_demo_thumbnail.png",
+    image: "/playwright_demo_thumbnail.webp",
     github: "https://github.com/SithumManusha/AutomationExercise-Playwright-TS"
   },
   ryzera: {
@@ -274,7 +274,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       tables: ["branches", "devices", "sync_queue", "sync_conflicts", "sync_error_logs", "sync_policies", "broadcast_messages", "audit_logs"],
       description: "Structured with foreign-key referential integrity, branch isolation, conflict version tracking, and audit logs to guarantee consistent multi-branch synchronization."
     },
-    image: "/ryzera_real_showcase.png?v=3d",
+    image: "/ryzera_real_showcase.webp?v=3d",
     github: "https://github.com/Ryzera/Ryzera-POS",
     liveDemo: "https://pos-system-pos-web-app.vercel.app"
   },
@@ -494,7 +494,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       tables: ["users", "sessions", "categories", "expenses", "budgets", "groups", "group_members", "group_splits", "settlements"],
       description: "Normalized relational schema with cascading foreign keys, decimal accuracy for currency fields, and isolated group member permissions."
     },
-    image: "/ledgerly_showcase.png?v=3d",
+    image: "/ledgerly_showcase.webp?v=3d",
     github: "https://github.com/SithumManusha/Ledgerly",
     liveDemo: "https://ledgerly-nine-rust.vercel.app"
   },
@@ -621,7 +621,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       tables: ["user_accounts", "candidate_profiles", "job_postings", "ats_audits", "user_scan_records", "user_cv_drafts"],
       description: "Normalized relational schema with foreign-key referential integrity, candidate scan audit history, and JSONB cloud draft storage."
     },
-    image: "/careerflow_showcase.png?v=3d",
+    image: "/careerflow_showcase.webp?v=3d",
     github: "https://github.com/SithumManusha/careerflow",
     liveDemo: "https://careerflow-pink.vercel.app"
   },
@@ -852,7 +852,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       tables: ["Arduino Mega (Conveyor, RFID, Servos, Sensors)", "Arduino Uno (Kinematic Steppers, Gripper, Endstops)", "UART Serial Bus (Uno TX Pin 1 -> Mega RX1 Pin 19)"],
       description: "Dedicated dual-microcontroller pin assignment matrix ensuring zero pin conflicts across high-speed SPI (RFID), I2C (LCD), PWM (Servos), and UART serial buses."
     },
-    image: "/robotic_sorting_3d_showcase.png?v=3d",
+    image: "/robotic_sorting_3d_showcase.webp?v=3d",
     github: "https://github.com/SithumManusha/robotic-sorting-system"
   },
   'swiftdrop': {
@@ -986,7 +986,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       tables: ["parcels", "parcel_status_history", "idempotency_keys", "delivery_zones", "zone_pricing_rules", "outbox_events"],
       description: "PostgreSQL schema with PostGIS polygon geometry for delivery zones, foreign key integrity on status history, and transactional outbox event storage."
     },
-    image: "/swiftdrop_3d_showcase.png?v=real_home_v3",
+    image: "/swiftdrop_3d_showcase.webp?v=real_home_v3",
     github: "https://github.com/RJSoori/SwiftDrop"
   }
 };

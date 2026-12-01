@@ -4,7 +4,7 @@ import { marqueeSkillsRow1, marqueeSkillsRow2, skillsCategories, skillsMetrics }
 import { usePortfolio } from '../../context/PortfolioContext';
 
 export function Skills() {
-  const { skillsStartIndex, setSkillsStartIndex, maxSkillsStart, visibleSkills, sectionVariants } = usePortfolio();
+  const { sectionVariants } = usePortfolio();
   return (
     <>
       {/* Technical Stack Section */}
@@ -68,108 +68,24 @@ export function Skills() {
           </div>
         </div>
 
-        {/* Deep-Dive Skill Domains Header & Carousel Controls */}
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '14px', margin: '28px 0 16px 0' }}>
-          <div>
-            <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--text-primary)', margin: 0, letterSpacing: '-0.3px' }}>
-              Deep-Dive Skill Domains
-            </h3>
-            <p style={{ fontSize: '0.84rem', color: 'var(--text-secondary)', margin: '2px 0 0 0' }}>
-              Explore comprehensive tooling, frameworks, and database proficiencies
-            </p>
-          </div>
-
-          {/* Carousel Slider Controls if items > 3 */}
-          {skillsCategories.length > 3 && (
-            <div style={{ display: 'flex', alignItems: 'center', gap: '14px', flexShrink: 0 }}>
-              <span style={{ 
-                fontFamily: 'ui-monospace, monospace', 
-                fontSize: '0.86rem', 
-                fontWeight: 700, 
-                color: 'var(--text-secondary)',
-                letterSpacing: '0.06em',
-                background: 'var(--card-bg)',
-                padding: '6px 14px',
-                borderRadius: '20px',
-                border: '1px solid var(--card-border)'
-              }}>
-                {String(skillsStartIndex + 1).padStart(2, '0')} - {String(Math.min(skillsStartIndex + 3, skillsCategories.length)).padStart(2, '0')} / {String(skillsCategories.length).padStart(2, '0')}
-              </span>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <button 
-                  type="button"
-                  aria-label="Previous skill categories"
-                  onClick={() => setSkillsStartIndex(prev => (prev > 0 ? prev - 1 : maxSkillsStart))}
-                  style={{
-                    width: '42px',
-                    height: '42px',
-                    borderRadius: '50%',
-                    background: 'var(--card-bg)',
-                    border: '1px solid var(--card-border)',
-                    color: 'var(--text-primary)',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    cursor: 'pointer',
-                    transition: 'all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1)',
-                    boxShadow: 'var(--shadow-sm)'
-                  }}
-                  onMouseEnter={e => {
-                    e.currentTarget.style.borderColor = 'var(--primary-color)';
-                    e.currentTarget.style.color = 'var(--primary-color)';
-                    e.currentTarget.style.transform = 'scale(1.06)';
-                  }}
-                  onMouseLeave={e => {
-                    e.currentTarget.style.borderColor = 'var(--card-border)';
-                    e.currentTarget.style.color = 'var(--text-primary)';
-                    e.currentTarget.style.transform = 'scale(1)';
-                  }}
-                >
-                  <i className="fa-solid fa-chevron-left" style={{ fontSize: '0.85rem' }}></i>
-                </button>
-                <button 
-                  type="button"
-                  aria-label="Next skill categories"
-                  onClick={() => setSkillsStartIndex(prev => (prev < maxSkillsStart ? prev + 1 : 0))}
-                  style={{
-                    width: '42px',
-                    height: '42px',
-                    borderRadius: '50%',
-                    background: 'var(--ink)',
-                    border: 'none',
-                    color: 'var(--ink-contrast)',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    cursor: 'pointer',
-                    transition: 'all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1)',
-                    boxShadow: 'none'
-                  }}
-                  onMouseEnter={e => {
-                    e.currentTarget.style.transform = 'scale(1.08)';
-                    e.currentTarget.style.boxShadow = 'none';
-                  }}
-                  onMouseLeave={e => {
-                    e.currentTarget.style.transform = 'scale(1)';
-                    e.currentTarget.style.boxShadow = 'none';
-                  }}
-                >
-                  <i className="fa-solid fa-chevron-right" style={{ fontSize: '0.85rem' }}></i>
-                </button>
-              </div>
-            </div>
-          )}
+        {/* Deep-Dive Skill Domains: every category visible at once */}
+        <div style={{ margin: '28px 0 16px 0' }}>
+          <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--text-primary)', margin: 0, letterSpacing: '-0.3px' }}>
+            Deep-Dive Skill Domains
+          </h3>
+          <p style={{ fontSize: '0.84rem', color: 'var(--text-secondary)', margin: '2px 0 0 0' }}>
+            Explore comprehensive tooling, frameworks, and database proficiencies
+          </p>
         </div>
-        
-        <div className="skills-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '24px' }}>
-          {visibleSkills.map(category => (
-            <motion.div 
+
+        <div className="skills-grid skills-grid-all">
+          {skillsCategories.map((category, idx) => (
+            <motion.div
               key={category.id}
-              layout
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.95 }}
-              transition={{ duration: 0.25 }}
+              initial={{ opacity: 0, y: 12 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.3, delay: (idx % 3) * 0.05 }}
               className="tech-category-box"
             >
               <div className="tech-category-header">
@@ -188,30 +104,6 @@ export function Skills() {
             </motion.div>
           ))}
         </div>
-
-        {/* Pagination Dots Indicator if > 3 */}
-        {skillsCategories.length > 3 && (
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', marginTop: '28px' }}>
-            {Array.from({ length: maxSkillsStart + 1 }).map((_, idx) => (
-              <button
-                key={idx}
-                type="button"
-                aria-label={`Jump to skill set ${idx + 1}`}
-                onClick={() => setSkillsStartIndex(idx)}
-                style={{
-                  width: skillsStartIndex === idx ? '28px' : '8px',
-                  height: '8px',
-                  borderRadius: '999px',
-                  background: skillsStartIndex === idx ? 'var(--primary-color)' : 'var(--card-border)',
-                  border: 'none',
-                  cursor: 'pointer',
-                  transition: 'all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1)',
-                  padding: 0
-                }}
-              />
-            ))}
-          </div>
-        )}
       </motion.section>
     </>
   );
