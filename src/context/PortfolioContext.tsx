@@ -114,7 +114,7 @@ function usePortfolioState() {
       }
 
       // Intersection detection for nav link states
-      const sectionsList = ['home', 'education', 'skills', 'certifications', 'projects', 'writing', 'leadership', 'contact'];
+      const sectionsList = ['home', 'education', 'skills', 'certifications', 'projects', 'leadership', 'contact'];
       let current = 'home';
       for (const sectionId of sectionsList) {
         const el = document.getElementById(sectionId);

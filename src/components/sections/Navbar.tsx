@@ -61,15 +61,6 @@ export function Navbar() {
             </li>
             <li>
               <a 
-                href="#writing" 
-                className={`nav-link ${activeSection === 'writing' ? 'active' : ''}`}
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
-                Writing
-              </a>
-            </li>
-            <li>
-              <a 
                 href="#leadership" 
                 className={`nav-link ${activeSection === 'leadership' ? 'active' : ''}`}
                 onClick={() => setIsMobileMenuOpen(false)}

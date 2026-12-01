@@ -7,7 +7,6 @@ import { Education } from './components/sections/Education';
 import { Skills } from './components/sections/Skills';
 import { Certifications } from './components/sections/Certifications';
 import { Projects } from './components/sections/Projects';
-import { Writing } from './components/sections/Writing';
 import { Leadership } from './components/sections/Leadership';
 import { Contact } from './components/sections/Contact';
 import { Footer } from './components/sections/Footer';
@@ -35,7 +34,6 @@ function PortfolioPage() {
       <Skills />
       <Certifications />
       <Projects />
-      <Writing />
       <Leadership />
       <Contact />
       <Footer />
