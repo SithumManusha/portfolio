@@ -19,7 +19,7 @@ const MOCKUP_URLS: Record<string, string> = {
 const DOMAIN_LABELS: Record<string, string> = {
   'robotic-sorting': 'Mechatronics & Embedded Architecture',
   'pulse-ai': 'Generative AI & MVC Architecture',
-  swiftdrop: 'Enterprise Microservices & Cloud',
+  swiftdrop: 'Microservices & Cloud',
   'automation-qa': 'E2E & REST API Test Automation Framework',
 };
 
@@ -44,7 +44,7 @@ function ProjectMedia({ project, featured }: { project: Project; featured: boole
       <div className="pgrid-media-body">
         <span className="pgrid-domain">
           <span className="pgrid-domain-dot"></span>
-          {DOMAIN_LABELS[project.id] ?? 'Enterprise Architecture'}
+          {DOMAIN_LABELS[project.id] ?? 'Full-Stack Web App'}
         </span>
 
         {isQa && isPlayingQaVideo ? (
@@ -220,7 +220,7 @@ export function Projects() {
         </h2>
         <div className="section-accent-bar" style={{ margin: '6px 0 12px 0' }}></div>
         <p className="section-subtitle" style={{ textAlign: 'left', margin: 0, maxWidth: '640px' }}>
-          Production-grade systems and enterprise applications built with offline-first synchronization, ACID database persistence, and automated test coverage.
+          Team and solo projects with offline-first sync, relational databases, and automated tests. Each card says what I built myself.
         </p>
       </div>
 

@@ -87,7 +87,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     role: "Lead Automation Engineer / SDET",
     methodology: "Page Object Model (POM) & Multi-Layer Test Strategy",
     tags: ["Playwright", "TypeScript", "Page Object Model", "REST APIs", "CI/CD", "GitHub Actions", "HTML Reports", "Node.js"],
-    description: "An enterprise-grade automated testing framework for AutomationExercise.com built with Playwright, TypeScript, and the Page Object Model (POM) pattern. Features custom network interception to block intrusive third-party ads and Google Vignettes, dynamic timestamp-based fixtures to prevent test collisions, multi-layer UI and REST API test suites (status codes, JSON schemas, negative scenarios), and an automated GitHub Actions CI/CD pipeline.",
+    description: "An automated testing framework for AutomationExercise.com built with Playwright, TypeScript, and the Page Object Model (POM) pattern. Features custom network interception to block intrusive third-party ads and Google Vignettes, dynamic timestamp-based fixtures to prevent test collisions, multi-layer UI and REST API test suites (status codes, JSON schemas, negative scenarios), and an automated GitHub Actions CI/CD pipeline.",
     problemStatement: "E-commerce platforms require bulletproof functional flows across user auth, catalog browsing, and cart/checkout. However, third-party ads frequently cause flaky test failures, static test fixtures cause concurrency collisions, and manual regression cycles slow down deployment.",
     solutionOverview: "Engineered an end-to-end automated testing architecture with Page Object Model classes, network route aborting for advertising domains, dynamic user registration/deletion lifecycle, and comprehensive REST API assertions.",
     architecture: `+-----------------------------------------------------------------------------------+
@@ -168,7 +168,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     title: "Super POS — Multi-Branch Offline-First Retail POS",
     category: "Multi-Branch Offline-First Retail POS • Offline Sync & Telemetry",
     typeLabel: "Group Project — Offline Sync & Telemetry (Mentored by Ryzera Technologies) | 2025 – 2026",
-    statusLabel: "Live in Production (Vercel)",
+    statusLabel: "Live demo (Vercel)",
     role: "Offline Sync & Telemetry Engineer",
     methodology: "Turborepo Monorepo & Offline-First Distributed Architecture",
     tags: ["Next.js", "React", "TypeScript", "NestJS", "Node.js", "PostgreSQL", "Prisma ORM", "Socket.io", "IndexedDB", "Tailwind CSS", "Turborepo"],
@@ -183,7 +183,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
         REST APIs (/sync/push, /sync/retry, /sync/batch-retry) & Socket.io Telemetry
                                           v
 +-----------------------------------------------------------------------------------+
-|                   Central Enterprise Backend (NestJS, Node.js, Zod)               |
+|                        Central Backend (NestJS, Node.js, Zod)                     |
 |    LWW Conflict Engine  |  Batch Retry Pipeline  |  Fleet Broadcast & Device Ctrl |
 +-----------------------------------------------------------------------------------+
                                           |
@@ -282,7 +282,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     title: "Ledgerly — Personal Finance Analytics & Collaborative Ledger",
     category: "Personal finance analytics, runway simulation, and real-time collaborative ledger.",
     typeLabel: "Individual Project | 2025 – 2026",
-    statusLabel: "Live in Production (Vercel & Render)",
+    statusLabel: "Live demo (Vercel & Render)",
     role: "Full-Stack Software Engineer",
     methodology: "Agile Scrum & Automated CI/CD Pipeline",
     tags: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Drizzle ORM", "Vercel", "SSE", "Recharts", "Vitest (68 Tests)", "Render"],
@@ -502,7 +502,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     title: "CareerFlow — Full-Stack ATS Resume Analyzer & Mock Interview Platform",
     category: "Decoupled Microservices • ATS Resume Analytics & Mock Interview Studio",
     typeLabel: "Individual Project | 2025 – 2026",
-    statusLabel: "Live in Production (Vercel & Render)",
+    statusLabel: "Live demo (Vercel & Render)",
     executiveHighlights: [
       {
         icon: "fa-solid fa-server",
@@ -552,7 +552,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
 +-----------------------------------+`,
     modules: [
       {
-        name: "Industrial ATS Resume Scanner (/ats-checker)",
+        name: "ATS Resume Scanner (/ats-checker)",
         desc: "Analyzes resumes against job descriptions with dual scoring: Job Match % via Cosine Similarity and ATS Format Health. Categorizes missing skills into Languages, Frameworks, Databases, DevOps, and Architecture.",
         highlights: ["TF-IDF semantic vectorization", "Real-time keyword frequency audit", "Direct ATS skill transfer to CV Builder"]
       },
@@ -568,7 +568,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       },
       {
         name: "Core API Gateway & Security",
-        desc: "Java 21 Spring Boot 3 enterprise gateway featuring token-bucket rate limiting (10 req/min/IP), OpenAPI / Swagger 3.0 documentation, and secure candidate session authentication.",
+        desc: "Java 21 Spring Boot 3 API gateway featuring token-bucket rate limiting (10 req/min/IP), OpenAPI / Swagger 3.0 documentation, and secure candidate session authentication.",
         highlights: ["Sub-50MB memory footprint", "Token-bucket sliding window", "Full Swagger UI interactive docs"]
       }
     ],
@@ -603,7 +603,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       {
         layer: "☕ Core Backend Gateway",
         technologies: ["Java 21", "Spring Boot 3.3.4", "Spring Data JPA", "Hibernate", "HikariCP", "Swagger UI"],
-        role: "Enterprise REST gateway, candidate session auth, sliding-window rate limiter, and cloud persistence."
+        role: "REST gateway, candidate session auth, sliding-window rate limiter, and cloud persistence."
       },
       {
         layer: "🐍 AI / NLP Worker",
@@ -629,7 +629,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     title: "Pulse AI Blog Engine — Content Publishing Platform & MVC Architecture",
     category: "Content Publishing Platform & MVC Architecture",
     typeLabel: "Individual Project | 2025 – 2026",
-    statusLabel: "Live in Production (Render)",
+    statusLabel: "Live demo (Render)",
     role: "Full-Stack Software Engineer",
     methodology: "Clean MVC Pattern & Automated CodeQL CI/CD",
     tags: ["PHP 8", "MySQL", "SQLite (PDO)", "Google Gemini API", "Docker", "GitHub Actions", "CodeQL", "Tailwind CSS", "Web Speech API"],
@@ -731,7 +731,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
   },
   'robotic-sorting': {
     title: "Automated Robotic Sorting System — Dual-Microcontroller Mechatronic Platform",
-    category: "Mechatronics & Embedded Systems • Autonomous Industrial Robotics",
+    category: "Mechatronics & Embedded Systems • Autonomous Robotics",
     typeLabel: "Level 1 Hardware Engineering Project | 2024 – 2025",
     statusLabel: "Validated Physical Prototype (UoM FIT)",
     executiveHighlights: [
@@ -759,7 +759,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     role: "Hardware Systems & Firmware Engineer",
     methodology: "Hardware-Software Co-Design, Kinematic Calibration & Embedded Testing",
     tags: ["Embedded C++", "Arduino Mega 2560", "Arduino Uno", "UART Serial Bus", "NEMA 17 Steppers", "A4988 Drivers", "MFRC522 RFID (SPI)", "HC-SR04 Ultrasonic", "TowerPro MG995 Servos", "EasyEDA PCB"],
-    description: "An industrial-grade autonomous sorting conveyor platform designed and constructed from the ground up. Features a 4-DOF articulated robotic arm, a dual-microcontroller distributed architecture communicating via asynchronous 9600-baud UART serial, non-contact RFID item identification, servo-driven mechanical diverter chutes, and ultrasonic bin capacity monitoring. Built and demonstrated as part of the Level 1 Hardware Project at the Faculty of Information Technology, University of Moratuwa.",
+    description: "An autonomous sorting conveyor platform designed and constructed from the ground up. Features a 4-DOF articulated robotic arm, a dual-microcontroller distributed architecture communicating via asynchronous 9600-baud UART serial, non-contact RFID item identification, servo-driven mechanical diverter chutes, and ultrasonic bin capacity monitoring. Built and demonstrated as part of the Level 1 Hardware Project at the Faculty of Information Technology, University of Moratuwa.",
     problemStatement: "Manual parcel and component categorization in logistics facilities is labor-intensive, error-prone, and hazardous. Traditional single-MCU setups frequently suffer from latency bottlenecks and blocking motor timing delays when attempting concurrent kinematic arm trajectories and continuous high-speed conveyor scanning.",
     solutionOverview: "Engineered a distributed dual-microcontroller embedded platform. Dedicated an Arduino Uno to real-time kinematic calculations, microswitch origin homing, and step-accurate pick-and-place gripper actuation. Coupled it with an Arduino Mega 2560 managing conveyor indexing, RFID scanning, servo diversion, and closed-loop ultrasonic capacity protection synchronized via non-blocking UART events.",
     architecture: `+-----------------------------------------------------------------------------------+
@@ -885,7 +885,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     role: "Booking & Spatial Quoting (Module 3)",
     methodology: "Microservices Architecture, Contract-First APIs & Agile Teamwork",
     tags: ["Java 21", "Spring Boot 3.5", "Spring Data JPA", "Next.js 15", "TypeScript", "PostgreSQL (PostGIS)", "RabbitMQ", "Docker Compose", "JUnit 5", "Vitest", "Tailwind CSS"],
-    description: "SwiftDrop is an enterprise-grade island-wide parcel delivery and courier logistics management system designed and engineered to replace legacy manual dispatch operations. Built as a collaborative 10-person enterprise microservices platform, the system supports multi-role access (Customers, Approved Merchants, Couriers, and Dispatchers) with real-time tracking, automated assignment, and asynchronous notification workflows.",
+    description: "SwiftDrop is an island-wide parcel delivery and courier logistics management system designed and engineered to replace legacy manual dispatch operations. Built as a collaborative 10-person enterprise microservices platform, the system supports multi-role access (Customers, Approved Merchants, Couriers, and Dispatchers) with real-time tracking, automated assignment, and asynchronous notification workflows.",
     problemStatement: "Traditional courier operations suffer from manual phone bookings, lack of package visibility, uncoordinated courier dispatches, and loss of revenue due to inaccurate volumetric weight calculations and un-audited parcel status updates.",
     solutionOverview: "Architected a decoupled microservices platform. Implemented a robust parcel service enforcing legal lifecycle transitions, volumetric pricing with PostGIS spatial geometry, automated ZXing QR shipping labels for mobile tracking, and transactional outbox event publishing to RabbitMQ for asynchronous notifications and webhooks.",
     architecture: `+-----------------------------------------------------------------------------------+
@@ -955,7 +955,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       },
       {
         title: "Zero-Vulnerability TypeScript & Linting",
-        desc: "Clean tsc --noEmit and ESLint compilation ensuring strict type safety and high enterprise code quality.",
+        desc: "Clean tsc --noEmit and ESLint compilation ensuring strict type safety and consistent code quality.",
         icon: "fa-shield-halved"
       }
     ],

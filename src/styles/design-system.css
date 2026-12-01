@@ -633,46 +633,8 @@ code, kbd, pre, .mono { font-family: var(--font-mono); }
 .rca-launcher-item > span:nth-child(2) > span { font-size: 0.74rem; color: var(--text-muted); }
 .rca-sev { font-size: 0.66rem; color: #f87171; white-space: nowrap; }
 
-/* ---------- GitHub telemetry card ---------- */
-.gh-card {
-    display: grid;
-    grid-template-columns: 1.2fr 1fr 1.2fr;
-    gap: 20px 28px;
-    align-items: center;
-    margin: 0 0 32px;
-    padding: 20px 22px;
-    border: 1px solid var(--card-border);
-    border-radius: 12px;
-    background: var(--surface);
-}
-
-.gh-card-head { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
-.gh-card-user { display: flex; align-items: center; gap: 12px; color: var(--text-primary); }
-.gh-card-user > i { font-size: 1.8rem; }
-.gh-card-user > span { display: flex; flex-direction: column; gap: 3px; }
-.gh-card-user strong { font-size: 0.95rem; font-weight: 600; }
-.gh-card-status { display: inline-flex; align-items: center; gap: 6px; font-size: 0.72rem; color: var(--text-muted); }
-.gh-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--text-muted); }
-.gh-dot.is-live { background: var(--primary-color); box-shadow: 0 0 0 3px rgba(var(--primary-rgb), 0.18); }
-.gh-card-link { padding: 7px 12px !important; font-size: 0.8rem !important; }
-
-.gh-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.gh-stats > div { border-left: 1px solid var(--card-border); padding-left: 12px; }
-.gh-stats dt { font-size: 0.72rem; color: var(--text-muted); }
-.gh-stats dd { font-size: 1.5rem; font-weight: 600; color: var(--text-primary); line-height: 1.2; }
-
-.gh-langs { display: flex; flex-direction: column; gap: 10px; }
-.gh-langs-label { font-size: 0.74rem; color: var(--text-muted); }
-.gh-langs-bar { display: flex; height: 6px; border-radius: 3px; overflow: hidden; gap: 2px; background: var(--bg-secondary); }
-.gh-langs-bar span { display: block; height: 100%; }
-.gh-langs-list { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 0.82rem; color: var(--text-secondary); }
-.gh-langs-list li { display: inline-flex; align-items: center; gap: 6px; }
-.gh-lang-dot { width: 8px; height: 8px; border-radius: 50%; }
-.gh-lang-share { font-size: 0.72rem; color: var(--text-muted); }
-
-@media (max-width: 900px) {
-    .gh-card { grid-template-columns: 1fr; }
-}
+/* ---------- GitHub repositories link ---------- */
+.gh-repos-link { display: flex; justify-content: center; margin: 0 0 32px; }
 
 @media (min-width: 1100px) {
     .project-jump { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
