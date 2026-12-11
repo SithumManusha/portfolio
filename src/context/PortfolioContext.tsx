@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { allCertifications, leadershipActivities, skillsCategories } from '../data';
 import type { CertificationItem } from '../data';
+import { trackEvent } from '../lib/analytics';
 
 function usePortfolioState() {
   // Theme state
@@ -34,6 +35,28 @@ function usePortfolioState() {
   const [activeBugAuditId, setActiveBugAuditId] = useState<string | null>(null);
   const [previewCert, setPreviewCert] = useState<CertificationItem | null>(null);
   const [isCvPreviewOpen, setIsCvPreviewOpen] = useState(false);
+
+  // "Ask my portfolio" assistant and terminal mode
+  const [isAskOpen, setIsAskOpen] = useState(false);
+  const [askSeed, setAskSeed] = useState<string | null>(null);
+  const [isTerminalOpen, setIsTerminalOpen] = useState(false);
+  const openAsk = (question?: string) => {
+    setAskSeed(question ?? null);
+    setIsAskOpen(true);
+    trackEvent('Ask Open');
+  };
+  const openTerminal = () => {
+    setIsTerminalOpen(true);
+    trackEvent('Terminal Open');
+  };
+
+  // Analytics: which projects recruiters open
+  useEffect(() => {
+    if (activeProjectId) trackEvent('Project Open', { project: activeProjectId });
+  }, [activeProjectId]);
+  useEffect(() => {
+    if (isCvPreviewOpen) trackEvent('CV Preview');
+  }, [isCvPreviewOpen]);
 
   // Project Carousel (චක්‍රය) state
   const [projectSlideIndex, setProjectSlideIndex] = useState(0);
@@ -148,18 +171,20 @@ function usePortfolioState() {
 
   // Prevent background scroll when any modal is open
   useEffect(() => {
-    if (activeProjectId || activeBugAuditId || previewCert || isCvPreviewOpen) {
+    if (activeProjectId || activeBugAuditId || previewCert || isCvPreviewOpen || isTerminalOpen) {
       document.body.style.overflow = 'hidden';
     } else {
       document.body.style.overflow = 'auto';
     }
-  }, [activeProjectId, activeBugAuditId, previewCert, isCvPreviewOpen]);
+  }, [activeProjectId, activeBugAuditId, previewCert, isCvPreviewOpen, isTerminalOpen]);
 
   // ESC key to close any active modal
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
-        if (isCvPreviewOpen) setIsCvPreviewOpen(false);
+        if (isTerminalOpen) setIsTerminalOpen(false);
+        else if (isAskOpen) setIsAskOpen(false);
+        else if (isCvPreviewOpen) setIsCvPreviewOpen(false);
         else if (previewCert) setPreviewCert(null);
         else if (activeProjectId) setActiveProjectId(null);
         else if (activeBugAuditId) setActiveBugAuditId(null);
@@ -167,7 +192,7 @@ function usePortfolioState() {
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [activeProjectId, activeBugAuditId, previewCert, isCvPreviewOpen]);
+  }, [activeProjectId, activeBugAuditId, previewCert, isCvPreviewOpen, isTerminalOpen, isAskOpen]);
 
   // Hash smooth scroll listener
   useEffect(() => {
@@ -193,6 +218,7 @@ function usePortfolioState() {
 
   const handleDownloadCV = async (e: React.MouseEvent) => {
     e.preventDefault();
+    trackEvent('CV Download');
     showToast("Downloading Sithum's Official CV... 📥", "info");
 
     try {
@@ -290,7 +316,7 @@ function usePortfolioState() {
     visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: 'easeOut' as const } }
   };
 
-  return { theme, setTheme, scrollProgress, setScrollProgress, navbarScrolled, setNavbarScrolled, isCommandPaletteOpen, setIsCommandPaletteOpen, activeSection, setActiveSection, isMobileMenuOpen, setIsMobileMenuOpen, isLoading, setIsLoading, activeProjectId, setActiveProjectId, activeBugAuditId, setActiveBugAuditId, previewCert, setPreviewCert, isCvPreviewOpen, setIsCvPreviewOpen, projectSlideIndex, setProjectSlideIndex, isPlayingQaVideo, setIsPlayingQaVideo, certFilter, setCertFilter, certStartIndex, setCertStartIndex, skillsStartIndex, setSkillsStartIndex, leadershipStartIndex, setLeadershipStartIndex, toasts, setToasts, handleCardMouseMove, handleCardMouseLeave, showToast, toggleTheme, showBackToTop, setShowBackToTop, handleBackToTop, handleDownloadCV, handleContactSubmit, maxSkillsStart, visibleSkills, filteredCerts, maxCertStart, visibleCerts, maxLeadershipStart, visibleLeadership, sectionVariants };
+  return { theme, setTheme, scrollProgress, setScrollProgress, navbarScrolled, setNavbarScrolled, isCommandPaletteOpen, setIsCommandPaletteOpen, activeSection, setActiveSection, isMobileMenuOpen, setIsMobileMenuOpen, isLoading, setIsLoading, activeProjectId, setActiveProjectId, activeBugAuditId, setActiveBugAuditId, previewCert, setPreviewCert, isCvPreviewOpen, setIsCvPreviewOpen, projectSlideIndex, setProjectSlideIndex, isPlayingQaVideo, setIsPlayingQaVideo, certFilter, setCertFilter, certStartIndex, setCertStartIndex, skillsStartIndex, setSkillsStartIndex, leadershipStartIndex, setLeadershipStartIndex, toasts, setToasts, handleCardMouseMove, handleCardMouseLeave, showToast, toggleTheme, showBackToTop, setShowBackToTop, handleBackToTop, handleDownloadCV, handleContactSubmit, maxSkillsStart, visibleSkills, filteredCerts, maxCertStart, visibleCerts, maxLeadershipStart, visibleLeadership, sectionVariants, isAskOpen, setIsAskOpen, askSeed, setAskSeed, openAsk, isTerminalOpen, setIsTerminalOpen, openTerminal };
 }
 
 export type PortfolioState = ReturnType<typeof usePortfolioState>;

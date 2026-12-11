@@ -58,7 +58,7 @@ export function Hero() {
 
         <div className="hero-img-wrapper" style={{ display: 'flex', justifyContent: 'flex-end', width: '100%' }}>
           <div className="hero-img-container" style={{ marginLeft: 'auto', marginRight: 0 }}>
-            <img fetchPriority="high" src="/sithum_full.jpg" alt="Sithum Manusha" style={{ objectPosition: 'center 12%', width: '100%', height: '100%', objectFit: 'cover' }} />
+            <img fetchPriority="high" src="/sithum_full.webp" width={681} height={1024} alt="Sithum Manusha" style={{ objectPosition: 'center 12%', width: '100%', height: '100%', objectFit: 'cover' }} />
           </div>
           <div className="hero-bg-shapes">
             <div className="shape shape-1"></div>

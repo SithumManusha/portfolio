@@ -23,6 +23,8 @@ interface CommandPaletteProps {
   toggleTheme: () => void;
   theme: string;
   showToast: (message: string, type?: 'success' | 'info' | 'warning') => void;
+  onOpenAsk?: () => void;
+  onOpenTerminal?: () => void;
 }
 
 export const CommandPalette: React.FC<CommandPaletteProps> = ({
@@ -35,6 +37,8 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
   toggleTheme,
   theme,
   showToast,
+  onOpenAsk,
+  onOpenTerminal,
 }) => {
   const [query, setQuery] = useState('');
   const [selectedIndex, setSelectedIndex] = useState(0);
@@ -290,6 +294,24 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       action: () => copyToClipboard('+94775520570', 'Phone (+94 77 552 0570)')
     },
     {
+      id: 'act-ask-ai',
+      title: 'Ask my portfolio (AI assistant)',
+      subtitle: 'Ask about skills, projects, availability or contact details',
+      category: 'Actions',
+      icon: 'fa-solid fa-wand-magic-sparkles',
+      keywords: ['ai', 'chat', 'assistant', 'question', 'gemini'],
+      action: () => { onClose(); onOpenAsk?.(); }
+    },
+    {
+      id: 'act-terminal',
+      title: 'Open terminal mode',
+      subtitle: 'Explore this portfolio with commands like help, projects, cv',
+      category: 'Actions',
+      icon: 'fa-solid fa-terminal',
+      keywords: ['terminal', 'cli', 'shell', 'console', 'developer'],
+      action: () => { onClose(); onOpenTerminal?.(); }
+    },
+    {
       id: 'act-toggle-theme',
       title: `Switch to ${theme === 'dark' ? 'Light' : 'Dark'} Mode`,
       subtitle: `Current active theme is ${theme.toUpperCase()}`,
@@ -324,7 +346,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
         window.open('https://linkedin.com/in/sithum-manusha', '_blank');
       }
     }
-  ], [onClose, onSelectProject, onDownloadCV, onPreviewCV, onOpenBugAudit, toggleTheme, theme, showToast]);
+  ], [onClose, onSelectProject, onDownloadCV, onPreviewCV, onOpenBugAudit, toggleTheme, theme, showToast, onOpenAsk, onOpenTerminal]);
 
   // Filter commands by query
   const filteredCommands = useMemo(() => {

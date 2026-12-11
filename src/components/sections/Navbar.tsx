@@ -1,7 +1,9 @@
 import { usePortfolio } from '../../context/PortfolioContext';
+import { shortcutLabel } from '../../lib/platform';
 
 export function Navbar() {
-  const { theme, scrollProgress, navbarScrolled, setIsCommandPaletteOpen, activeSection, isMobileMenuOpen, setIsMobileMenuOpen, toggleTheme } = usePortfolio();
+  const { theme, scrollProgress, navbarScrolled, setIsCommandPaletteOpen, activeSection, isMobileMenuOpen, setIsMobileMenuOpen, toggleTheme, openTerminal } = usePortfolio();
+  const keys = shortcutLabel();
   return (
     <>
       {/* Scroll Progress Indicator */}
@@ -82,16 +84,27 @@ export function Navbar() {
             <button 
               className="cmd-k-btn" 
               onClick={() => setIsCommandPaletteOpen(true)}
-              title="Quick Search & Command Menu (Ctrl + K)"
+              title={`Search projects, sections and actions (${keys})`}
+              aria-label={`Open command menu (${keys})`}
             >
-              <i className="fa-solid fa-terminal" style={{ fontSize: '0.78rem' }}></i>
-              <span style={{ fontSize: '0.80rem', fontWeight: 600 }}>Command</span>
-              <kbd>⌘K</kbd>
+              <i className="fa-solid fa-magnifying-glass" style={{ fontSize: '0.78rem' }}></i>
+              <span className="cmd-k-label">Search</span>
+              <kbd>{keys}</kbd>
+            </button>
+            <button
+              type="button"
+              className="nav-icon-btn"
+              onClick={openTerminal}
+              title="Terminal mode"
+              aria-label="Open terminal mode"
+            >
+              <i className="fa-solid fa-terminal"></i>
             </button>
             <button 
               className="theme-toggle" 
               id="theme-toggle" 
-              aria-label="Toggle Theme"
+              aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+              title={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
               onClick={toggleTheme}
             >
               <i className={`fa-solid ${theme === 'dark' ? 'fa-sun' : 'fa-moon'}`}></i>
