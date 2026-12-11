@@ -4,15 +4,16 @@ import { isFestiveSeason } from '../../lib/season';
 type Kind = 'dot' | 'flake' | 'star';
 
 /** Falling winter decorations (snow dots, snowflakes, small stars) on one canvas.
- *  Only 1 Dec - 6 Jan. Static (no movement) for reduced-motion users; paused in background tabs. */
+ *  Only 1 Dec - 6 Jan. Slower for reduced-motion users; paused in background tabs. */
 function WinterCanvas() {
   const ref = useRef<HTMLCanvasElement>(null);
 
   useEffect(() => {
     const canvas = ref.current;
     if (!canvas) return;
-    // Reduced motion (e.g. Windows "Animation effects" off): draw once, no movement.
-    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Always animate (owner's choice). With reduced motion (e.g. Windows "Animation effects" off) fall slower.
+    const still = false;
+    const speed = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0.6 : 1;
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
@@ -84,7 +85,7 @@ function WinterCanvas() {
       ctx.lineCap = 'round';
       for (const p of items) {
         if (!still) {
-          p.y += p.vy * scale;
+          p.y += p.vy * scale * speed;
           p.drift += 0.01;
           p.rot += p.spin;
           p.twinkle += 0.05;
