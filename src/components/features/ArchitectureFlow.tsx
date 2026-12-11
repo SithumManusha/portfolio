@@ -4,6 +4,7 @@ import { projectDetailsData } from '../../data';
 // Edge labels describe how each layer talks to the next. They are taken from
 // the verified project write-ups (tech layers + architecture paragraphs).
 const EDGE_LABELS: Record<string, string[]> = {
+  ruwanara: ['REST + JWT', 'Prisma ORM', ''],
   ryzera: ['REST /sync + Socket.io', 'Prisma ORM', 'Vercel deploy'],
   swiftdrop: ['REST API', 'Outbox → RabbitMQ', ''],
   careerflow: ['REST', 'Async worker calls', ''],

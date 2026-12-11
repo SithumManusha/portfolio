@@ -68,6 +68,20 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
   const commands: CommandItem[] = useMemo(() => [
     // 1. Projects (exact Master CV order)
     {
+      id: 'proj-ruwanara',
+      title: 'Ruwanara Royal Majestry — Hotel & Event Reservation Platform',
+      subtitle: 'React, Tailwind CSS, Node.js, Express, Prisma, PostgreSQL (Neon), JWT',
+      category: 'Projects',
+      icon: 'fa-solid fa-champagne-glasses',
+      badge: 'Group Project',
+      keywords: ['ruwanara', 'hotel', 'hall', 'wedding', 'reservation', 'booking', 'express', 'prisma', 'react'],
+      action: () => {
+        onClose();
+        onSelectProject('ruwanara');
+        navigateTo('#project-ruwanara');
+      }
+    },
+    {
       id: 'proj-ryzera',
       title: 'Super POS — Multi-Branch Offline-First Retail POS',
       subtitle: 'IndexedDB, LWW Sync, Socket.io telemetry, Next.js, NestJS, Turborepo',
