@@ -684,6 +684,9 @@ export function ProjectModal() {
                         </p>
                       </div>
                       <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center' }}>
+                        <a href="https://swiftdrop-zentrix.duckdns.org" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '8px 18px', fontSize: '0.85rem' }}>
+                          <i className="fa-solid fa-rocket" style={{ marginRight: '6px' }}></i> Live Demo
+                        </a>
                         <a href="https://github.com/RJSoori/SwiftDrop" target="_blank" rel="noopener noreferrer" className="btn btn-secondary" style={{ padding: '8px 18px', fontSize: '0.85rem' }}>
                           <i className="fa-brands fa-github" style={{ marginRight: '6px' }}></i> Source Code (GitHub)
                         </a>
