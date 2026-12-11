@@ -1,7 +1,11 @@
-import { useEffect } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { ProjectQuickJump, quickJumpLock } from '../features/ProjectQuickJump';
 import { projectsData } from '../../data';
+import { Pager } from '../features/Pager';
+
+const PAGE_SIZE = 3;
+const PAGE_COUNT = Math.ceil(projectsData.length / PAGE_SIZE);
 import { usePortfolio } from '../../context/PortfolioContext';
 
 type Project = (typeof projectsData)[number];
@@ -182,7 +186,36 @@ function ProjectCard({ project, featured }: { project: Project; featured: boolea
 }
 
 export function Projects() {
-  const { sectionVariants, setProjectSlideIndex } = usePortfolio();
+  const { sectionVariants, projectSlideIndex, setProjectSlideIndex } = usePortfolio();
+  const [page, setPage] = useState(0);
+  const gridRef = useRef<HTMLDivElement>(null);
+  const visible = projectsData.slice(page * PAGE_SIZE, page * PAGE_SIZE + PAGE_SIZE);
+
+  // A quick-jump pill (or a #project-... link) for a card on another page switches to that page.
+  useEffect(() => {
+    const target = Math.floor(projectSlideIndex / PAGE_SIZE);
+    if (projectSlideIndex >= 0 && target !== page) setPage(target);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [projectSlideIndex]);
+
+  useEffect(() => {
+    const fromHash = () => {
+      const idx = projectsData.findIndex(p => `#project-${p.id}` === window.location.hash);
+      if (idx === -1) return;
+      setPage(Math.floor(idx / PAGE_SIZE));
+      setTimeout(() => document.getElementById(`project-${projectsData[idx].id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80);
+    };
+    fromHash();
+    window.addEventListener('hashchange', fromHash);
+    return () => window.removeEventListener('hashchange', fromHash);
+  }, []);
+
+  const changePage = (p: number) => {
+    quickJumpLock.until = Date.now() + 1200;
+    setPage(p);
+    setProjectSlideIndex(p * PAGE_SIZE);
+    gridRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
 
   // Highlight the quick-jump pill of the card that sits in the middle of the viewport.
   useEffect(() => {
@@ -202,7 +235,7 @@ export function Projects() {
       if (el) observer.observe(el);
     });
     return () => observer.disconnect();
-  }, [setProjectSlideIndex]);
+  }, [setProjectSlideIndex, page]);
   return (
     <motion.section
       className="projects"
@@ -229,11 +262,13 @@ export function Projects() {
       {/* Quick-jump bar: all 7 systems, scrolls to each card */}
       <ProjectQuickJump />
 
-      <div className="pgrid">
-        {projectsData.map((project, idx) => (
+      <div className="pgrid" ref={gridRef} style={{ scrollMarginTop: '90px' }}>
+        {visible.map((project, idx) => (
           <ProjectCard key={project.id} project={project} featured={idx === 0} />
         ))}
       </div>
+
+      <Pager page={page} pageCount={PAGE_COUNT} total={projectsData.length} pageSize={PAGE_SIZE} onChange={changePage} label="projects" />
     </motion.section>
   );
 }
