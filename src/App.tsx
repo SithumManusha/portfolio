@@ -5,6 +5,7 @@ import { PortfolioProvider, usePortfolio } from './context/PortfolioContext';
 import { Navbar } from './components/sections/Navbar';
 import { Hero } from './components/sections/Hero';
 import { Bento } from './components/sections/Bento';
+import { FestiveDecor } from './components/features/Festive';
 import { Education } from './components/sections/Education';
 import { Skills } from './components/sections/Skills';
 import { Certifications } from './components/sections/Certifications';
@@ -74,6 +75,7 @@ function AskLauncher() {
 function PortfolioPage() {
   return (
     <MotionConfig reducedMotion="user">
+      <FestiveDecor />
       <Navbar />
       <Hero />
       <Bento />
