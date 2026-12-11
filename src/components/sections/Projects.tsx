@@ -16,7 +16,7 @@ const MOCKUP_URLS: Record<string, string> = {
   ledgerly: 'ledgerly-nine-rust.vercel.app',
   careerflow: 'careerflow-pink.vercel.app',
   'pulse-ai': 'pulse-ai-blog-engine.azurewebsites.net',
-  swiftdrop: 'github.com/RJSoori/SwiftDrop',
+  swiftdrop: 'swiftdrop-zentrix.duckdns.org',
   'automation-qa': 'github.com/SithumManusha/AutomationExercise-Playwright-TS',
   'robotic-sorting': 'github.com/SithumManusha/robotic-sorting-system',
 };

@@ -89,6 +89,7 @@ export const projectsData: ProjectItem[] = [
     image: '/swiftdrop_3d_showcase.webp?v=real_home_v3',
     alt: 'SwiftDrop Microservices Logistics Platform 3D Interface Showcase',
     tags: ['Java 21', 'Spring Boot 3.5', 'Spring Data JPA', 'Next.js 15', 'TypeScript', 'PostgreSQL (PostGIS)', 'RabbitMQ', 'Docker Compose', 'JUnit 5', 'Vitest', 'Tailwind CSS'],
+    liveUrl: 'https://swiftdrop-zentrix.duckdns.org',
     githubUrl: 'https://github.com/RJSoori/SwiftDrop',
     detailsId: 'swiftdrop',
     featurePills: [

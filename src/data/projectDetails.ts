@@ -926,7 +926,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     title: "SwiftDrop — Microservices Logistics Platform",
     category: "Microservices Architecture • Booking & Spatial Quoting",
     typeLabel: "Group Project — Booking & Spatial Quoting (UoM FIT Group 03 Zentrix) | 2026",
-    statusLabel: "Validated Microservices Stack (GitHub)",
+    statusLabel: "Live (team deployment on Google Kubernetes Engine)",
     executiveHighlights: [
       {
         icon: "fa-solid fa-server",
@@ -1054,6 +1054,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       description: "PostgreSQL schema with PostGIS polygon geometry for delivery zones, foreign key integrity on status history, and transactional outbox event storage."
     },
     image: "/swiftdrop_3d_showcase.webp?v=real_home_v3",
-    github: "https://github.com/RJSoori/SwiftDrop"
+    github: "https://github.com/RJSoori/SwiftDrop",
+    liveDemo: "https://swiftdrop-zentrix.duckdns.org"
   }
 };
