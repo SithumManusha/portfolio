@@ -34,7 +34,8 @@ export function ProjectQuickJump() {
               e.preventDefault();
               quickJumpLock.until = Date.now() + 1200;
               setProjectSlideIndex(index);
-              document.getElementById(`project-${project.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              // The card may be on another page; wait for it to render before scrolling.
+              setTimeout(() => document.getElementById(`project-${project.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
             }}
           >
             <span>{SHORT_LABELS[project.id] ?? project.title}</span>

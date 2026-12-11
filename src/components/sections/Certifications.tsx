@@ -1,8 +1,15 @@
+import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
+import { Pager, usePageSize } from '../features/Pager';
 import { usePortfolio } from '../../context/PortfolioContext';
 
 export function Certifications() {
   const { setPreviewCert, certFilter, setCertFilter, handleCardMouseMove, handleCardMouseLeave, filteredCerts, sectionVariants } = usePortfolio();
+  const pageSize = usePageSize(3, 2);
+  const [page, setPage] = useState(0);
+  const pageCount = Math.ceil(filteredCerts.length / pageSize);
+  useEffect(() => { setPage(0); }, [certFilter, pageSize]);
+  const visibleCerts = filteredCerts.slice(page * pageSize, page * pageSize + pageSize);
   return (
     <>
       {/* Certifications Section */}
@@ -58,7 +65,7 @@ export function Certifications() {
         </div>
 
         <div className="certs-grid certs-grid-all">
-          {filteredCerts.map(cert => (
+          {visibleCerts.map(cert => (
             <motion.div 
               key={cert.id}
               layout
@@ -130,6 +137,8 @@ export function Certifications() {
             </motion.div>
           ))}
         </div>
+
+        <Pager page={page} pageCount={pageCount} total={filteredCerts.length} pageSize={pageSize} onChange={setPage} label="certificates" />
 
       </motion.section>
     </>
