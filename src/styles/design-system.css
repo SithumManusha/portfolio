@@ -987,3 +987,23 @@ section[id], [id="home"], [id^="project-"] { scroll-margin-top: 88px; }
 }
 .pager-dot.is-active { background: var(--primary-color); transform: scale(1.25); }
 .pager-count { font-size: 0.82rem; color: var(--text-secondary); min-width: 64px; text-align: center; }
+
+/* ---------- Compact paged project grid: 3 equal cards per page ---------- */
+.pgrid.is-paged { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.pgrid.is-paged .pgrid-body { padding: 18px; }
+.pgrid.is-paged .pgrid-title { font-size: 1.2rem; }
+.pgrid.is-paged .pgrid-desc {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    font-size: 0.88rem;
+}
+/* Full contribution list stays in "Project Details"; the card keeps the role badge */
+.pgrid.is-paged .cv-highlights-list { display: none; }
+.pgrid.is-paged .project-cv-highlights-box { padding: 10px 12px; margin-bottom: 12px; }
+.pgrid.is-paged .pgrid-media-body { aspect-ratio: 16 / 10; min-height: 0; padding: 36px 10px 44px; }
+.pgrid.is-paged .pgrid-pills { display: none; }
+.pgrid.is-paged .pgrid-actions { flex-wrap: wrap; gap: 8px; }
+.pgrid.is-paged .pgrid-actions .btn { padding: 7px 12px; font-size: 0.8rem; }
+@media (max-width: 1024px) { .pgrid.is-paged { grid-template-columns: 1fr; } }

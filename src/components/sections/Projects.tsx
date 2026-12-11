@@ -262,9 +262,9 @@ export function Projects() {
       {/* Quick-jump bar: all 7 systems, scrolls to each card */}
       <ProjectQuickJump />
 
-      <div className="pgrid" ref={gridRef} style={{ scrollMarginTop: '90px' }}>
-        {visible.map((project, idx) => (
-          <ProjectCard key={project.id} project={project} featured={idx === 0} />
+      <div className="pgrid is-paged" ref={gridRef} style={{ scrollMarginTop: '90px' }}>
+        {visible.map((project) => (
+          <ProjectCard key={project.id} project={project} featured={false} />
         ))}
       </div>
 
