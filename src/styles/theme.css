@@ -1,89 +1,90 @@
 /* ==========================================================================
-   2027 colour refresh: midnight + violet/cyan "aurora" accents.
-   Loaded last; only re-tokens colours and adds a few modern touches.
+   2027 look "Warm Dark": charcoal + cream, amber-to-coral accent,
+   serif (Fraunces) headlines. Light mode = warm paper with the same accent.
+   Loaded last; only re-tokens colours and adds a few touches.
    Green stays for "live / available" status dots.
    ========================================================================== */
 
 :root,
 [data-theme="light"] {
-    --bg-primary: #f7f7fc;
-    --bg-secondary: #eeeff8;
-    --bg-gradient: #f7f7fc;
-    --surface: #ffffff;
-    --surface-raised: #fbfbff;
-    --card-bg: #ffffff;
-    --card-border: #e2e3f0;
-    --line-strong: #cdd0e4;
+    --bg-primary: #faf6ef;
+    --bg-secondary: #f2ece2;
+    --bg-gradient: #faf6ef;
+    --surface: #fffdf9;
+    --surface-raised: #ffffff;
+    --card-bg: #fffdf9;
+    --card-border: #e8dfd1;
+    --line-strong: #d6c9b6;
 
-    --text-primary: #0e1024;
-    --text-secondary: #4a4f6e;
-    --text-muted: #6b708e;
+    --text-primary: #1c1712;
+    --text-secondary: #5b5046;
+    --text-muted: #85796c;
 
-    --ink: #0e1024;
-    --ink-contrast: #ffffff;
+    --ink: #1c1712;
+    --ink-contrast: #faf6ef;
 
-    --primary-rgb: 92, 64, 230;         /* violet 600 */
-    --primary-color: #5c40e6;
-    --primary-hover: #4a2fd1;
-    --secondary-color: #0891b2;
-    --secondary-hover: #0e7490;
-    --accent-color: #0891b2;
-    --accent-violet: #9333ea;
-    --cyan-rgb: 8, 145, 178;
+    --primary-rgb: 194, 65, 12;         /* burnt orange */
+    --primary-color: #c2410c;
+    --primary-hover: #9a3412;
+    --secondary-color: #d9480f;
+    --secondary-hover: #b8390b;
+    --accent-color: #d9480f;
+    --accent-violet: #e8590c;
+    --cyan-rgb: 217, 72, 15;
 
-    --aurora-1: rgba(124, 92, 255, 0.14);
-    --aurora-2: rgba(8, 145, 178, 0.10);
-    --aurora-3: rgba(236, 72, 153, 0.07);
-    --snow-rgb: 125, 140, 205;
-    --star-rgb: 217, 160, 20;
+    --glow-1: rgba(245, 165, 36, 0.16);
+    --glow-2: rgba(249, 115, 82, 0.08);
+    --snow-rgb: 190, 160, 120;
+    --star-rgb: 217, 119, 6;
 }
 
 [data-theme="dark"] {
-    --bg-primary: #07080f;
-    --bg-secondary: #0e1020;
-    --bg-gradient: #07080f;
-    --surface: #0c0e1c;
-    --surface-raised: #121530;
-    --card-bg: #0c0e1c;
-    --card-border: #1d2140;
-    --line-strong: #2c3160;
+    --bg-primary: #141210;
+    --bg-secondary: #1c1916;
+    --bg-gradient: #141210;
+    --surface: #1a1714;
+    --surface-raised: #211d19;
+    --card-bg: #1a1714;
+    --card-border: #2d2823;
+    --line-strong: #3d362f;
 
-    --text-primary: #eef0ff;
-    --text-secondary: #a6abc8;
-    --text-muted: #727896;
+    --text-primary: #f4efe6;
+    --text-secondary: #b8ad9e;
+    --text-muted: #8a7f71;
 
-    --ink: #eef0ff;
-    --ink-contrast: #07080f;
+    --ink: #f4efe6;
+    --ink-contrast: #141210;
 
-    --primary-rgb: 151, 135, 255;       /* soft violet */
-    --primary-color: #9787ff;
-    --primary-hover: #b3a8ff;
-    --secondary-color: #38d9f5;         /* cyan */
-    --secondary-hover: #7be7fa;
-    --accent-color: #38d9f5;
-    --accent-violet: #c084fc;
-    --cyan-rgb: 56, 217, 245;
+    --primary-rgb: 245, 165, 36;        /* amber */
+    --primary-color: #f5a524;
+    --primary-hover: #fbbf24;
+    --secondary-color: #f97352;         /* coral */
+    --secondary-hover: #fb8f74;
+    --accent-color: #f97352;
+    --accent-violet: #f97352;
+    --cyan-rgb: 249, 115, 82;
 
-    --aurora-1: rgba(124, 92, 255, 0.22);
-    --aurora-2: rgba(56, 217, 245, 0.14);
-    --aurora-3: rgba(236, 72, 153, 0.10);
-    --snow-rgb: 235, 238, 255;
-    --star-rgb: 253, 224, 71;
+    --glow-1: rgba(245, 165, 36, 0.10);
+    --glow-2: rgba(249, 115, 82, 0.06);
+    --snow-rgb: 244, 239, 230;
+    --star-rgb: 245, 165, 36;
 }
 
-:root { --btn-gradient: linear-gradient(100deg, #5b3ff0, #9b3de8); }
+:root {
+    --btn-gradient: linear-gradient(100deg, #f5a524, #f97352);
+    --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+}
 
 /* "Available" status stays green */
 .radar-ping-dot { background: #10b981 !important; }
 .radar-ping-ring { border-color: rgba(16, 185, 129, 0.6) !important; background: rgba(16, 185, 129, 0.35) !important; }
 
-/* Soft aurora glow behind the top of the page */
+/* Warm glow behind the top of the page */
 [data-theme="dark"] body,
 [data-theme="light"] body {
     background-image:
-        radial-gradient(60rem 30rem at 85% -8rem, var(--aurora-1), transparent 70%),
-        radial-gradient(45rem 26rem at 5% 4rem, var(--aurora-2), transparent 70%),
-        radial-gradient(40rem 22rem at 55% 28rem, var(--aurora-3), transparent 70%);
+        radial-gradient(50rem 26rem at 90% -6rem, var(--glow-1), transparent 70%),
+        radial-gradient(40rem 22rem at 0% 6rem, var(--glow-2), transparent 70%);
     background-repeat: no-repeat;
 }
 .navbar,
@@ -91,28 +92,40 @@
 [data-theme="dark"] .navbar.scrolled,
 [data-theme="light"] .navbar,
 [data-theme="light"] .navbar.scrolled {
-    background: color-mix(in srgb, var(--bg-primary) 78%, transparent) !important;
+    background: color-mix(in srgb, var(--bg-primary) 80%, transparent) !important;
     backdrop-filter: blur(16px) saturate(140%);
     -webkit-backdrop-filter: blur(16px) saturate(140%);
 }
 
-/* Name in the hero gets the accent gradient again */
+/* Editorial serif headlines */
+.hero-title,
+.section-title,
+.pgrid-title,
+.bento-featured-body strong,
+.edu-degree {
+    font-family: var(--font-serif) !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.01em !important;
+}
 .hero .gradient-text,
 [data-theme="light"] .hero .gradient-text {
-    background: linear-gradient(100deg, var(--primary-color) 0%, var(--accent-violet) 45%, var(--secondary-color) 100%);
+    background: var(--btn-gradient);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
     color: transparent;
+    font-style: italic;
+    padding-right: 0.06em;
 }
+[data-theme="light"] .hero .gradient-text { background: linear-gradient(100deg, #d97706, #dc2626); -webkit-background-clip: text; background-clip: text; }
 
-/* Primary buttons: gradient fill */
+/* Primary buttons: amber-coral fill with dark text */
 .btn-primary {
     background: var(--btn-gradient) !important;
-    color: #fff !important;
+    color: #1c1712 !important;
     border-color: transparent !important;
 }
-.btn-primary:hover { filter: brightness(1.08); }
+.btn-primary:hover { filter: brightness(1.06); }
 
 /* Section accent bars and kickers pick up the gradient */
 .section-accent-bar {
@@ -139,6 +152,8 @@ button.bento-tile:hover::before, a.bento-tile:hover::before { opacity: 1; }
 button.bento-tile:hover, a.bento-tile:hover { border-color: transparent; }
 .bento-featured::before { z-index: 2 !important; }
 .bento-big {
+    font-family: var(--font-serif);
+    font-weight: 600;
     background: linear-gradient(100deg, var(--text-primary) 30%, var(--primary-color));
     -webkit-background-clip: text;
     background-clip: text;
@@ -156,8 +171,8 @@ button.bento-tile:hover, a.bento-tile:hover { border-color: transparent; }
     border-color: transparent !important;
     box-shadow: 0 12px 30px -10px rgba(var(--primary-rgb), 0.6) !important;
 }
-.ask-launcher i { color: #fff !important; }
-.ask-user { background: var(--btn-gradient) !important; }
+.ask-launcher, .ask-launcher i { color: #1c1712 !important; }
+.ask-user { background: var(--btn-gradient) !important; color: #1c1712 !important; }
 
 /* ---------- Festive season (1 Dec - 6 Jan) ---------- */
 .festive-snow {
