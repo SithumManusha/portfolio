@@ -1,6 +1,5 @@
 import { motion } from 'framer-motion';
 import { usePortfolio } from '../../context/PortfolioContext';
-import { FestiveGreeting } from '../features/Festive';
 
 export function Hero() {
   const { handleDownloadCV, setIsCvPreviewOpen } = usePortfolio();
@@ -15,7 +14,6 @@ export function Hero() {
         <div className="hero-glow hero-glow-1"></div>
         <div className="hero-glow hero-glow-2"></div>
         <div className="hero-content">
-          <FestiveGreeting />
           {/* Availability Status Badge with Pulsing Radar Ping */}
           <div className="hero-status-pill">
             <span className="radar-ping-wrapper">
