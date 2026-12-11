@@ -165,6 +165,6 @@ button.bento-tile:hover, a.bento-tile:hover { border-color: transparent; }
     inset: 0;
     width: 100vw;
     height: 100vh;
-    z-index: 5;
+    z-index: -1; /* behind the page content, above the page background */
     pointer-events: none;
 }
