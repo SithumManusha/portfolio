@@ -7,6 +7,7 @@ import { usePortfolio } from '../../context/PortfolioContext';
 type Project = (typeof projectsData)[number];
 
 const MOCKUP_URLS: Record<string, string> = {
+  ruwanara: 'ruwanara-royal-majestry-backend-sigma.vercel.app',
   ryzera: 'pos-system-pos-web-app.vercel.app',
   ledgerly: 'ledgerly-nine-rust.vercel.app',
   careerflow: 'careerflow-pink.vercel.app',
@@ -17,6 +18,7 @@ const MOCKUP_URLS: Record<string, string> = {
 };
 
 const DOMAIN_LABELS: Record<string, string> = {
+  ruwanara: 'Full-Stack Booking Platform',
   'robotic-sorting': 'Mechatronics & Embedded Architecture',
   'pulse-ai': 'Generative AI & MVC Architecture',
   swiftdrop: 'Microservices & Cloud',

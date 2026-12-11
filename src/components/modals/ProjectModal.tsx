@@ -282,6 +282,105 @@ export function ProjectModal() {
                       ))}
                     </div>
                   </>
+                ) : activeProjectId === 'ruwanara' ? (
+                  <>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '14px', marginBottom: '14px' }}>
+                      <div style={{ flex: '1 1 360px' }}>
+                        <h3 className="modal-project-title" style={{ margin: '0 0 6px 0', fontSize: '1.75rem', fontWeight: 800, color: 'var(--text-primary)' }}>
+                          Ruwanara Royal Majestry
+                        </h3>
+                        <p style={{ margin: 0, fontSize: '0.98rem', color: 'var(--primary-color)', fontWeight: 600, lineHeight: 1.4 }}>
+                          Hotel &amp; Event Reservation Platform (Group Project &mdash; Hall Reservations &bull; 2026)
+                        </p>
+                      </div>
+                      <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center' }}>
+                        <a href="https://ruwanara-royal-majestry-backend-sigma.vercel.app/" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '8px 18px', fontSize: '0.85rem' }}>
+                          <i className="fa-solid fa-rocket" style={{ marginRight: '6px' }}></i> Live Demo
+                        </a>
+                        <a href="https://github.com/Malze-26/RuwanaraRoyalMajestry" target="_blank" rel="noopener noreferrer" className="btn btn-secondary" style={{ padding: '8px 18px', fontSize: '0.85rem' }}>
+                          <i className="fa-brands fa-github" style={{ marginRight: '6px' }}></i> Source Code
+                        </a>
+                      </div>
+                    </div>
+
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '22px' }}>
+                      {project.tags.map(tech => (
+                        <span key={tech} style={{ 
+                          fontSize: '0.8rem', 
+                          background: theme === 'light' ? 'rgba(var(--primary-rgb), 0.1)' : 'rgba(var(--primary-rgb), 0.08)', 
+                          border: theme === 'light' ? '1px solid rgba(var(--primary-rgb), 0.35)' : '1px solid rgba(var(--primary-rgb), 0.25)', 
+                          color: 'var(--text-primary)', 
+                          padding: '4px 12px', 
+                          borderRadius: '20px', 
+                          fontWeight: 600 
+                        }}>
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+
+                    <hr style={{ border: 'none', borderTop: '1px solid var(--card-border)', margin: '20px 0' }} />
+
+                    <h4 style={{ margin: '0 0 14px 0', fontSize: '1.1rem', fontWeight: 800, color: 'var(--text-primary)', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                      <i className="fa-solid fa-layer-group" style={{ color: 'var(--primary-color)' }}></i> Architecture &amp; System Design
+                    </h4>
+                    <div style={{ 
+                      background: theme === 'light' ? 'rgba(var(--primary-rgb), 0.04)' : 'rgba(15, 23, 42, 0.75)',
+                      border: theme === 'light' ? '1px solid rgba(var(--primary-rgb), 0.2)' : '1px solid rgba(var(--primary-rgb), 0.25)',
+                      borderLeft: '4px solid #38bdf8',
+                      borderRadius: '12px',
+                      padding: '20px 24px',
+                      display: 'flex', 
+                      flexDirection: 'column', 
+                      gap: '14px', 
+                      fontSize: '0.95rem', 
+                      lineHeight: 1.72, 
+                      color: theme === 'light' ? '#334155' : '#e2e8f0',
+                      marginBottom: '22px',
+                      boxShadow: '0 4px 12px rgba(0, 0, 0, 0.15)'
+                    }}>
+                      <p style={{ margin: 0 }}>
+                        <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Ruwanara Royal Majestry</strong> is a hotel and event reservation platform built as a <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>University of Moratuwa</strong> 3rd-year team project. I owned the <strong style={{ color: theme === 'light' ? 'var(--primary-color)' : '#38bdf8', fontWeight: 700 }}>wedding and conference hall module</strong> end to end.
+                      </p>
+                      <p style={{ margin: 0 }}>
+                        The frontend uses <strong style={{ color: theme === 'light' ? 'var(--primary-color)' : '#38bdf8', fontWeight: 700 }}>React and Tailwind CSS</strong>, and the backend is a <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Node.js + Express</strong> REST API with <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>JWT</strong> role-based access, using <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Prisma ORM</strong> on a shared <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>PostgreSQL (Neon)</strong> database, deployed on <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Vercel</strong>.
+                      </p>
+                      <p style={{ margin: 0 }}>
+                        To prevent double bookings, availability is re-checked inside a <strong style={{ color: theme === 'light' ? 'var(--primary-color)' : '#38bdf8', fontWeight: 700 }}>database transaction</strong> and the date is locked once the advance payment is made through <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>PayHere</strong>. The team worked in Git feature branches with pull requests reviewed into a shared dev branch.
+                      </p>
+                    </div>
+
+                    <ArchitectureFlow projectId="ruwanara" />
+
+                    <h4 style={{ margin: '18px 0 16px 0', fontSize: '1.1rem', fontWeight: 800, color: 'var(--text-primary)', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                      <i className="fa-solid fa-circle-check" style={{ color: 'var(--primary-color)' }}></i> Key Capabilities
+                    </h4>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+                      {[
+                        { icon: "💍", title: "Hall Listings & Packages", desc: "Wedding and conference halls with Silver/Gold/Platinum per-plate packages, add-ons and live date availability" },
+                        { icon: "📅", title: "Book a Hall Visit", desc: "Customers pick an auto-confirmed time slot to see a hall before reserving it" },
+                        { icon: "🧑‍💼", title: "Staff Reservation Dashboard", desc: "Role-protected (JWT) dashboard where staff turn visits into reservations" },
+                        { icon: "🔒", title: "No Double Bookings", desc: "Availability re-checked inside a database transaction; date locked after the PayHere advance payment" },
+                        { icon: "🌿", title: "Team Git Workflow", desc: "Feature branches and reviewed pull requests into a shared dev branch, deployed on Vercel" }
+                      ].map((cap, capIdx) => (
+                        <div key={capIdx} style={{ 
+                          display: 'flex', 
+                          alignItems: 'flex-start', 
+                          gap: '12px', 
+                          background: theme === 'light' ? 'rgba(16, 185, 129, 0.04)' : 'rgba(255, 255, 255, 0.02)', 
+                          border: theme === 'light' ? '1px solid rgba(var(--primary-rgb), 0.2)' : '1px solid var(--card-border)', 
+                          borderRadius: '10px', 
+                          padding: '12px 16px' 
+                        }}>
+                          <span style={{ fontSize: '1.25rem', lineHeight: 1, marginTop: '2px', flexShrink: 0 }}>{cap.icon}</span>
+                          <div style={{ fontSize: '0.9rem', lineHeight: 1.5, color: 'var(--text-secondary)' }}>
+                            <strong style={{ color: 'var(--text-primary)', marginRight: '6px' }}>{cap.title}:</strong>
+                            {cap.desc}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </>
                 ) : activeProjectId === 'pulse-ai' ? (
                   <>
                     {/* Header: Title, Subtitle, and Quick Links */}

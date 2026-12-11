@@ -20,6 +20,32 @@ export interface ProjectItem {
 
 export const projectsData: ProjectItem[] = [
   {
+    id: 'ruwanara',
+    title: 'Ruwanara Royal Majestry',
+    category: 'Hotel & Event Reservation Platform · 2026',
+    teamBadge: {
+      type: 'duo',
+      label: 'Group Project — Hall Reservations',
+      role: 'Full-Stack Developer, Hall Reservations Module'
+    },
+    desc: 'A hotel and event reservation platform built as a University of Moratuwa 3rd-year team project with React, Tailwind CSS, Node.js, Express, Prisma and PostgreSQL (Neon). I built the wedding and conference hall module end to end: hall listings with Silver/Gold/Platinum per-plate packages and add-ons, live date availability, a "Book a Hall Visit" flow, and a role-protected staff dashboard that turns visits into reservations without double bookings.',
+    myContributions: [
+      'Hall Listings & Packages: Built the wedding and conference hall module end to end, with hall listings, Silver/Gold/Platinum per-plate packages with add-ons, and live date availability.',
+      'Book a Hall Visit Flow: Designed a visit booking flow with auto-confirmed time slots, which staff convert into reservations from a role-protected (JWT) dashboard.',
+      'No Double Bookings: Re-checked availability inside a database transaction and locked the date once the advance payment (PayHere) is made. Worked in a Git feature-branch workflow with pull requests reviewed into a shared dev branch.'
+    ],
+    image: '/ruwanara_showcase.webp',
+    alt: 'Ruwanara Royal Majestry Hotel & Event Reservation Platform — Wedding Hall',
+    tags: ['React', 'Tailwind CSS', 'Node.js', 'Express', 'Prisma ORM', 'PostgreSQL (Neon)', 'JWT', 'PayHere', 'Vercel'],
+    liveUrl: 'https://ruwanara-royal-majestry-backend-sigma.vercel.app/',
+    githubUrl: 'https://github.com/Malze-26/RuwanaraRoyalMajestry',
+    detailsId: 'ruwanara',
+    featurePills: [
+      { icon: 'fa-solid fa-champagne-glasses', text: 'HALL PACKAGES & VISITS' },
+      { icon: 'fa-solid fa-lock', text: 'TRANSACTION-SAFE BOOKING' }
+    ]
+  },
+  {
     id: 'ryzera',
     title: 'Super POS',
     category: 'Multi-Branch Offline-First Retail POS · 2025 – 2026',

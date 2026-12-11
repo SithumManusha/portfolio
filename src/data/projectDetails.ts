@@ -79,6 +79,73 @@ export interface ProjectDetails {
 }
 
 export const projectDetailsData: Record<string, ProjectDetails> = {
+  ruwanara: {
+    title: "Ruwanara Royal Majestry — Hotel & Event Reservation Platform",
+    category: "Hotel & Event Reservation Platform",
+    typeLabel: "Group Project (University of Moratuwa) | 2026",
+    statusLabel: "Live on Vercel",
+    role: "Full-Stack Developer, Hall Reservations Module",
+    methodology: "Git feature branches with pull request reviews into a shared dev branch",
+    tags: ["React", "Tailwind CSS", "Node.js", "Express", "Prisma ORM", "PostgreSQL (Neon)", "JWT", "PayHere", "Vercel"],
+    description: "Ruwanara Royal Majestry is a hotel and event reservation platform built as a University of Moratuwa 3rd-year team project. I owned the wedding and conference hall module: hall listings with per-plate packages and add-ons, live date availability, a Book a Hall Visit flow, and the staff reservation workflow.",
+    problemStatement: "Couples and event organisers need to compare halls and packages, see which dates are free, and visit a hall before booking. Staff need one place to turn those visits into confirmed reservations without two events landing on the same date.",
+    solutionOverview: "Built hall listings with Silver/Gold/Platinum per-plate packages and add-ons, live date availability, and a visit booking flow with auto-confirmed time slots. Staff convert visits into reservations from a role-protected dashboard, and availability is re-checked inside a database transaction so the date is locked once the advance payment is made.",
+    architecture: `React + Tailwind CSS (Vite)  ->  REST API (Node.js + Express, JWT roles)  ->  Prisma ORM  ->  PostgreSQL (Neon)
+                                         |
+                                         +-> PayHere advance payment -> date locked`,
+    modules: [
+      {
+        name: "Hall Listings & Packages",
+        desc: "Public pages for wedding and conference halls.",
+        highlights: [
+          "Hall listings with capacity, amenities and photos.",
+          "Silver/Gold/Platinum per-plate packages with add-ons.",
+          "Live date availability without revealing who holds a date."
+        ]
+      },
+      {
+        name: "Book a Hall Visit",
+        desc: "Customers book a time slot to see a hall before reserving it.",
+        highlights: [
+          "Auto-confirmed visit time slots.",
+          "Staff panel to manage visits and convert them into reservations."
+        ]
+      },
+      {
+        name: "Reservations & Double-Booking Protection",
+        desc: "Staff reservation workflow from visit to completed event.",
+        highlights: [
+          "Availability re-checked inside a database transaction.",
+          "Date locked once the advance payment is made (PayHere).",
+          "Role-protected staff routes using JWT."
+        ]
+      }
+    ],
+    techLayers: [
+      {
+        layer: "Frontend",
+        technologies: ["React", "Tailwind CSS"],
+        role: "Hall pages, package selection, visit booking and the staff dashboard."
+      },
+      {
+        layer: "Backend API",
+        technologies: ["Node.js", "Express", "JWT"],
+        role: "REST endpoints for halls, visits and reservations with role-based access."
+      },
+      {
+        layer: "Data & Deployment",
+        technologies: ["Prisma ORM", "PostgreSQL (Neon)", "Vercel"],
+        role: "Transactions for safe bookings, shared Neon database, deployed on Vercel."
+      }
+    ],
+    databaseSchema: {
+      title: "Hall Module Tables (PostgreSQL via Prisma)",
+      tables: ["Halls (id, name, type, capacity, basePrice, amenities)", "HallPackages (id, hallId, name, price, inclusions)", "HallVisits (id, visitReference, hallId, visitDate, startTime, endTime, status)", "HallReservations (id, reservationReference, hallId, packageId, eventDate, guestCount, totalPrice, status)"],
+      description: "Relational schema for halls, packages, visits and reservations, with indexes on hall and date for availability checks."
+    },
+    liveDemo: "https://ruwanara-royal-majestry-backend-sigma.vercel.app/",
+    github: "https://github.com/Malze-26/RuwanaraRoyalMajestry"
+  },
   'automation-qa': {
     title: "AutomationExercise QA Framework",
     category: "E2E & REST API Test Automation Framework • Playwright & TypeScript",

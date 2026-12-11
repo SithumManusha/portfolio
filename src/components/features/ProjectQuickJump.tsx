@@ -3,6 +3,7 @@ import { usePortfolio } from '../../context/PortfolioContext';
 
 // Short recruiter-facing labels for the 7 featured systems.
 const SHORT_LABELS: Record<string, string> = {
+  ruwanara: 'Ruwanara',
   ryzera: 'Super POS',
   swiftdrop: 'SwiftDrop',
   careerflow: 'CareerFlow',
