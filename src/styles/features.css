@@ -248,7 +248,7 @@ button.bento-tile:focus-visible, a.bento-tile:focus-visible, .bento-key-btn:focu
     transition: transform 0.2s ease;
 }
 .ask-launcher:hover { transform: translateY(-2px); }
-.ask-launcher i { color: #34d399; }
+.ask-launcher i { color: var(--secondary-color); }
 .ask-launcher.is-open { padding: 12px 14px; }
 #back-to-top { bottom: 86px !important; right: 30px !important; }
 

@@ -1,0 +1,197 @@
+/* ==========================================================================
+   2027 colour refresh: midnight + violet/cyan "aurora" accents.
+   Loaded last; only re-tokens colours and adds a few modern touches.
+   Green stays for "live / available" status dots.
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+    --bg-primary: #f7f7fc;
+    --bg-secondary: #eeeff8;
+    --bg-gradient: #f7f7fc;
+    --surface: #ffffff;
+    --surface-raised: #fbfbff;
+    --card-bg: #ffffff;
+    --card-border: #e2e3f0;
+    --line-strong: #cdd0e4;
+
+    --text-primary: #0e1024;
+    --text-secondary: #4a4f6e;
+    --text-muted: #6b708e;
+
+    --ink: #0e1024;
+    --ink-contrast: #ffffff;
+
+    --primary-rgb: 92, 64, 230;         /* violet 600 */
+    --primary-color: #5c40e6;
+    --primary-hover: #4a2fd1;
+    --secondary-color: #0891b2;
+    --secondary-hover: #0e7490;
+    --accent-color: #0891b2;
+    --accent-violet: #9333ea;
+    --cyan-rgb: 8, 145, 178;
+
+    --aurora-1: rgba(124, 92, 255, 0.14);
+    --aurora-2: rgba(8, 145, 178, 0.10);
+    --aurora-3: rgba(236, 72, 153, 0.07);
+    --snow-rgb: 120, 130, 190;
+}
+
+[data-theme="dark"] {
+    --bg-primary: #07080f;
+    --bg-secondary: #0e1020;
+    --bg-gradient: #07080f;
+    --surface: #0c0e1c;
+    --surface-raised: #121530;
+    --card-bg: #0c0e1c;
+    --card-border: #1d2140;
+    --line-strong: #2c3160;
+
+    --text-primary: #eef0ff;
+    --text-secondary: #a6abc8;
+    --text-muted: #727896;
+
+    --ink: #eef0ff;
+    --ink-contrast: #07080f;
+
+    --primary-rgb: 151, 135, 255;       /* soft violet */
+    --primary-color: #9787ff;
+    --primary-hover: #b3a8ff;
+    --secondary-color: #38d9f5;         /* cyan */
+    --secondary-hover: #7be7fa;
+    --accent-color: #38d9f5;
+    --accent-violet: #c084fc;
+    --cyan-rgb: 56, 217, 245;
+
+    --aurora-1: rgba(124, 92, 255, 0.22);
+    --aurora-2: rgba(56, 217, 245, 0.14);
+    --aurora-3: rgba(236, 72, 153, 0.10);
+    --snow-rgb: 235, 238, 255;
+}
+
+:root { --btn-gradient: linear-gradient(100deg, #5b3ff0, #9b3de8); }
+
+/* "Available" status stays green */
+.radar-ping-dot { background: #10b981 !important; }
+.radar-ping-ring { border-color: rgba(16, 185, 129, 0.6) !important; background: rgba(16, 185, 129, 0.35) !important; }
+
+/* Soft aurora glow behind the top of the page */
+[data-theme="dark"] body,
+[data-theme="light"] body {
+    background-image:
+        radial-gradient(60rem 30rem at 85% -8rem, var(--aurora-1), transparent 70%),
+        radial-gradient(45rem 26rem at 5% 4rem, var(--aurora-2), transparent 70%),
+        radial-gradient(40rem 22rem at 55% 28rem, var(--aurora-3), transparent 70%);
+    background-repeat: no-repeat;
+}
+.navbar,
+.navbar.scrolled,
+[data-theme="dark"] .navbar.scrolled,
+[data-theme="light"] .navbar,
+[data-theme="light"] .navbar.scrolled {
+    background: color-mix(in srgb, var(--bg-primary) 78%, transparent) !important;
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+}
+
+/* Name in the hero gets the accent gradient again */
+.hero .gradient-text,
+[data-theme="light"] .hero .gradient-text {
+    background: linear-gradient(100deg, var(--primary-color) 0%, var(--accent-violet) 45%, var(--secondary-color) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+/* Primary buttons: gradient fill */
+.btn-primary {
+    background: var(--btn-gradient) !important;
+    color: #fff !important;
+    border-color: transparent !important;
+}
+.btn-primary:hover { filter: brightness(1.08); }
+
+/* Section accent bars and kickers pick up the gradient */
+.section-accent-bar {
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color)) !important;
+}
+
+/* Bento: gradient border glow on hover, accent text */
+button.bento-tile, a.bento-tile { isolation: isolate; }
+button.bento-tile::before, a.bento-tile::before {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    z-index: -1;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(130deg, var(--primary-color), var(--secondary-color));
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+button.bento-tile:hover::before, a.bento-tile:hover::before { opacity: 1; }
+button.bento-tile:hover, a.bento-tile:hover { border-color: transparent; }
+.bento-featured::before { z-index: 2 !important; }
+.bento-big {
+    background: linear-gradient(100deg, var(--text-primary) 30%, var(--primary-color));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.bento-ask {
+    background:
+        radial-gradient(120% 140% at 100% 0%, rgba(var(--primary-rgb), 0.22), transparent 55%),
+        radial-gradient(90% 120% at 0% 100%, rgba(var(--cyan-rgb), 0.10), transparent 60%),
+        var(--surface) !important;
+}
+.ask-launcher {
+    background: var(--btn-gradient) !important;
+    color: #fff !important;
+    border-color: transparent !important;
+    box-shadow: 0 12px 30px -10px rgba(var(--primary-rgb), 0.6) !important;
+}
+.ask-launcher i { color: #fff !important; }
+.ask-user { background: var(--btn-gradient) !important; }
+
+/* ---------- Festive season (1 Dec - 6 Jan) ---------- */
+.festive-snow {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 5;
+    pointer-events: none;
+}
+.festive-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    padding: 5px 6px 5px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(var(--primary-rgb), 0.35);
+    background:
+        linear-gradient(100deg, rgba(var(--primary-rgb), 0.14), rgba(var(--cyan-rgb), 0.10));
+    color: var(--text-primary);
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+.festive-pill button {
+    width: 22px;
+    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    cursor: pointer;
+    font-size: 0.72rem;
+}
+.festive-pill button:hover { color: var(--text-primary); background: rgba(var(--primary-rgb), 0.15); }
+.hero-content > .festive-pill + .hero-status-pill { display: flex; width: fit-content; }
