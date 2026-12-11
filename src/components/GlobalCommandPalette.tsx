@@ -3,7 +3,7 @@ import { projectsData } from './../data';
 import { usePortfolio } from './../context/PortfolioContext';
 
 export function GlobalCommandPalette() {
-  const { theme, isCommandPaletteOpen, setIsCommandPaletteOpen, setProjectSlideIndex, showToast, toggleTheme, handleDownloadCV, setIsCvPreviewOpen, setActiveProjectId, setActiveBugAuditId } = usePortfolio();
+  const { theme, isCommandPaletteOpen, setIsCommandPaletteOpen, setProjectSlideIndex, showToast, toggleTheme, handleDownloadCV, setIsCvPreviewOpen, setActiveProjectId, setActiveBugAuditId, openAsk, openTerminal } = usePortfolio();
   return (
     <>
       {/* Global Command Palette (Ctrl + K / ⌘K) */}
@@ -20,6 +20,8 @@ export function GlobalCommandPalette() {
         toggleTheme={toggleTheme}
         theme={theme}
         showToast={showToast}
+        onOpenAsk={() => openAsk()}
+        onOpenTerminal={openTerminal}
       />
     </>
   );
