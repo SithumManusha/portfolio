@@ -34,7 +34,7 @@ export const projectsData: ProjectItem[] = [
       'Book a Hall Visit Flow: Designed a visit booking flow with auto-confirmed time slots, which staff convert into reservations from a role-protected (JWT) dashboard.',
       'No Double Bookings: Re-checked availability inside a database transaction and locked the date once the advance payment (PayHere) is made. Worked in a Git feature-branch workflow with pull requests reviewed into a shared dev branch.'
     ],
-    image: '/ruwanara_showcase.webp',
+    image: '/ruwanara_showcase.webp?v=2',
     alt: 'Ruwanara Royal Majestry Hotel & Event Reservation Platform — Wedding Hall',
     tags: ['React', 'Tailwind CSS', 'Node.js', 'Express', 'Prisma ORM', 'PostgreSQL (Neon)', 'JWT', 'PayHere', 'Vercel'],
     liveUrl: 'https://ruwanara-royal-majestry-backend-sigma.vercel.app/',
