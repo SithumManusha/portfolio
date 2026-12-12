@@ -34,7 +34,7 @@ export function Leadership() {
           margin: '0 auto 28px auto' 
         }}>
           <div>
-            <span className="section-eyebrow" style={{ marginBottom: '8px' }}>// 05 &bull; COMMUNITY &amp; SERVICE</span>
+            <span className="section-eyebrow" style={{ marginBottom: '8px' }}>// COMMUNITY &amp; SERVICE</span>
             <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '8px' }}>Leadership &amp; Extracurricular Activities</h2>
             <div className="section-accent-bar" style={{ margin: '6px 0 12px 0' }}></div>
             <p className="section-subtitle" style={{ textAlign: 'left', margin: 0, maxWidth: '640px' }}>

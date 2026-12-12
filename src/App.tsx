@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useState } from 'react';
+import { Fragment, lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
 import { AnimatePresence, MotionConfig } from 'framer-motion';
 import { Analytics } from '@vercel/analytics/react';
 import { PortfolioProvider, usePortfolio } from './context/PortfolioContext';
@@ -13,6 +13,9 @@ import { Projects } from './components/sections/Projects';
 import { Leadership } from './components/sections/Leadership';
 import { Contact } from './components/sections/Contact';
 import { Footer } from './components/sections/Footer';
+import { TopPicks } from './components/sections/TopPicks';
+import { VisitorGuide } from './components/features/VisitorGuide';
+import { readVisitor, saveVisitor, SECTION_ORDER, type Visitor } from './lib/visitor';
 import { Toasts } from './components/Toasts';
 
 // Modals are code-split: their chunks load only the first time they are opened.
@@ -72,19 +75,33 @@ function AskLauncher() {
   );
 }
 
+const SECTIONS: Record<string, () => ReactNode> = {
+  'top-picks': () => <TopPicks />,
+  education: () => <Education />,
+  skills: () => <Skills />,
+  certifications: () => <Certifications />,
+  projects: () => <Projects />,
+  leadership: () => <Leadership />,
+  contact: () => <Contact />
+};
+
 function PortfolioPage() {
+  const [visitor, setVisitor] = useState<Visitor | null>(() => readVisitor());
+  const order = SECTION_ORDER[visitor ?? 'browsing'];
+
+  const choose = (v: Visitor) => {
+    setVisitor(v);
+    saveVisitor(v);
+  };
+
   return (
     <MotionConfig reducedMotion="user">
       <FestiveDecor />
       <Navbar />
       <Hero />
+      <VisitorGuide visitor={visitor} onChoose={choose} order={['overview', ...order]} />
       <Bento />
-      <Education />
-      <Skills />
-      <Certifications />
-      <Projects />
-      <Leadership />
-      <Contact />
+      {order.map(id => <Fragment key={id}>{SECTIONS[id]()}</Fragment>)}
       <Footer />
 
       <LazyModals />

@@ -1,9 +1,21 @@
+import { useMemo, useState } from 'react';
 import { motion } from 'framer-motion';
-import { marqueeSkillsRow1, marqueeSkillsRow2, skillsCategories, skillsMetrics } from '../../data';
+import { marqueeSkillsRow1, marqueeSkillsRow2, projectsData, skillsCategories, skillsMetrics } from '../../data';
 import { usePortfolio } from '../../context/PortfolioContext';
+import { projectsUsing } from '../../lib/skillMatch';
+
+/** Base skills that sit under every web project rather than being tagged on one. */
+const FOUNDATION = new Set(['JavaScript', 'HTML5', 'CSS3', 'SQL']);
 
 export function Skills() {
-  const { sectionVariants } = usePortfolio();
+  const { sectionVariants, setActiveProjectId } = usePortfolio();
+  const [activeSkill, setActiveSkill] = useState<string | null>(null);
+  const usage = useMemo(() => {
+    const map = new Map<string, typeof projectsData>();
+    skillsCategories.forEach(c => c.skills.forEach(s => map.set(s.name, projectsUsing(s.name, projectsData))));
+    return map;
+  }, []);
+  const activeProjects = activeSkill ? usage.get(activeSkill) ?? [] : [];
   return (
     <>
       {/* Technical Stack Section */}
@@ -11,7 +23,7 @@ export function Skills() {
         variants={sectionVariants} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}
       >
         <div className="section-header-editorial" style={{ marginBottom: '24px' }}>
-          <span className="section-eyebrow" style={{ marginBottom: '8px' }}>// 02 &bull; TECHNICAL CAPABILITIES</span>
+          <span className="section-eyebrow" style={{ marginBottom: '8px' }}>// TECHNICAL CAPABILITIES</span>
           <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '8px' }}>Technical Stack &amp; Skills</h2>
           <div className="section-accent-bar" style={{ margin: '6px 0 12px 0' }}></div>
           <p className="section-subtitle" style={{ textAlign: 'left', margin: 0, maxWidth: '680px' }}>
@@ -77,7 +89,7 @@ export function Skills() {
             Deep-Dive Skill Domains
           </h3>
           <p style={{ fontSize: '0.84rem', color: 'var(--text-secondary)', margin: '2px 0 0 0' }}>
-            Explore comprehensive tooling, frameworks, and database proficiencies
+            Hover or tap a skill to see which of my projects use it
           </p>
         </div>
 
@@ -98,14 +110,45 @@ export function Skills() {
                 <h3 className="tech-category-title">{category.title}</h3>
               </div>
               <div className="tech-pills-row">
-                {category.skills.map(skill => (
-                  <span key={skill.name} className="tech-pill-badge">
-                    <i className={skill.icon} style={{ color: skill.color || 'var(--primary-color)' }}></i> {skill.name}
-                  </span>
-                ))}
+                {category.skills.map(skill => {
+                  const count = usage.get(skill.name)?.length ?? 0;
+                  return (
+                    <button
+                      key={skill.name}
+                      type="button"
+                      className={`tech-pill-badge skill-link ${activeSkill === skill.name ? 'is-active' : ''}`}
+                      onMouseEnter={() => setActiveSkill(skill.name)}
+                      onFocus={() => setActiveSkill(skill.name)}
+                      onClick={() => setActiveSkill(skill.name)}
+                      aria-pressed={activeSkill === skill.name}
+                    >
+                      <i className={skill.icon} style={{ color: skill.color || 'var(--primary-color)' }}></i> {skill.name}
+                      {count > 0 && <span className="skill-count">{count}</span>}
+                    </button>
+                  );
+                })}
               </div>
             </motion.div>
           ))}
+        </div>
+
+        <div className={`skill-usage ${activeSkill ? 'is-open' : ''}`} aria-live="polite">
+          {activeSkill ? (
+            <>
+              <span className="skill-usage-label">
+                <b>{activeSkill}</b> {activeProjects.length ? `is used in ${activeProjects.length} project${activeProjects.length > 1 ? 's' : ''}:` : FOUNDATION.has(activeSkill) ? 'is the base under all of my web projects.' : 'is not tagged on a featured project here.'}
+              </span>
+              <span className="skill-usage-list">
+                {activeProjects.map(p => (
+                  <button key={p.id} type="button" className="skill-usage-chip" onClick={() => setActiveProjectId(p.detailsId)}>
+                    {p.title} <i className="fa-solid fa-arrow-right" />
+                  </button>
+                ))}
+              </span>
+            </>
+          ) : (
+            <span className="skill-usage-label">Pick a skill above to see where it shows up.</span>
+          )}
         </div>
       </motion.section>
     </>
