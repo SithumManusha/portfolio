@@ -588,14 +588,14 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       },
       {
         icon: "fa-solid fa-shield-halved",
-        title: "Rate Limiting, Docker CI/CD & 26 Tests",
-        desc: "Token-bucket rate limiting (10 req/min), multi-stage Docker GitHub Actions CI/CD, and 26 automated JUnit 5 & Pytest tests."
+        title: "Rate Limiting, Docker CI/CD & 29 Tests",
+        desc: "Token-bucket rate limiting (10 req/min), multi-stage Docker GitHub Actions CI/CD, and 29 automated tests (7 JUnit 5, 12 Pytest, 10 Playwright)."
       }
     ],
     role: "Full-Stack Software Engineer",
     methodology: "Microservices Architecture & Automated CI/CD",
     tags: ["Java 21", "Spring Boot 3", "Python 3.12", "FastAPI", "Next.js 14", "Google Gemini API", "Scikit-learn", "PostgreSQL", "Docker", "GitHub Actions", "JUnit 5", "Pytest"],
-    description: "CareerFlow is a full-stack ATS resume analyzer and mock interview platform engineered with a decoupled microservices architecture uniting a Java 21 Spring Boot 3 gateway, a Python 3.12 FastAPI worker, and a Next.js 14 web client. It features a dual-scoring ATS resume audit engine using Scikit-learn TF-IDF vectorization & Cosine Similarity (0–100% job match scores and bullet rewrite suggestions), an interactive 5-round technical mock interview simulator powered by the Google Gemini API evaluating answers against STAR rubrics, token-bucket rate limiting (10 req/min), multi-stage Docker CI/CD via GitHub Actions, and 26 automated tests.",
+    description: "CareerFlow is a full-stack ATS resume analyzer and mock interview platform engineered with a decoupled microservices architecture uniting a Java 21 Spring Boot 3 gateway, a Python 3.12 FastAPI worker, and a Next.js 14 web client. It features a dual-scoring ATS resume audit engine using Scikit-learn TF-IDF vectorization & Cosine Similarity (0–100% job match scores and bullet rewrite suggestions), an interactive 5-round technical mock interview simulator powered by the Google Gemini API evaluating answers against STAR rubrics, token-bucket rate limiting (10 req/min), multi-stage Docker CI/CD via GitHub Actions, and 29 automated tests.",
     problemStatement: "Over 75% of software engineering applications are rejected by Applicant Tracking Systems (ATS) due to unparsed multi-column layouts, missing job-description keyword density, or weak task-oriented bullet points without quantified impact.",
     solutionOverview: "Engineered a distributed cloud talent platform providing transparent ATS scoring, instant missing-keyword gap analysis, 1-page A4 Taleo-safe CV building, automated Google XYZ bullet point rewriting, and interactive 5-round technical mock interviews backed by persistent PostgreSQL history and client rate limiting.",
     architecture: `+-----------------------------------------------------------------------------------+
@@ -641,7 +641,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     ],
     qaHighlights: [
       {
-        title: "26 Automated Unit & Integration Tests",
+        title: "29 Automated Tests (7 JUnit, 12 Pytest, 10 Playwright)",
         desc: "100% passing test suites across JUnit 5 (Spring Boot), Pytest (FastAPI NLP Worker), and Playwright (End-to-End browser flows).",
         icon: "fa-vial-circle-check"
       },
@@ -680,7 +680,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       {
         layer: "🗄️ Database & Cloud DevOps",
         technologies: ["PostgreSQL", "Docker", "GitHub Actions (CI/CD)", "Vercel & Render", "JUnit 5", "Playwright"],
-        role: "Multi-stage Docker CI/CD pipelines, 26 automated tests, and persistent relational storage."
+        role: "Multi-stage Docker CI/CD pipelines, 29 automated tests, and persistent relational storage."
       }
     ],
     databaseSchema: {

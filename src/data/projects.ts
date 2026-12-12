@@ -107,7 +107,7 @@ export const projectsData: ProjectItem[] = [
       label: 'Individual Project',
       role: 'Full-Stack Software Engineer'
     },
-    desc: 'A full-stack ATS resume analyzer and mock interview platform with a decoupled microservices backend: a Java 21 Spring Boot 3 gateway with token-bucket rate limiting (10 req/min), a Python 3.12 FastAPI worker computing 0–100% job match scores via Scikit-learn TF-IDF & Cosine Similarity, an interactive 5-round technical mock interview simulator using the Google Gemini API against STAR rubrics, multi-stage Docker CI/CD, and 26 automated tests.',
+    desc: 'A full-stack ATS resume analyzer and mock interview platform with a decoupled microservices backend: a Java 21 Spring Boot 3 gateway with token-bucket rate limiting (10 req/min), a Python 3.12 FastAPI worker computing 0–100% job match scores via Scikit-learn TF-IDF & Cosine Similarity, an interactive 5-round technical mock interview simulator using the Google Gemini API against STAR rubrics, multi-stage Docker CI/CD, and 29 automated tests (7 JUnit, 12 Pytest, 10 Playwright).',
     image: '/careerflow_showcase.webp?v=3d',
     alt: 'CareerFlow Full-Stack ATS Resume Analyzer & Mock Interview Platform',
     tags: ['Java 21', 'Spring Boot 3', 'Python 3.12', 'FastAPI', 'Next.js 14', 'Google Gemini API', 'Scikit-learn', 'PostgreSQL', 'Docker', 'GitHub Actions', 'JUnit 5', 'Pytest'],
@@ -116,7 +116,7 @@ export const projectsData: ProjectItem[] = [
     detailsId: 'careerflow',
     featurePills: [
       { icon: 'fa-solid fa-brain', text: 'TF-IDF & GOOGLE GEMINI API' },
-      { icon: 'fa-solid fa-server', text: 'JAVA 21, FASTAPI & 26 TESTS' }
+      { icon: 'fa-solid fa-server', text: 'JAVA 21, FASTAPI & 29 TESTS' }
     ]
   },
   {
