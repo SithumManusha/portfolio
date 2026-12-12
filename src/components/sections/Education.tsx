@@ -10,7 +10,7 @@ export function Education() {
         variants={sectionVariants} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.15 }}
       >
         <div className="section-header-editorial">
-          <span className="section-eyebrow">// 01 &bull; ACADEMIC FOUNDATIONS</span>
+          <span className="section-eyebrow">// ACADEMIC FOUNDATIONS</span>
           <h2 className="section-title">Education</h2>
           <p className="section-subtitle">My academic foundations and degrees currently in progress.</p>
           <div className="section-accent-bar"></div>

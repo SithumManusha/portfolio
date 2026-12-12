@@ -248,7 +248,7 @@ export function Projects() {
     >
       <div style={{ marginBottom: '36px' }}>
         <span className="section-eyebrow" style={{ display: 'block', marginBottom: '8px' }}>
-          // 04 &bull; FEATURED ENGINEERING WORK
+          // FEATURED ENGINEERING WORK
         </span>
         <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '8px' }}>
           Featured Projects

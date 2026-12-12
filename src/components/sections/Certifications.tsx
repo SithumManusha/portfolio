@@ -18,7 +18,7 @@ export function Certifications() {
       >
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '20px', marginBottom: '24px' }}>
           <div>
-            <span className="section-eyebrow" style={{ marginBottom: '8px' }}>// 03 &bull; VERIFIED CREDENTIALS</span>
+            <span className="section-eyebrow" style={{ marginBottom: '8px' }}>// VERIFIED CREDENTIALS</span>
             <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '8px' }}>Certifications</h2>
             <div className="section-accent-bar" style={{ margin: '6px 0 12px 0' }}></div>
             <p className="section-subtitle" style={{ textAlign: 'left', margin: 0, maxWidth: '640px' }}>
