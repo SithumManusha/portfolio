@@ -667,3 +667,7 @@ button.skill-link { font: inherit; cursor: pointer; }
     .pick-num { width: 72px; font-size: 4.8rem; }
     .skill-usage { bottom: 80px; }
 }
+
+/* Swipe or use the arrows: no native scrollbar under these rows. */
+.top-picks-row, .explored-chips { scrollbar-width: none; -ms-overflow-style: none; }
+.top-picks-row::-webkit-scrollbar, .explored-chips::-webkit-scrollbar { display: none; }
