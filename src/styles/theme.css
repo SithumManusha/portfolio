@@ -184,3 +184,6 @@ button.bento-tile:hover, a.bento-tile:hover { border-color: transparent; }
     z-index: -1; /* behind the page content, above the page background */
     pointer-events: none;
 }
+
+/* Keep the hero from stretching into a huge empty gap when the page is zoomed out. */
+.hero { min-height: min(calc(100vh - 60px), 860px); }
