@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import { usePortfolio } from '../../context/PortfolioContext';
 import { trackEvent } from '../../lib/analytics';
 import { readSeen, saveSeen, SECTION_LABELS, type Visitor } from '../../lib/visitor';
 
@@ -18,7 +17,6 @@ interface Props {
 
 /** "Who's visiting?" picker plus a row that ticks off the sections the visitor has seen. */
 export function VisitorGuide({ visitor, onChoose, order }: Props) {
-  const { setIsCvPreviewOpen } = usePortfolio();
   const [seen, setSeen] = useState<string[]>(() => readSeen());
 
   // Mark a section as explored once a good part of it has been on screen.
@@ -75,33 +73,6 @@ export function VisitorGuide({ visitor, onChoose, order }: Props) {
           </button>
         ))}
       </div>
-
-      {visitor === 'recruiter' && (
-        <div className="visitor-quick">
-          <button type="button" className="visitor-quick-btn" onClick={() => setIsCvPreviewOpen(true)}>
-            <i className="fa-solid fa-file-lines" /> View CV
-          </button>
-          <a className="visitor-quick-btn" href="/Sithum_Manusha_SE_CV.pdf" download>
-            <i className="fa-solid fa-download" /> Download CV
-          </a>
-          <button type="button" className="visitor-quick-btn" onClick={() => go('contact')}>
-            <i className="fa-solid fa-envelope" /> Contact
-          </button>
-        </div>
-      )}
-      {visitor === 'developer' && (
-        <div className="visitor-quick">
-          <a className="visitor-quick-btn" href="https://github.com/SithumManusha" target="_blank" rel="noopener noreferrer">
-            <i className="fa-brands fa-github" /> GitHub
-          </a>
-          <button type="button" className="visitor-quick-btn" onClick={() => go('projects')}>
-            <i className="fa-solid fa-diagram-project" /> Projects
-          </button>
-          <button type="button" className="visitor-quick-btn" onClick={() => go('skills')}>
-            <i className="fa-solid fa-layer-group" /> Stack
-          </button>
-        </div>
-      )}
 
       <div className="explored">
         <div className="explored-top">
