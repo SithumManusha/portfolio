@@ -132,7 +132,7 @@ export function ProjectModal() {
                         { icon: "📝", title: "1-Page ATS CV Builder", desc: "Single-column resume editor with A4 overflow checks and Google XYZ bullet rewrite suggestions" },
                         { icon: "🛡️", title: "Java 21 Spring Boot 3 Gateway", desc: "Decoupled API gateway with token-bucket rate limiting (10 req/min), Swagger docs, and PostgreSQL persistence" },
                         { icon: "🐳", title: "Multi-Stage Docker & GitHub Actions CI/CD", desc: "Automated container builds, test gates, and cloud deployment across Vercel and Render" },
-                        { icon: "🧪", title: "26 Automated Tests", desc: "Automated unit and integration coverage across JUnit 5 and Pytest" }
+                        { icon: "🧪", title: "29 Automated Tests", desc: "7 JUnit 5, 12 Pytest and 10 Playwright tests" }
                       ].map((cap, capIdx) => (
                         <div key={capIdx} style={{ 
                           display: 'flex', 
