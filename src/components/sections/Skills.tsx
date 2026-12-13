@@ -4,9 +4,6 @@ import { marqueeSkillsRow1, marqueeSkillsRow2, projectsData, skillsCategories, s
 import { usePortfolio } from '../../context/PortfolioContext';
 import { projectsUsing } from '../../lib/skillMatch';
 
-/** Base skills that sit under every web project rather than being tagged on one. */
-const FOUNDATION = new Set(['JavaScript', 'HTML5', 'CSS3', 'SQL']);
-
 export function Skills() {
   const { sectionVariants, setActiveProjectId } = usePortfolio();
   const [activeSkill, setActiveSkill] = useState<string | null>(null);
@@ -136,7 +133,7 @@ export function Skills() {
           {activeSkill ? (
             <>
               <span className="skill-usage-label">
-                <b>{activeSkill}</b> {activeProjects.length ? `is used in ${activeProjects.length} project${activeProjects.length > 1 ? 's' : ''}:` : FOUNDATION.has(activeSkill) ? 'is the base under all of my web projects.' : 'is not tagged on a featured project here.'}
+                <b>{activeSkill}</b> {activeProjects.length ? `is used in ${activeProjects.length} project${activeProjects.length > 1 ? 's' : ''}:` : 'is not linked to a featured project yet.'}
               </span>
               <span className="skill-usage-list">
                 {activeProjects.map(p => (
