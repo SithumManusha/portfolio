@@ -44,7 +44,7 @@ export function ProjectModal() {
                           CareerFlow
                         </h3>
                         <p style={{ margin: 0, fontSize: '0.98rem', color: 'var(--primary-color)', fontWeight: 600, lineHeight: 1.4 }}>
-                          Full-Stack ATS Resume Analyzer &amp; Mock Interview Platform (Individual Project &bull; 2025 – 2026)
+                          Full-Stack ATS Resume Analyzer &amp; Mock Interview Platform (Individual Project &bull; 2026)
                         </p>
                       </div>
                       <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center' }}>
@@ -161,7 +161,7 @@ export function ProjectModal() {
                           Ledgerly
                         </h3>
                         <p style={{ margin: 0, fontSize: '0.98rem', color: 'var(--primary-color)', fontWeight: 600, lineHeight: 1.4 }}>
-                          Personal Finance Analytics &amp; Collaborative Ledger (Individual Project &bull; 2025 – 2026)
+                          Personal Finance Analytics &amp; Collaborative Ledger (Individual Project &bull; 2026)
                         </p>
                       </div>
                       <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center' }}>

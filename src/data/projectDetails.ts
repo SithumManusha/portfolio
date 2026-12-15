@@ -151,7 +151,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     category: "E2E & REST API Test Automation Framework • Playwright & TypeScript",
     typeLabel: "Individual Project — QA & Test Automation | 2026",
     statusLabel: "CI/CD Passing (GitHub Actions)",
-    role: "Lead Automation Engineer / SDET",
+    role: "Automation Engineer (Solo Practice Project)",
     methodology: "Page Object Model (POM) & Multi-Layer Test Strategy",
     tags: ["Playwright", "TypeScript", "Page Object Model", "REST APIs", "CI/CD", "GitHub Actions", "HTML Reports", "Node.js"],
     description: "An automated testing framework for AutomationExercise.com built with Playwright, TypeScript, and the Page Object Model (POM) pattern. Features custom network interception to block intrusive third-party ads and Google Vignettes, dynamic timestamp-based fixtures to prevent test collisions, multi-layer UI and REST API test suites (status codes, JSON schemas, negative scenarios), and an automated GitHub Actions CI/CD pipeline.",
@@ -348,7 +348,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
   ledgerly: {
     title: "Ledgerly — Personal Finance Analytics & Collaborative Ledger",
     category: "Personal finance analytics, runway simulation, and real-time collaborative ledger.",
-    typeLabel: "Individual Project | 2025 – 2026",
+    typeLabel: "Individual Project | 2026",
     statusLabel: "Live demo (Vercel & Render)",
     role: "Full-Stack Software Engineer",
     methodology: "Agile Scrum & Automated CI/CD Pipeline",
@@ -568,7 +568,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
   careerflow: {
     title: "CareerFlow — Full-Stack ATS Resume Analyzer & Mock Interview Platform",
     category: "Decoupled Microservices • ATS Resume Analytics & Mock Interview Studio",
-    typeLabel: "Individual Project | 2025 – 2026",
+    typeLabel: "Individual Project | 2026",
     statusLabel: "Live demo (Vercel & Render)",
     executiveHighlights: [
       {

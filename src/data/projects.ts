@@ -101,7 +101,7 @@ export const projectsData: ProjectItem[] = [
   {
     id: 'careerflow',
     title: 'CareerFlow',
-    category: 'Full-Stack ATS Resume Analyzer & Mock Interview Platform · 2025 – 2026',
+    category: 'Full-Stack ATS Resume Analyzer & Mock Interview Platform · 2026',
     teamBadge: {
       type: 'solo',
       label: 'Individual Project',
@@ -122,7 +122,7 @@ export const projectsData: ProjectItem[] = [
   {
     id: 'ledgerly',
     title: 'Ledgerly',
-    category: 'Personal Finance Analytics & Collaborative Ledger · 2025 – 2026',
+    category: 'Personal Finance Analytics & Collaborative Ledger · 2026',
     teamBadge: {
       type: 'solo',
       label: 'Individual Project',
@@ -170,7 +170,7 @@ export const projectsData: ProjectItem[] = [
     teamBadge: {
       type: 'solo',
       label: 'Individual Project',
-      role: 'Lead Automation Engineer / SDET'
+      role: 'Automation Engineer (Solo Practice Project)'
     },
     desc: 'A test automation framework for AutomationExercise.com built with Playwright, TypeScript, and the Page Object Model (POM). Features custom network route interception to eliminate flaky third-party ad scripts, dynamic timestamp-based fixtures, multi-layer UI and REST API test suites (status codes, JSON schemas, negative scenarios), and a continuous GitHub Actions CI/CD pipeline.',
     image: '/playwright_demo_thumbnail.webp',

@@ -4,7 +4,7 @@ export const profile = {
   name: 'Sithum Manusha',
   headline: 'Software Engineering Intern candidate (full-stack: Java Spring Boot, React/Next.js, Python FastAPI)',
   location: 'Sri Lanka',
-  availability: 'Available for a 6-month full-time software engineering internship starting 25 January 2027.',
+  availability: 'Available for a 6-month full-time software engineering internship starting late January 2027.',
   education: [
     'B.Sc. (Hons) in Information Technology & Management, University of Moratuwa, 2024 to present (3rd year), CGPA 3.23 / 4.0.',
     'Bachelor of Laws (LL.B.) Honours Degree Programme, Open University of Sri Lanka, 2025 to present.',
