@@ -238,7 +238,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     statusLabel: "Live demo (Vercel)",
     role: "Offline Sync & Telemetry Engineer",
     methodology: "Turborepo Monorepo & Offline-First Distributed Architecture",
-    tags: ["Next.js", "React", "TypeScript", "NestJS", "Node.js", "PostgreSQL", "Prisma ORM", "Socket.io", "IndexedDB", "Tailwind CSS", "Turborepo"],
+    tags: ["Next.js", "React", "TypeScript", "NestJS", "Node.js", "PostgreSQL", "Prisma ORM", "Socket.io", "IndexedDB", "Tailwind CSS", "Turborepo", "Jira"],
     description: "Super POS is a multi-branch offline-first retail Point of Sale (POS) system built as a group software project at the University of Moratuwa under the mentorship of Ryzera Technologies Pvt Ltd. Engineered as a Turborepo monorepo, it supports multi-tenant retail operations, RBAC, and offline-first workflows across Authentication, Billing, Inventory, Offline Sync, and Reporting. My core contribution was building the Offline Sync & Telemetry subsystem—featuring a client-side IndexedDB transaction queue (useOfflineSync), automated background synchronization with Last-Write-Wins (LWW) conflict detection and an interactive three-way resolver, and a real-time node fleet monitor with Socket.io telemetry, fleet-wide broadcast alerts, and automated audit report exports.",
     problemStatement: "Traditional cloud-dependent retail POS systems freeze or reject checkouts when physical store internet disconnects, resulting in lost sales, cashier bottleneck queues, and error-prone manual inventory reconciliations across branches.",
     solutionOverview: "Engineered an end-to-end offline-first synchronization and conflict resolution suite using browser IndexedDB (RyzeraPOSDB > offlineQueue) to buffer offline sales, stock updates, and price changes locally with auto-reconnection sync. Built background sync and batch retry pipelines (/sync/push, /sync/retry, /sync/batch-retry), Last-Write-Wins (LWW) conflict checks with an interactive 3-way resolver (Trust Local, Trust Cloud, and Smart Merge), Recharts throughput analytics, Socket.io regional node health telemetry, and remote device access revocation with PDF audit exports.",
@@ -332,8 +332,8 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       },
       {
         layer: "🚀 Tooling & Deployment",
-        technologies: ["Git & GitHub", "Vercel Cloud", "Postman", "Chrome DevTools"],
-        role: "Version control, production cloud deployment, API endpoint verification, and offline network simulation."
+        technologies: ["Git & GitHub", "Jira", "Vercel Cloud", "Postman", "Chrome DevTools"],
+        role: "Version control, sprint task and bug tracking in Jira, production cloud deployment, API endpoint verification, and offline network simulation."
       }
     ],
     databaseSchema: {

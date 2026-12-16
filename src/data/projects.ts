@@ -58,11 +58,12 @@ export const projectsData: ProjectItem[] = [
     myContributions: [
       'Offline-First Transaction Queue: Built a client-side IndexedDB buffer allowing branch cashiers to continue sales during network disruptions with automatic reconnection sync to PostgreSQL.',
       'Background Sync & Three-Way Conflict Resolution: Implemented Last-Write-Wins (LWW) conflict detection and an interactive three-way resolver for cross-branch consistency.',
-      'Real-Time Node Fleet Monitor: Developed Socket.io telemetry for regional status tracking, fleet-wide broadcast alerts, and automated audit report exports.'
+      'Real-Time Node Fleet Monitor: Developed Socket.io telemetry for regional status tracking, fleet-wide broadcast alerts, and automated audit report exports.',
+      'Team Workflow: Planned and tracked sprint tasks and bugs with the team in Jira.'
     ],
     image: '/ryzera_real_showcase.webp?v=3d',
     alt: 'Super POS Multi-Branch Offline-First Retail POS Showcase',
-    tags: ['Next.js', 'React', 'TypeScript', 'NestJS', 'Node.js', 'PostgreSQL', 'Prisma ORM', 'Socket.io', 'IndexedDB', 'Tailwind CSS', 'Turborepo'],
+    tags: ['Next.js', 'React', 'TypeScript', 'NestJS', 'Node.js', 'PostgreSQL', 'Prisma ORM', 'Socket.io', 'IndexedDB', 'Tailwind CSS', 'Turborepo', 'Jira'],
     liveUrl: 'https://pos-system-pos-web-app.vercel.app',
     githubUrl: 'https://github.com/Ryzera/Ryzera-POS',
     detailsId: 'ryzera',

@@ -84,6 +84,7 @@ export const skillsCategories: SkillCategory[] = [
       { name: 'Docker', icon: 'fa-brands fa-docker', color: '#2496ed' },
       { name: 'Git & GitHub', icon: 'fa-brands fa-git-alt', color: '#f05032' },
       { name: 'GitHub Actions (CI/CD)', icon: 'fa-solid fa-gears', color: '#2088ff' },
+      { name: 'Jira', icon: 'fa-brands fa-jira', color: '#2684ff' },
       { name: 'Google Gemini API', icon: 'fa-solid fa-wand-magic-sparkles', color: '#60a5fa' }
     ]
   }
