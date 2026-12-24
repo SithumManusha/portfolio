@@ -28,7 +28,7 @@
 ## 🛠️ Tech Stack & Architecture
 
 - **Languages:** Java 21, Python 3.12, TypeScript, JavaScript, C, SQL
-- **Frontend:** React 19, Next.js 14/16, Tailwind CSS, Framer Motion, IndexedDB
+- **Frontend:** React 19, Next.js 14/16, Tailwind CSS, Framer Motion
 - **Backend & APIs:** Spring Boot 3, FastAPI, Node.js, Express, NestJS, RESTful APIs
 - **Databases & ORM:** PostgreSQL, MySQL, Redis, Prisma ORM, Drizzle ORM
 - **Testing & Quality:** Vitest (68 Tests), Playwright (E2E), JUnit 5, Pytest, Postman (RBAC Audits)
