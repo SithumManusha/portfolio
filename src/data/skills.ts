@@ -105,9 +105,9 @@ export const skillsMetrics = [
   },
   {
     icon: 'fa-solid fa-vial-circle-check',
-    num: '229+',
+    num: '232+',
     label: 'Automated Tests',
-    sub: '31 JUnit + 97 & 68 Vitest + 33 CI Tests'
+    sub: '31 JUnit + 97 & 71 Vitest + 33 CI Tests'
   },
   {
     icon: 'fa-solid fa-shield-halved',

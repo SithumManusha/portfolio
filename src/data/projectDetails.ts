@@ -352,8 +352,8 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     statusLabel: "Live demo (Vercel & Render)",
     role: "Full-Stack Software Engineer",
     methodology: "Agile Scrum & Automated CI/CD Pipeline",
-    tags: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Drizzle ORM", "Vercel", "SSE", "Recharts", "Vitest (68 Tests)", "Render"],
-    description: "Managing personal budgets and splitting expenses across roommates or group trips often results in tangled debts, uneven payments, and error-prone spreadsheet calculations. Ledgerly is a personal finance analytics platform and collaborative ledger featuring an algorithmic financial health scoring engine (0–100 scale) with spending velocity anomaly detection and automated budget limit alerts. It includes an interactive Recharts runway simulator to model discretionary spending cuts and major purchases across comparative 6-month cash-flow curves, plus multi-party debt simplification using a Greedy Two-Pointer algorithm across 4 split models (Equal, Percentage, Exact, Occupancy Days) with real-time SSE alerts and PDF settlement exports. Implemented JWT authentication with HttpOnly cookies, bcrypt hashing, and login rate limiting alongside end-to-end TypeScript / Drizzle ORM type safety and 68 automated Vitest unit/integration tests.",
+    tags: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Drizzle ORM", "Vercel", "SSE", "Recharts", "Vitest (71 Tests)", "Render"],
+    description: "Managing personal budgets and splitting expenses across roommates or group trips often results in tangled debts, uneven payments, and error-prone spreadsheet calculations. Ledgerly is a personal finance analytics platform and collaborative ledger featuring an algorithmic financial health scoring engine (0–100 scale) with spending velocity anomaly detection and automated budget limit alerts. It includes an interactive Recharts runway simulator to model discretionary spending cuts and major purchases across comparative 6-month cash-flow curves, plus multi-party debt simplification using a Greedy Two-Pointer algorithm across 4 split models (Equal, Percentage, Exact, Occupancy Days) with budget and settlement notifications and PDF settlement exports. Implemented JWT authentication with HttpOnly cookies, bcrypt hashing, and login rate limiting alongside end-to-end TypeScript / Drizzle ORM type safety and 71 automated Vitest unit/integration tests.",
     executiveHighlights: [
       {
         icon: "🧠",
@@ -367,13 +367,13 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       },
       {
         icon: "🔔",
-        title: "Real-Time Notification Bell",
-        desc: "Reactive global notification center in header pushing live anomaly flags, budget breach warnings, and debt settlement alerts via SSE."
+        title: "Notification Bell",
+        desc: "Header notification center showing budget warnings, spending pace alerts, and settlement updates worked out from stored records."
       },
       {
         icon: "📜",
-        title: "Live Activity Audit Stream",
-        desc: "Chronological collaborative audit timeline synchronizing group bill additions, split allocations, and verified payment slips in real-time."
+        title: "Group Activity Timeline",
+        desc: "Newest-first timeline of a group's members, bills, and settlements, built from the database."
       },
       {
         icon: "🧮",
@@ -382,8 +382,8 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       },
       {
         icon: "🧪",
-        title: "QA & 68 Automated Vitest Tests",
-        desc: "68 automated unit and integration tests across 11 files covering debt calculation, auth/session controls, health scoring, and PDF exports."
+        title: "QA & 71 Automated Vitest Tests",
+        desc: "71 automated unit and integration tests across 13 files covering debt calculation, auth/session controls, health scoring, and PDF exports."
       }
     ],
     problemStatement: "Managing shared expenses across group trips, room rentals, and recurring household bills frequently results in tangled debt webs, uneven payment distributions, and error-prone manual spreadsheet calculations.",
@@ -391,10 +391,10 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     solutionPoints: [
       { label: "Financial Health Scoring & Anomaly Detection", desc: "0–100 Health Score, spending velocity surge detection (>25%), and automated budget limit alerts." },
       { label: "Interactive 'What-If' Runway Simulator", desc: "Dynamic stress sliders and 6-month comparative Recharts cash-flow curves." },
-      { label: "Real-Time SSE Alerts & Audit Stream", desc: "Live Server-Sent Events notifications for bills, debts, and settlements." },
+      { label: "Notifications & Group Activity", desc: "Budget and settlement notifications, plus a group timeline built from stored records." },
       { label: "Greedy Two-Pointer Debt Simplification", desc: "4 split models (Equal, Percentage, Exact, Occupancy Days) minimizing settlement transfers." },
       { label: "Dynamic In-Memory PDF Settlement Exports", desc: "Direct binary streaming via backend PDFKit." },
-      { label: "68 Automated Vitest Tests", desc: "Unit and integration test suite running on GitHub Actions CI." }
+      { label: "71 Automated Vitest Tests", desc: "Unit and integration test suite running on GitHub Actions CI." }
     ],
     architecture: `+-----------------------------------------------------------------------------------+
 |                        Client (React, TypeScript, Vite)                           |
@@ -414,7 +414,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
                                           v
 +-----------------------------------------------------------------------------------+
 |                     PostgreSQL Database (Hosted on Render)                        |
-|       Users, Expenses, Budgets, Groups, Splits, Settlements, Audit Events         |
+|       Users, Expenses, Budgets, Groups, Splits, Settlements                       |
 +-----------------------------------------------------------------------------------+`,
     modules: [
       {
@@ -428,14 +428,14 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
         highlights: ["Discretionary Cut Sliders", "Capital Outlay Simulation", "Net Runway Delta (+/- Months)", "6-Month Comparative Recharts"]
       },
       {
-        name: "🔔 Real-Time Notification Bell & SSE Stream",
-        desc: "Global reactive notification center in header navigation pushing real-time alerts for spending anomalies, budget overages, debt settlement receipts, and group invites via Server-Sent Events.",
-        highlights: ["Animated Unread Badge", "Categorized Alert Popover", "Server-Sent Events (SSE)", "Mark All as Read"]
+        name: "🔔 Notification Bell",
+        desc: "Header notification center for budget warnings, spending pace alerts, and settlement updates, worked out from stored budgets, expenses, and settlements and refreshed by polling.",
+        highlights: ["Unread Badge", "Budget Thresholds", "Settlement Updates", "Mark All as Read"]
       },
       {
-        name: "📜 Live Activity Audit Stream & Shared Ledger",
-        desc: "Chronological immutable event timeline tracking bill additions, AI split allocations, payment proof slips, and verified settlements in real-time.",
-        highlights: ["Immutable Event Log", "Live Sync Active (SSE)", "Payment Proof Attachments", "Collaborative Audit Trail"]
+        name: "📜 Group Activity & Shared Ledger",
+        desc: "Newest-first timeline of members, bills, and settlements built from the database. Refreshes through Server-Sent Events on a Node server and by polling on Vercel.",
+        highlights: ["Built From Stored Records", "SSE or Polling Refresh", "Payment Evidence Links", "Settlement Status"]
       },
       {
         name: "🧮 4 Group Bill Allocation Models & Debt Matrix",
@@ -482,7 +482,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
           title: "👥 Debt Settlement & Group Balance Matrix",
           icon: "fa-users-viewfinder",
           bullets: [
-            "Visual breakdown of net transfers, pairwise settlements, and chronological audit nodes."
+            "Visual breakdown of net transfers, pairwise settlements, and a group activity timeline."
           ]
         }
       ]
@@ -514,8 +514,8 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     },
     qaHighlights: [
       {
-        title: "🧪 68 Automated Unit & Integration Tests",
-        desc: "Vitest test suite across 11 files covering AI health scoring, What-If simulation, anomaly detection, auth state, and PDF generation.",
+        title: "🧪 71 Automated Unit & Integration Tests",
+        desc: "Vitest test suite across 13 files covering health scoring, What-If simulation, anomaly detection, auth state, and PDF generation.",
         icon: "fa-vial-circle-check"
       },
       {
@@ -524,8 +524,8 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
         icon: "fa-code-branch"
       },
       {
-        title: "📡 Real-Time SSE Event Testing",
-        desc: "End-to-end verification of Server-Sent Events event broadcasting for group activities, settlements, and notifications.",
+        title: "📡 Notification & Timeline Testing",
+        desc: "Tests confirm that notifications and the group timeline come only from the signed-in user's stored records.",
         icon: "fa-network-wired"
       },
       {
@@ -538,22 +538,22 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       {
         layer: "🎨 Frontend",
         technologies: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "Recharts", "Lucide Icons", "Shadcn UI"],
-        role: "High-performance reactive user interface with What-If simulator sliders, circular health gauges, notification popovers, and audit streams."
+        role: "High-performance reactive user interface with What-If simulator sliders, circular health gauges, notification popovers, and group timelines."
       },
       {
         layer: "⚙️ Backend",
         technologies: ["Node.js", "Express.js", "tRPC 11", "Server-Sent Events (SSE)", "PDFKit", "Bcryptjs"],
-        role: "End-to-end type-safe API routing, autonomous financial intelligence engine, real-time SSE event dispatcher, and streaming PDF report engine."
+        role: "End-to-end type-safe API routing, rule-based financial health engine, SSE event dispatcher, and streaming PDF report engine."
       },
       {
         layer: "🗄️ Database",
         technologies: ["PostgreSQL (Supabase Cloud)", "Drizzle ORM", "Drizzle-Kit Migrations"],
-        role: "Normalized relational schemas with ACID compliance, decimal currency precision, audit trail logging, and strict data isolation."
+        role: "Normalized relational schemas with ACID compliance, integer-cent currency amounts, and strict data isolation."
       },
       {
         layer: "🚀 Testing & DevOps",
-        technologies: ["Vitest (68 Tests)", "GitHub Actions CI/CD", "Git", "Render Cloud"],
-        role: "68 automated unit/integration tests across 11 test files, CI/CD pipeline type-checking, and 24/7 containerized cloud deployment."
+        technologies: ["Vitest (71 Tests)", "GitHub Actions CI/CD", "Git", "Render Cloud"],
+        role: "71 automated unit/integration tests across 13 test files, CI/CD pipeline type-checking, and 24/7 containerized cloud deployment."
       }
     ],
     databaseSchema: {

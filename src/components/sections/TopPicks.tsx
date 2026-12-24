@@ -14,7 +14,7 @@ const PICKS: Pick[] = [
   { kicker: 'Live demo', title: 'SwiftDrop', sub: 'Spring Boot, RabbitMQ and PostGIS, with JUnit and Vitest tests', project: 'swiftdrop' },
   { kicker: 'Microservices', title: 'CareerFlow', sub: 'Spring Boot gateway, FastAPI worker and Gemini mock interviews', project: 'careerflow' },
   { kicker: 'AI + PHP', title: 'Pulse AI Blog Engine', sub: 'Gemini API, Docker and GitHub Actions CI', project: 'pulse-ai' },
-  { kicker: '68 tests', title: 'Ledgerly', sub: 'Finance analytics with OpenAI insights and Vitest', project: 'ledgerly' },
+  { kicker: '71 tests', title: 'Ledgerly', sub: 'Finance analytics with OpenAI insights and Vitest', project: 'ledgerly' },
   { kicker: 'Test automation', title: 'AutomationExercise QA', sub: 'Playwright with the Page Object Model, run in CI', project: 'automation-qa' },
   { kicker: 'Academics', title: 'University of Moratuwa', sub: 'B.Sc. (Hons) IT & Management, CGPA 3.23', section: 'education' },
   { kicker: 'Credentials', title: `${certCount} certificates`, sub: 'Testing, cloud and AI courses', section: 'certifications' },

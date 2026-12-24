@@ -20,7 +20,7 @@
 | :--- | :--- | :--- | :--- |
 | **CareerFlow** | Full-Stack & AI Systems (Individual) | Java 21, Spring Boot 3, Python 3.12, FastAPI, Next.js 14, Docker, JUnit 5, Playwright | [Live Demo](https://careerflow-pink.vercel.app) • [GitHub](https://github.com/SithumManusha/careerflow) |
 | **Ryzera POS** | Lead Backend & Offline Sync Architect (Group) | Next.js 16, NestJS, TypeScript, PostgreSQL (Supabase), Prisma, IndexedDB, Socket.io | [GitHub](https://github.com/SithumManusha/Ryzera-POS) |
-| **Ledgerly** | Full-Stack Software & AI Engineer (Individual) | React 19, TypeScript, tRPC 11, Node.js, Express, PostgreSQL, Recharts, Vitest (68 Tests) | [Live Demo](https://ledgerly-nine-rust.vercel.app) • [GitHub](https://github.com/SithumManusha/Ledgerly) |
+| **Ledgerly** | Full-Stack Software & AI Engineer (Individual) | React 19, TypeScript, tRPC 11, Node.js, Express, PostgreSQL, Recharts, Vitest (71 Tests) | [Live Demo](https://ledgerly-nine-rust.vercel.app) • [GitHub](https://github.com/SithumManusha/Ledgerly) |
 | **Robotic Sorting System** | Lead Firmware & Mechatronics Architect (Group) | Embedded C++, Arduino Mega & Uno, Dual-MCU UART Serial, RFID, Stepper Motors | [GitHub](https://github.com/SithumManusha/robotic-sorting-system) |
 
 ---
@@ -31,7 +31,7 @@
 - **Frontend:** React 19, Next.js 14/16, Tailwind CSS, Framer Motion
 - **Backend & APIs:** Spring Boot 3, FastAPI, Node.js, Express, NestJS, RESTful APIs
 - **Databases & ORM:** PostgreSQL, MySQL, Redis, Prisma ORM, Drizzle ORM
-- **Testing & Quality:** Vitest (68 Tests), Playwright (E2E), JUnit 5, Pytest, Postman (RBAC Audits)
+- **Testing & Quality:** Vitest (71 Tests), Playwright (E2E), JUnit 5, Pytest, Postman (RBAC Audits)
 - **DevOps & Infrastructure:** Docker, Docker Compose, GitHub Actions (CI/CD), Vercel, Render
 
 ---

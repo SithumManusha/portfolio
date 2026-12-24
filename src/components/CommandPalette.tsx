@@ -130,7 +130,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
     {
       id: 'proj-ledgerly',
       title: 'Ledgerly — Personal Finance Analytics & Collaborative Ledger',
-      subtitle: 'Greedy Two-Pointer, Recharts, Drizzle ORM, OpenAI API, SSE, 68 Vitest tests',
+      subtitle: 'Greedy Two-Pointer, Recharts, Drizzle ORM, OpenAI API, SSE, 71 Vitest tests',
       category: 'Projects',
       icon: 'fa-solid fa-wallet',
       badge: 'Individual',

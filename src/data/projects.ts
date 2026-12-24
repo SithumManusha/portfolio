@@ -129,17 +129,17 @@ export const projectsData: ProjectItem[] = [
       label: 'Individual Project',
       role: 'Full-Stack Software Engineer'
     },
-    desc: 'A personal finance analytics platform and collaborative ledger featuring a 0–100 financial health scoring engine with spending velocity anomaly detection and LLM-assisted insights and statement parsing (OpenAI API), an interactive Recharts 6-month runway simulator, Greedy Two-Pointer debt simplification across 4 split models (Equal, Percentage, Exact, Occupancy Days) with real-time SSE alerts and PDF settlement exports, JWT authentication (HttpOnly cookies & bcrypt hashing), and 68 automated Vitest tests.',
+    desc: 'A personal finance analytics platform and collaborative ledger featuring a 0–100 financial health scoring engine with spending velocity anomaly detection and LLM-assisted insights and statement parsing (OpenAI API), an interactive Recharts 6-month runway simulator, Greedy Two-Pointer debt simplification across 4 split models (Equal, Percentage, Exact, Occupancy Days) with budget and settlement notifications and PDF settlement exports, JWT authentication (HttpOnly cookies & bcrypt hashing), and 71 automated Vitest tests.',
     image: '/ledgerly_showcase.webp?v=3d',
     alt: 'Ledgerly Personal Finance Analytics & Collaborative Ledger Showcase',
-    tags: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Drizzle ORM', 'OpenAI API', 'SSE', 'Recharts', 'Vitest (68 Tests)', 'Render'],
+    tags: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Drizzle ORM', 'OpenAI API', 'SSE', 'Recharts', 'Vitest (71 Tests)', 'Render'],
     liveUrl: 'https://ledgerly-nine-rust.vercel.app',
     githubUrl: 'https://github.com/SithumManusha/Ledgerly',
     detailsId: 'ledgerly',
     featurePills: [
       { icon: 'fa-solid fa-brain', text: 'HEALTH SCORING & OPENAI API' },
       { icon: 'fa-solid fa-sliders', text: 'RECHARTS RUNWAY SIMULATOR' },
-      { icon: 'fa-solid fa-clock-rotate-left', text: 'SSE ALERTS & 68 TESTS' }
+      { icon: 'fa-solid fa-clock-rotate-left', text: 'LIVE GROUP SYNC & 71 TESTS' }
     ]
   },
   {

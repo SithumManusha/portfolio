@@ -186,7 +186,7 @@ export function ProjectModal() {
                         "OpenAI API",
                         "SSE",
                         "Recharts",
-                        "Vitest (68 Tests)",
+                        "Vitest (71 Tests)",
                         "Render"
                       ].map(tech => (
                         <span key={tech} style={{ 
@@ -232,7 +232,7 @@ export function ProjectModal() {
                         It features an <strong style={{ color: theme === 'light' ? 'var(--primary-color)' : '#38bdf8', fontWeight: 700 }}>algorithmic financial health scoring engine (0–100 scale)</strong> with spending velocity anomaly detection and <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>automated budget limit alerts</strong>, paired with an interactive <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Recharts runway simulator</strong> to model discretionary spending cuts and major purchases across comparative 6-month cash-flow curves.
                       </p>
                       <p style={{ margin: 0 }}>
-                        For shared expenses, Ledgerly implements multi-party debt simplification via a <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Greedy Two-Pointer algorithm across 4 split models (Equal, Percentage, Exact, Occupancy Days)</strong> with real-time <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>SSE alerts and PDF settlement exports</strong>, backed by JWT authentication (HttpOnly cookies, bcrypt hashing, and login rate limiting) and <strong style={{ color: theme === 'light' ? 'var(--primary-color)' : '#38bdf8', fontWeight: 700 }}>68 automated unit/integration tests (Vitest)</strong>.
+                        For shared expenses, Ledgerly implements multi-party debt simplification via a <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Greedy Two-Pointer algorithm across 4 split models (Equal, Percentage, Exact, Occupancy Days)</strong> with <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>budget and settlement notifications and PDF settlement exports</strong>, backed by JWT authentication (HttpOnly cookies, bcrypt hashing, and login rate limiting) and <strong style={{ color: theme === 'light' ? 'var(--primary-color)' : '#38bdf8', fontWeight: 700 }}>71 automated unit/integration tests (Vitest)</strong>.
                       </p>
                     </div>
 
@@ -246,10 +246,10 @@ export function ProjectModal() {
                         { icon: "🧠", title: "Financial Health Scoring & Anomaly Detection", desc: "0–100 financial health score with spending velocity anomaly detection and automated budget limit alerts" },
                         { icon: "🎛️", title: "Interactive Recharts Runway Simulator", desc: "Models discretionary spending cuts and major purchases across comparative 6-month cash-flow curves" },
                         { icon: "🧮", title: "Greedy Two-Pointer Debt Simplification", desc: "Minimizes multi-party transfers across 4 split models (Equal, Percentage, Exact, Occupancy Days)" },
-                        { icon: "🔔", title: "Real-Time SSE Alerts & Activity Stream", desc: "Server-Sent Events notifications for spending anomalies, group bills, and debt settlements" },
+                        { icon: "🔔", title: "Notifications & Group Activity", desc: "Budget, spending pace and settlement notifications, plus a group timeline, all built from stored records" },
                         { icon: "📄", title: "PDF Settlement Exports", desc: "Dynamic downloadable settlement statements generated directly from backend ledger data" },
                         { icon: "🔒", title: "JWT Auth & End-to-End Type Safety", desc: "TypeScript + Drizzle ORM persistence with bcrypt password hashing, HttpOnly session cookies, and auth rate limiting" },
-                        { icon: "🧪", title: "68 Automated Vitest Tests", desc: "Unit and integration test suite covering debt simplification, health scoring, session controls, and exports" }
+                        { icon: "🧪", title: "71 Automated Vitest Tests", desc: "Unit and integration test suite covering debt simplification, health scoring, session controls, and exports" }
                       ].map((cap, capIdx) => (
                         <div key={capIdx} style={{ 
                           display: 'flex', 
