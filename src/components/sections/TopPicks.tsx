@@ -18,7 +18,7 @@ const PICKS: Pick[] = [
   { kicker: 'Test automation', title: 'AutomationExercise QA', sub: 'Playwright with the Page Object Model, run in CI', project: 'automation-qa' },
   { kicker: 'Academics', title: 'University of Moratuwa', sub: 'B.Sc. (Hons) IT & Management, CGPA 3.23', section: 'education' },
   { kicker: 'Credentials', title: `${certCount} certificates`, sub: 'Testing, cloud and AI courses', section: 'certifications' },
-  { kicker: 'Available', title: 'From late Jan 2027', sub: '6-month full-time software engineering internship', section: 'contact' }
+  { kicker: 'Open to work', title: 'Looking for an internship', sub: 'Software Engineering or Full Stack Developer Intern', section: 'contact' }
 ];
 
 export function TopPicks() {

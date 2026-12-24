@@ -22,7 +22,7 @@ export function buildKnowledge(): KnowledgeChunk[] {
       id: 'about',
       title: 'About Sithum',
       text: `${profile.name}: ${profile.headline}. Based in ${profile.location}. ${profile.availability}`,
-      keywords: 'about who summary intro start join available availability when internship date january location where based'
+      keywords: 'about who summary intro start join available availability when internship date role looking location where based'
     },
     {
       id: 'education',

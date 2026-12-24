@@ -40,9 +40,9 @@ export function Bento() {
         </motion.button>
 
         <motion.div className="bento-tile bento-stat" {...motionProps(1)}>
-          <span className="bento-kicker">Internship</span>
-          <strong className="bento-big">6 months</strong>
-          <span>Full-time from <b>late&nbsp;Jan&nbsp;2027</b></span>
+          <span className="bento-kicker">Looking for</span>
+          <strong className="bento-big">Internship</strong>
+          <span>Software Engineering or Full Stack</span>
         </motion.div>
 
         <motion.a href="#projects" className="bento-tile bento-stat" {...motionProps(2)}>
@@ -55,7 +55,7 @@ export function Bento() {
           <span className="bento-kicker"><i className="fa-solid fa-wand-magic-sparkles" /> Ask my portfolio</span>
           <strong>Have a question? Ask the AI assistant.</strong>
           <span className="bento-chip-row">
-            <span className="bento-chip">When can he start?</span>
+            <span className="bento-chip">What role is he looking for?</span>
             <span className="bento-chip">Spring Boot projects?</span>
           </span>
         </motion.button>
