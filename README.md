@@ -14,25 +14,29 @@
 
 ---
 
-## 🌟 Featured Engineering Projects
+## 🌟 Featured Projects
 
-| Project | Role & Domain | Core Technologies | Live Link / Code |
+Same projects, order and roles as my [CV](https://www.sithummanusha.me/Sithum_Manusha_SE_CV.pdf). My role in each: Full-Stack Developer.
+
+| Project | Type | Core Technologies | Links |
 | :--- | :--- | :--- | :--- |
-| **CareerFlow** | Full-Stack & AI Systems (Individual) | Java 21, Spring Boot 3, Python 3.12, FastAPI, Next.js 14, Docker, JUnit 5, Playwright | [Live Demo](https://careerflow-pink.vercel.app) • [GitHub](https://github.com/SithumManusha/careerflow) |
-| **Ryzera POS** | Lead Backend & Offline Sync Architect (Group) | Next.js 16, NestJS, TypeScript, PostgreSQL (Supabase), Prisma, IndexedDB, Socket.io | [GitHub](https://github.com/SithumManusha/Ryzera-POS) |
-| **Ledgerly** | Full-Stack Software & AI Engineer (Individual) | React 19, TypeScript, tRPC 11, Node.js, Express, PostgreSQL, Recharts, Vitest (71 Tests) | [Live Demo](https://ledgerly-nine-rust.vercel.app) • [GitHub](https://github.com/SithumManusha/Ledgerly) |
-| **Robotic Sorting System** | Lead Firmware & Mechatronics Architect (Group) | Embedded C++, Arduino Mega & Uno, Dual-MCU UART Serial, RFID, Stepper Motors | [GitHub](https://github.com/SithumManusha/robotic-sorting-system) |
+| **Ruwanara Royal Majestry** | Team, 2026 | React, Tailwind CSS, Node.js, Express, Prisma, PostgreSQL (Neon), JWT | [Live Demo](https://ruwanara-royal-majestry-backend-sigma.vercel.app/) • [GitHub](https://github.com/Malze-26/RuwanaraRoyalMajestry) |
+| **SwiftDrop** | Team, 2026 | Java, Spring Boot, Next.js, TypeScript, PostgreSQL (PostGIS), RabbitMQ, Docker, JUnit, Vitest | [Live Demo](https://swiftdrop-zentrix.duckdns.org) • [GitHub](https://github.com/RJSoori/SwiftDrop) |
+| **CareerFlow** | Individual, 2026 | Next.js, Java, Spring Boot, Python, FastAPI, Google Gemini API, PostgreSQL, Docker, GitHub Actions | [Live Demo](https://careerflow-pink.vercel.app) • [GitHub](https://github.com/SithumManusha/careerflow) |
+| **Ledgerly** | Individual, 2026 | React, TypeScript, Node.js, Express, tRPC, PostgreSQL, Drizzle ORM, Vitest, GitHub Actions, Vercel | [Live Demo](https://ledgerly-nine-rust.vercel.app) • [GitHub](https://github.com/SithumManusha/Ledgerly) |
+| **Super POS** | Team, 2025 – 2026 | Next.js, React, TypeScript, NestJS, PostgreSQL, Prisma, Socket.io, IndexedDB, Jira | [Live Demo](https://pos-system-pos-web-app.vercel.app) • [GitHub](https://github.com/Ryzera/Ryzera-POS) |
+
+The site also shows Pulse AI Blog Engine, AutomationExercise QA Framework and a Robotic Sorting System.
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+## 🛠️ Technical Skills
 
-- **Languages:** Java 21, Python 3.12, TypeScript, JavaScript, C, SQL
-- **Frontend:** React 19, Next.js 14/16, Tailwind CSS, Framer Motion
-- **Backend & APIs:** Spring Boot 3, FastAPI, Node.js, Express, NestJS, RESTful APIs
-- **Databases & ORM:** PostgreSQL, MySQL, Redis, Prisma ORM, Drizzle ORM
-- **Testing & Quality:** Vitest (71 Tests), Playwright (E2E), JUnit 5, Pytest, Postman (RBAC Audits)
-- **DevOps & Infrastructure:** Docker, Docker Compose, GitHub Actions (CI/CD), Vercel, Render
+- **Languages:** Java, TypeScript, JavaScript, Python, PHP, SQL
+- **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, Express, NestJS, Spring Boot, FastAPI, REST APIs, JWT, Socket.io, RabbitMQ
+- **Databases:** PostgreSQL, MySQL, SQLite, Prisma
+- **Tools and Testing:** Git, GitHub Actions (CI/CD), Docker, JUnit, Vitest, Pytest, Playwright, Postman, Jira, Google Gemini API
 
 ---
 

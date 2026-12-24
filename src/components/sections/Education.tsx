@@ -72,13 +72,13 @@ export function Education() {
               </div>
               <div className="edu-head-copy">
                 <span className="edu-kicker">Secondary &amp; High School Education</span>
-                <h3 className="edu-degree">G.C.E. Advanced Level &amp; Ordinary Level</h3>
+                <h3 className="edu-degree">G.C.E. Advanced Level</h3>
                 <p className="edu-org">St. Joseph's Vaz College, Wennappuwa</p>
               </div>
             </div>
             <div className="edu-meta">
               <span>2009 - 2022</span>
-              <span>A/L (2 A's &amp; 1 B) &bull; O/L (8 A's &amp; 1 B)</span>
+              <span>A/L: 2 A's &amp; 1 B</span>
             </div>
           </div>
         </div>

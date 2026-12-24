@@ -129,7 +129,7 @@ function ProjectCard({ project, featured }: { project: Project; featured: boolea
               <div className="cv-highlights-header">
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                   <i className="fa-solid fa-crown" style={{ color: '#10b981' }}></i>
-                  <span>{project.teamBadge?.type === 'solo' ? 'CORE ARCHITECTURAL HIGHLIGHTS' : 'MY CORE SUBSYSTEM & DIRECT CONTRIBUTIONS'}</span>
+                  <span>MY ROLE</span>
                 </div>
                 {project.teamBadge?.role && <span className="cv-highlights-role-badge">{project.teamBadge.role}</span>}
               </div>

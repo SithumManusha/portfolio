@@ -8,7 +8,7 @@ const EDGE_LABELS: Record<string, string[]> = {
   ryzera: ['REST /sync + Socket.io', 'Prisma ORM', 'Vercel deploy'],
   swiftdrop: ['REST API', 'Outbox → RabbitMQ', ''],
   careerflow: ['REST', 'Async worker calls', ''],
-  ledgerly: ['tRPC 11 + SSE', 'Drizzle ORM', 'CI/CD'],
+  ledgerly: ['tRPC', 'Drizzle ORM', 'CI/CD'],
 };
 
 const stripEmoji = (label: string) => label.replace(/^[^\p{L}\p{N}]+/u, '').trim();

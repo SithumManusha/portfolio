@@ -42,7 +42,7 @@ export function Bento() {
         <motion.div className="bento-tile bento-stat" {...motionProps(1)}>
           <span className="bento-kicker">Internship</span>
           <strong className="bento-big">6 months</strong>
-          <span>Full-time from <b>25&nbsp;Jan&nbsp;2027</b></span>
+          <span>Full-time from <b>late&nbsp;Jan&nbsp;2027</b></span>
         </motion.div>
 
         <motion.a href="#projects" className="bento-tile bento-stat" {...motionProps(2)}>

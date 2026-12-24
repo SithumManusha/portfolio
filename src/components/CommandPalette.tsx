@@ -70,7 +70,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
 
   // Master commands list
   const commands: CommandItem[] = useMemo(() => [
-    // 1. Projects (exact Master CV order)
+    // 1. Projects (same order as the SE CV)
     {
       id: 'proj-ruwanara',
       title: 'Ruwanara Royal Majestry — Hotel & Event Reservation Platform',
@@ -86,23 +86,9 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       }
     },
     {
-      id: 'proj-ryzera',
-      title: 'Super POS — Multi-Branch Offline-First Retail POS',
-      subtitle: 'IndexedDB, LWW Sync, Socket.io telemetry, Next.js, NestJS, Turborepo',
-      category: 'Projects',
-      icon: 'fa-solid fa-cash-register',
-      badge: 'Group Project',
-      keywords: ['pos', 'offline', 'indexeddb', 'nest', 'nextjs', 'socket', 'retail', 'turborepo'],
-      action: () => {
-        onClose();
-        onSelectProject('ryzera');
-        navigateTo('#project-ryzera');
-      }
-    },
-    {
       id: 'proj-swiftdrop',
       title: 'SwiftDrop — Microservices Logistics Platform',
-      subtitle: 'Java 21, Spring Boot 3.5, Spring Data JPA, Next.js 15, PostGIS, RabbitMQ',
+      subtitle: 'Java, Spring Boot, Next.js, TypeScript, PostgreSQL (PostGIS), RabbitMQ',
       category: 'Projects',
       icon: 'fa-solid fa-truck-fast',
       badge: 'Group Project',
@@ -115,7 +101,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
     },
     {
       id: 'proj-careerflow',
-      title: 'CareerFlow — Full-Stack ATS Resume Analyzer & Mock Interview Platform',
+      title: 'CareerFlow — Resume Analyzer & Mock Interview Platform',
       subtitle: 'Scikit-learn TF-IDF, Google Gemini API, Java 21 Spring Boot 3, FastAPI, Docker',
       category: 'Projects',
       icon: 'fa-solid fa-file-invoice',
@@ -129,16 +115,30 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
     },
     {
       id: 'proj-ledgerly',
-      title: 'Ledgerly — Personal Finance Analytics & Collaborative Ledger',
-      subtitle: 'Greedy Two-Pointer, Recharts, Drizzle ORM, OpenAI API, SSE, 71 Vitest tests',
+      title: 'Ledgerly — Personal Finance & Shared Expense Tracker',
+      subtitle: 'React, TypeScript, Express, tRPC, Drizzle ORM, PostgreSQL, 71 Vitest tests',
       category: 'Projects',
       icon: 'fa-solid fa-wallet',
       badge: 'Individual',
-      keywords: ['ledgerly', 'finance', 'recharts', 'debt', 'algorithm', 'vitest', 'drizzle', 'vercel', 'render'],
+      keywords: ['ledgerly', 'finance', 'recharts', 'debt', 'algorithm', 'vitest', 'drizzle', 'vercel', 'trpc'],
       action: () => {
         onClose();
         onSelectProject('ledgerly');
         navigateTo('#project-ledgerly');
+      }
+    },
+    {
+      id: 'proj-ryzera',
+      title: 'Super POS — Multi-Branch Offline-First Retail POS',
+      subtitle: 'Next.js, NestJS, PostgreSQL, Prisma, Socket.io, IndexedDB, Turborepo',
+      category: 'Projects',
+      icon: 'fa-solid fa-cash-register',
+      badge: 'Group Project',
+      keywords: ['pos', 'offline', 'indexeddb', 'nest', 'nextjs', 'socket', 'retail', 'turborepo'],
+      action: () => {
+        onClose();
+        onSelectProject('ryzera');
+        navigateTo('#project-ryzera');
       }
     },
     {

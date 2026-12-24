@@ -18,6 +18,7 @@ export interface ProjectItem {
   featurePills: { icon: string; text: string }[];
 }
 
+// The first five follow the SE CV: same projects, same order (newest first), same claims.
 export const projectsData: ProjectItem[] = [
   {
     id: 'ruwanara',
@@ -25,14 +26,14 @@ export const projectsData: ProjectItem[] = [
     category: 'Hotel & Event Reservation Platform · 2026',
     teamBadge: {
       type: 'duo',
-      label: 'Group Project — Hall Reservations',
-      role: 'Full-Stack Developer, Hall Reservations Module'
+      label: 'Team Project',
+      role: 'Full-Stack Developer'
     },
-    desc: 'A hotel and event reservation platform built as a University of Moratuwa 3rd-year team project with React, Tailwind CSS, Node.js, Express, Prisma and PostgreSQL (Neon). I built the wedding and conference hall module end to end: hall listings with Silver/Gold/Platinum per-plate packages and add-ons, live date availability, a "Book a Hall Visit" flow, and a role-protected staff dashboard that turns visits into reservations without double bookings.',
+    desc: 'A hotel website built by a team where guests book rooms and hall visits online and staff manage the reservations. Built with React, Tailwind CSS, Node.js, Express, Prisma and PostgreSQL (Neon). I developed the wedding and conference hall module, from the hall pages and visit booking to staff-created reservations.',
     myContributions: [
-      'Hall Listings & Packages: Built the wedding and conference hall module end to end, with hall listings, Silver/Gold/Platinum per-plate packages with add-ons, and live date availability.',
-      'Book a Hall Visit Flow: Designed a visit booking flow with auto-confirmed time slots, which staff convert into reservations from a role-protected (JWT) dashboard.',
-      'No Double Bookings: Re-checked availability inside a database transaction and locked the date once the advance payment (PayHere) is made. Worked in a Git feature-branch workflow with pull requests reviewed into a shared dev branch.'
+      'Hall Module: Developed the wedding and conference hall module in React, Express and Prisma for 2 halls, with 3 per-plate package tiers, online visit booking in 8 one-hour slots per day, and staff-created reservations after the visit.',
+      'No Double Bookings: Prevented double bookings by locking the hall row and re-checking time overlaps in one Prisma transaction.',
+      'Automated Tests: Wrote 9 automated tests covering overlap, pricing and input validation.'
     ],
     image: '/ruwanara_showcase.webp?v=2',
     alt: 'Ruwanara Royal Majestry Hotel & Event Reservation Platform — Wedding Hall',
@@ -46,46 +47,19 @@ export const projectsData: ProjectItem[] = [
     ]
   },
   {
-    id: 'ryzera',
-    title: 'Super POS',
-    category: 'Multi-Branch Offline-First Retail POS · 2025 – 2026',
-    teamBadge: {
-      type: 'duo',
-      label: 'Group Project — Offline Sync & Telemetry',
-      role: 'Offline Sync & Telemetry'
-    },
-    desc: 'A multi-branch offline-first retail POS system developed as a University of Moratuwa group project mentored by Ryzera Technologies Pvt Ltd. Engineered as a Turborepo monorepo with an IndexedDB offline transaction queue, Last-Write-Wins (LWW) conflict detection with an interactive three-way resolver, and a real-time Socket.io node fleet monitor with broadcast alerts and audit report exports.',
-    myContributions: [
-      'Offline-First Transaction Queue: Built a client-side IndexedDB buffer allowing branch cashiers to continue sales during network disruptions with automatic reconnection sync to PostgreSQL.',
-      'Background Sync & Three-Way Conflict Resolution: Implemented Last-Write-Wins (LWW) conflict detection and an interactive three-way resolver for cross-branch consistency.',
-      'Real-Time Node Fleet Monitor: Developed Socket.io telemetry for regional status tracking, fleet-wide broadcast alerts, and automated audit report exports.',
-      'Team Workflow: Planned and tracked sprint tasks and bugs with the team in Jira.'
-    ],
-    image: '/ryzera_real_showcase.webp?v=3d',
-    alt: 'Super POS Multi-Branch Offline-First Retail POS Showcase',
-    tags: ['Next.js', 'React', 'TypeScript', 'NestJS', 'Node.js', 'PostgreSQL', 'Prisma ORM', 'Socket.io', 'IndexedDB', 'Tailwind CSS', 'Turborepo', 'Jira'],
-    liveUrl: 'https://pos-system-pos-web-app.vercel.app',
-    githubUrl: 'https://github.com/Ryzera/Ryzera-POS',
-    detailsId: 'ryzera',
-    featurePills: [
-      { icon: 'fa-solid fa-wifi-slash', text: 'OFFLINE INDEXEDDB QUEUE' },
-      { icon: 'fa-solid fa-tower-broadcast', text: 'LWW SYNC & SOCKET.IO' }
-    ]
-  },
-  {
     id: 'swiftdrop',
     title: 'SwiftDrop',
     category: 'Microservices Logistics Platform · 2026',
     teamBadge: {
       type: 'duo',
-      label: 'Group Project — Booking & Spatial Quoting',
-      role: 'Booking & Spatial Quoting (Module 3)'
+      label: 'Team Project — Parcels & Pricing',
+      role: 'Full-Stack Developer'
     },
-    desc: 'A microservices logistics platform built with Java 21, Spring Boot 3.5, Spring Data JPA, Next.js 15, TypeScript, PostgreSQL (PostGIS), and RabbitMQ. Features customer booking and parcel lifecycle state machine transitions with idempotency keys, dynamic volumetric quoting across island-wide delivery zones with PostGIS spatial queries, automated ZXing QR code shipping labels & public tracking, and transactional outbox event publishing backed by 31 backend JUnit tests and 97 frontend Vitest tests.',
+    desc: 'A parcel delivery system built by a team as Spring Boot microservices, where customers book and track parcels, dispatchers assign them and couriers deliver them. Built with Java, Spring Boot, Next.js, TypeScript, PostgreSQL (PostGIS) and RabbitMQ. I worked on the parcels and pricing module.',
     myContributions: [
-      'Customer Booking & Parcel Lifecycle Microservices: Built Java 21 & Spring Boot 3.5 services implementing state machine transitions, status history audit trails, and idempotency key handling.',
-      'Dynamic Volumetric Quoting & QR Tracking: Developed volumetric pricing, automated ZXing QR code shipping labels, and public tracking in Next.js 15 & TypeScript across island-wide delivery zones with PostGIS spatial queries.',
-      'Transactional Outbox & Automated Tests: Integrated asynchronous event publishing via RabbitMQ topic exchanges with transactional outbox guarantees, backed by 31 backend JUnit tests and 97 frontend Vitest tests.'
+      'Parcel Lifecycle: Protected the parcel service against duplicate orders and invalid status changes across 7 parcel states by using idempotency keys and a state machine in Java Spring Boot, and wrote 26 JUnit tests for it.',
+      'Price Quotes: Built a Spring Boot quote engine with 3 pricing strategies (flat, weight-tiered, express).',
+      'Parcel Events: Recorded 3 parcel event types in a transactional outbox for RabbitMQ.'
     ],
     image: '/swiftdrop_3d_showcase.webp?v=real_home_v3',
     alt: 'SwiftDrop Microservices Logistics Platform 3D Interface Showcase',
@@ -94,21 +68,26 @@ export const projectsData: ProjectItem[] = [
     githubUrl: 'https://github.com/RJSoori/SwiftDrop',
     detailsId: 'swiftdrop',
     featurePills: [
-      { icon: 'fa-solid fa-server', text: 'JAVA 21 & SPRING BOOT 3.5' },
-      { icon: 'fa-solid fa-route', text: 'POSTGIS & RABBITMQ OUTBOX' },
-      { icon: 'fa-solid fa-qrcode', text: 'QR LABELS & 128 TESTS' }
+      { icon: 'fa-solid fa-server', text: 'JAVA & SPRING BOOT' },
+      { icon: 'fa-solid fa-route', text: 'STATE MACHINE & QUOTES' },
+      { icon: 'fa-solid fa-vial', text: '26 JUNIT TESTS' }
     ]
   },
   {
     id: 'careerflow',
     title: 'CareerFlow',
-    category: 'Full-Stack ATS Resume Analyzer & Mock Interview Platform · 2026',
+    category: 'Resume Analyzer & Mock Interview Platform · 2026',
     teamBadge: {
       type: 'solo',
       label: 'Individual Project',
-      role: 'Full-Stack Software Engineer'
+      role: 'Full-Stack Developer'
     },
-    desc: 'A full-stack ATS resume analyzer and mock interview platform with a decoupled microservices backend: a Java 21 Spring Boot 3 gateway with token-bucket rate limiting (10 req/min), a Python 3.12 FastAPI worker computing 0–100% job match scores via Scikit-learn TF-IDF & Cosine Similarity, an interactive 5-round technical mock interview simulator using the Google Gemini API against STAR rubrics, multi-stage Docker CI/CD, and 33 automated tests (11 JUnit, 12 Pytest, 10 Playwright).',
+    desc: 'A web app that checks how well a CV matches a job description and helps job seekers practise for interviews. It has a Next.js frontend, a Java Spring Boot backend and a Python FastAPI worker, with PostgreSQL, Docker and GitHub Actions.',
+    myContributions: [
+      'CV Match Scoring: Scores a CV on a 100-point scale by combining keyword coverage (75%) and TF-IDF cosine similarity (25%) in Python FastAPI.',
+      'Mock Interview: A 5-round mock interview that uses the Google Gemini API.',
+      'Backend & Tests: A Dockerised Java Spring Boot backend with login, scan history and a rate limiter of 10 requests per minute, with 33 automated tests across the project (11 JUnit, 12 Pytest, 10 Playwright).'
+    ],
     image: '/careerflow_showcase.webp?v=3d',
     alt: 'CareerFlow Full-Stack ATS Resume Analyzer & Mock Interview Platform',
     tags: ['Java 21', 'Spring Boot 3', 'Python 3.12', 'FastAPI', 'Next.js 14', 'Google Gemini API', 'Scikit-learn', 'PostgreSQL', 'Docker', 'GitHub Actions', 'JUnit 5', 'Pytest'],
@@ -123,23 +102,55 @@ export const projectsData: ProjectItem[] = [
   {
     id: 'ledgerly',
     title: 'Ledgerly',
-    category: 'Personal Finance Analytics & Collaborative Ledger · 2026',
+    category: 'Personal Finance & Shared Expense Tracker · 2026',
     teamBadge: {
       type: 'solo',
       label: 'Individual Project',
-      role: 'Full-Stack Software Engineer'
+      role: 'Full-Stack Developer'
     },
-    desc: 'A personal finance analytics platform and collaborative ledger featuring a 0–100 financial health scoring engine with spending velocity anomaly detection and LLM-assisted insights and statement parsing (OpenAI API), an interactive Recharts 6-month runway simulator, Greedy Two-Pointer debt simplification across 4 split models (Equal, Percentage, Exact, Occupancy Days) with budget and settlement notifications and PDF settlement exports, JWT authentication (HttpOnly cookies & bcrypt hashing), and 71 automated Vitest tests.',
+    desc: 'A web app where users track their spending and budgets, and split shared bills with a group. It also has a what-if simulator that projects cash flow over 6 months, budget and settlement notifications, and PDF settlement reports.',
+    myContributions: [
+      'Group Bill Splitting: 4 split methods (equal, percentage, fixed amount, occupancy days) in React, TypeScript and Express, with a PDF settlement report that lists who should pay whom.',
+      'Financial Health Score: A rule-based 100-point score from budgets, savings and spending stability.',
+      'Security & Tests: Accounts secured by bcrypt password hashing and HTTP-only cookies, and 71 automated Vitest tests run in GitHub Actions.'
+    ],
     image: '/ledgerly_showcase.webp?v=3d',
     alt: 'Ledgerly Personal Finance Analytics & Collaborative Ledger Showcase',
-    tags: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Drizzle ORM', 'OpenAI API', 'SSE', 'Recharts', 'Vitest (71 Tests)', 'Render'],
+    tags: ['React', 'TypeScript', 'Node.js', 'Express', 'tRPC', 'PostgreSQL', 'Drizzle ORM', 'Tailwind CSS', 'Recharts', 'Vitest', 'GitHub Actions', 'Vercel'],
     liveUrl: 'https://ledgerly-nine-rust.vercel.app',
     githubUrl: 'https://github.com/SithumManusha/Ledgerly',
     detailsId: 'ledgerly',
     featurePills: [
-      { icon: 'fa-solid fa-brain', text: 'HEALTH SCORING & OPENAI API' },
-      { icon: 'fa-solid fa-sliders', text: 'RECHARTS RUNWAY SIMULATOR' },
-      { icon: 'fa-solid fa-clock-rotate-left', text: 'LIVE GROUP SYNC & 71 TESTS' }
+      { icon: 'fa-solid fa-users', text: '4 BILL SPLIT METHODS' },
+      { icon: 'fa-solid fa-sliders', text: 'WHAT-IF SIMULATOR' },
+      { icon: 'fa-solid fa-vial', text: '71 VITEST TESTS' }
+    ]
+  },
+  {
+    id: 'ryzera',
+    title: 'Super POS',
+    category: 'Multi-Branch Offline-First Retail POS · 2025 – 2026',
+    teamBadge: {
+      type: 'duo',
+      label: 'Team Project — Offline Sync',
+      role: 'Full-Stack Developer'
+    },
+    desc: 'A multi-branch retail POS system that continues operating during internet outages, built by a team at the University of Moratuwa and mentored by Ryzera Technologies Pvt Ltd. It is a Turborepo monorepo with Next.js, NestJS, PostgreSQL and Prisma. I worked on the offline sync section and real-time notifications.',
+    myContributions: [
+      'Offline Sync: Developed offline record tracking across 3 sync states (pending, synced, failed) by building the sync section frontend in Next.js and React, and a NestJS sync API with email alerts after 3 failed attempts.',
+      'Offline Queue & Conflicts: Contributed to the IndexedDB offline queue and Last-Write-Wins (LWW) conflict resolution.',
+      'Real-Time Notifications: Built a Socket.io gateway for in-app notifications, alongside NestJS endpoints for settings and backups.',
+      'Team Workflow: Planned and tracked sprint tasks and bugs with the team in Jira.'
+    ],
+    image: '/ryzera_real_showcase.webp?v=3d',
+    alt: 'Super POS Multi-Branch Offline-First Retail POS Showcase',
+    tags: ['Next.js', 'React', 'TypeScript', 'NestJS', 'Node.js', 'PostgreSQL', 'Prisma ORM', 'Socket.io', 'IndexedDB', 'Tailwind CSS', 'Turborepo', 'Jira'],
+    liveUrl: 'https://pos-system-pos-web-app.vercel.app',
+    githubUrl: 'https://github.com/Ryzera/Ryzera-POS',
+    detailsId: 'ryzera',
+    featurePills: [
+      { icon: 'fa-solid fa-rotate', text: 'OFFLINE SYNC' },
+      { icon: 'fa-solid fa-tower-broadcast', text: 'NESTJS & SOCKET.IO' }
     ]
   },
   {
@@ -149,7 +160,7 @@ export const projectsData: ProjectItem[] = [
     teamBadge: {
       type: 'solo',
       label: 'Individual Project',
-      role: 'Full-Stack Software Engineer'
+      role: 'Full-Stack Developer'
     },
     desc: 'A PHP 8 MVC content publishing platform integrating the Google Gemini API for one-click summaries, article drafting, and automated taxonomy tagging. Includes an in-browser audio narration player with variable speed controls via the Web Speech API, and is secured against SQL injection and XSS using PDO prepared statements, session-based form protection, HTML sanitization, and automated CodeQL scanning.',
     image: '/pulse_ai_3d_showcase.webp?v=3d',

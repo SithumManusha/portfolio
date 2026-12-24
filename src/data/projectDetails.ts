@@ -82,12 +82,12 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
   ruwanara: {
     title: "Ruwanara Royal Majestry — Hotel & Event Reservation Platform",
     category: "Hotel & Event Reservation Platform",
-    typeLabel: "Group Project (University of Moratuwa) | 2026",
+    typeLabel: "Team Project | 2026",
     statusLabel: "Live on Vercel",
-    role: "Full-Stack Developer, Hall Reservations Module",
+    role: "Full-Stack Developer",
     methodology: "Git feature branches with pull request reviews into a shared dev branch",
     tags: ["React", "Tailwind CSS", "Node.js", "Express", "Prisma ORM", "PostgreSQL (Neon)", "JWT", "PayHere", "Vercel"],
-    description: "Ruwanara Royal Majestry is a hotel and event reservation platform built as a University of Moratuwa 3rd-year team project. I owned the wedding and conference hall module: hall listings with per-plate packages and add-ons, live date availability, a Book a Hall Visit flow, and the staff reservation workflow.",
+    description: "Ruwanara Royal Majestry is a hotel and event reservation platform built as a University of Moratuwa team project. I built the wedding and conference hall module: hall listings with per-plate packages and add-ons, live date availability, a Book a Hall Visit flow, and the staff reservation workflow.",
     problemStatement: "Couples and event organisers need to compare halls and packages, see which dates are free, and visit a hall before booking. Staff need one place to turn those visits into confirmed reservations without two events landing on the same date.",
     solutionOverview: "Built hall listings with Silver/Gold/Platinum per-plate packages and add-ons, live date availability, and a visit booking flow with auto-confirmed time slots. Staff convert visits into reservations from a role-protected dashboard, and availability is re-checked inside a database transaction so the date is locked once the advance payment is made.",
     architecture: `React + Tailwind CSS (Vite)  ->  REST API (Node.js + Express, JWT roles)  ->  Prisma ORM  ->  PostgreSQL (Neon)
@@ -236,12 +236,12 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     category: "Multi-Branch Offline-First Retail POS • Offline Sync & Telemetry",
     typeLabel: "Group Project — Offline Sync & Telemetry (Mentored by Ryzera Technologies) | 2025 – 2026",
     statusLabel: "Live demo (Vercel)",
-    role: "Offline Sync & Telemetry Engineer",
+    role: "Full-Stack Developer",
     methodology: "Turborepo Monorepo & Offline-First Distributed Architecture",
     tags: ["Next.js", "React", "TypeScript", "NestJS", "Node.js", "PostgreSQL", "Prisma ORM", "Socket.io", "IndexedDB", "Tailwind CSS", "Turborepo", "Jira"],
-    description: "Super POS is a multi-branch offline-first retail Point of Sale (POS) system built as a group software project at the University of Moratuwa under the mentorship of Ryzera Technologies Pvt Ltd. Engineered as a Turborepo monorepo, it supports multi-tenant retail operations, RBAC, and offline-first workflows across Authentication, Billing, Inventory, Offline Sync, and Reporting. My core contribution was building the Offline Sync & Telemetry subsystem—featuring a client-side IndexedDB transaction queue (useOfflineSync), automated background synchronization with Last-Write-Wins (LWW) conflict detection and an interactive three-way resolver, and a real-time node fleet monitor with Socket.io telemetry, fleet-wide broadcast alerts, and automated audit report exports.",
+    description: "Super POS is a multi-branch offline-first retail Point of Sale (POS) system built as a group software project at the University of Moratuwa under the mentorship of Ryzera Technologies Pvt Ltd. Engineered as a Turborepo monorepo, it supports multi-tenant retail operations, RBAC, and offline-first workflows across Authentication, Billing, Inventory, Offline Sync, and Reporting. I built the sync section frontend, a NestJS sync API with email alerts after 3 failed attempts, and a Socket.io gateway for in-app notifications, and contributed to the IndexedDB offline queue and Last-Write-Wins (LWW) conflict resolution.",
     problemStatement: "Traditional cloud-dependent retail POS systems freeze or reject checkouts when physical store internet disconnects, resulting in lost sales, cashier bottleneck queues, and error-prone manual inventory reconciliations across branches.",
-    solutionOverview: "Engineered an end-to-end offline-first synchronization and conflict resolution suite using browser IndexedDB (RyzeraPOSDB > offlineQueue) to buffer offline sales, stock updates, and price changes locally with auto-reconnection sync. Built background sync and batch retry pipelines (/sync/push, /sync/retry, /sync/batch-retry), Last-Write-Wins (LWW) conflict checks with an interactive 3-way resolver (Trust Local, Trust Cloud, and Smart Merge), Recharts throughput analytics, Socket.io regional node health telemetry, and remote device access revocation with PDF audit exports.",
+    solutionOverview: "The team built an offline-first synchronization and conflict resolution suite using browser IndexedDB (RyzeraPOSDB > offlineQueue) to buffer offline sales, stock updates, and price changes locally with auto-reconnection sync. Built background sync and batch retry pipelines (/sync/push, /sync/retry, /sync/batch-retry), Last-Write-Wins (LWW) conflict checks with an interactive 3-way resolver (Trust Local, Trust Cloud, and Smart Merge), Recharts throughput analytics, Socket.io regional node health telemetry, and remote device access revocation with PDF audit exports.",
     architecture: `+-----------------------------------------------------------------------------------+
 |          Client-Side POS Terminal (Next.js, React, TypeScript, Tailwind CSS)      |
 |     useOfflineSync Hook  <--->  IndexedDB (RyzeraPOSDB > offlineQueue)  <---> UI  |
@@ -263,32 +263,32 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     modules: [
       {
         name: "💾 Client-Side Offline Queue (IndexedDB)",
-        desc: "Built useOfflineSync (RyzeraPOSDB > offlineQueue) to buffer offline sales, stock updates, and price changes locally in the browser with automatic reconnection synchronization.",
+        desc: "useOfflineSync (RyzeraPOSDB > offlineQueue) buffers offline sales, stock updates, and price changes locally in the browser with automatic reconnection synchronization.",
         highlights: ["IndexedDB offlineQueue persistence", "Auto-reconnection background flush", "Zero checkout downtime during outages"]
       },
       {
         name: "🔄 Live Sync Queue & Error Recovery",
-        desc: "Engineered background sync and batch retry pipelines (/sync/push, /sync/retry, /sync/batch-retry) to flush pending payloads and recover failed records into PostgreSQL.",
+        desc: "Background sync and batch retry pipelines (/sync/push, /sync/retry, /sync/batch-retry) to flush pending payloads and recover failed records into PostgreSQL.",
         highlights: ["Batch retry pipelines", "Payload inspection & manual retry", "Idempotent PostgreSQL ingestion"]
       },
       {
         name: "⚖️ Conflict Detection & 3-Way Resolution",
-        desc: "Implemented Last-Write-Wins (LWW) conflict checks and an interactive resolver supporting Trust Local (Branch Wins), Trust Cloud (Server Wins), and Smart Merge.",
+        desc: "Last-Write-Wins (LWW) conflict checks and an interactive resolver supporting Trust Local (Branch Wins), Trust Cloud (Server Wins), and Smart Merge.",
         highlights: ["Last-Write-Wins (LWW) detection", "Trust Local & Trust Cloud modes", "Smart field-level merge"]
       },
       {
         name: "📊 Sync Analytics & Throughput Intelligence",
-        desc: "Built interactive Recharts dashboards tracking P50/P95/P99 sync latency, throughput trends, entity distribution, and multi-branch performance comparisons.",
+        desc: "Interactive Recharts dashboards track P50/P95/P99 sync latency, throughput trends, entity distribution, and multi-branch performance comparisons.",
         highlights: ["P50/P95/P99 latency tracking", "Recharts throughput visualization", "Branch & entity breakdown"]
       },
       {
         name: "📡 Network Topology & Fleet Broadcasts",
-        desc: "Developed a live regional node health monitor with Socket.io WebSocket telemetry and real-time fleet broadcast notifications across all retail branches.",
+        desc: "A live regional node health monitor with Socket.io WebSocket telemetry and real-time fleet broadcast notifications across all retail branches.",
         highlights: ["Socket.io WebSocket telemetry", "Regional node health radar", "Real-time fleet broadcasts"]
       },
       {
         name: "🛡️ Device Control, Sync Policies & Audit Trail",
-        desc: "Built remote device access revocation, entity sync policy rules, runtime settings, and an activity audit log with downloadable PDF health report exports.",
+        desc: "Remote device access revocation, entity sync policy rules, runtime settings, and an activity audit log with downloadable PDF health report exports.",
         highlights: ["Remote device access revocation", "Entity sync policy rules", "Audit log & PDF health reports"]
       }
     ],
@@ -349,10 +349,10 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     title: "Ledgerly — Personal Finance Analytics & Collaborative Ledger",
     category: "Personal finance analytics, runway simulation, and real-time collaborative ledger.",
     typeLabel: "Individual Project | 2026",
-    statusLabel: "Live demo (Vercel & Render)",
-    role: "Full-Stack Software Engineer",
+    statusLabel: "Live demo (Vercel)",
+    role: "Full-Stack Developer",
     methodology: "Agile Scrum & Automated CI/CD Pipeline",
-    tags: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Drizzle ORM", "Vercel", "SSE", "Recharts", "Vitest (71 Tests)", "Render"],
+    tags: ["React", "TypeScript", "Node.js", "Express", "tRPC", "PostgreSQL", "Drizzle ORM", "Tailwind CSS", "Recharts", "Vitest", "GitHub Actions", "Vercel"],
     description: "Managing personal budgets and splitting expenses across roommates or group trips often results in tangled debts, uneven payments, and error-prone spreadsheet calculations. Ledgerly is a personal finance analytics platform and collaborative ledger featuring an algorithmic financial health scoring engine (0–100 scale) with spending velocity anomaly detection and automated budget limit alerts. It includes an interactive Recharts runway simulator to model discretionary spending cuts and major purchases across comparative 6-month cash-flow curves, plus multi-party debt simplification using a Greedy Two-Pointer algorithm across 4 split models (Equal, Percentage, Exact, Occupancy Days) with budget and settlement notifications and PDF settlement exports. Implemented JWT authentication with HttpOnly cookies, bcrypt hashing, and login rate limiting alongside end-to-end TypeScript / Drizzle ORM type safety and 71 automated Vitest unit/integration tests.",
     executiveHighlights: [
       {
@@ -413,7 +413,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
                         Drizzle ORM (Type-Safe Query Layer)
                                           v
 +-----------------------------------------------------------------------------------+
-|                     PostgreSQL Database (Hosted on Render)                        |
+|                     PostgreSQL Database (Hosted on Supabase)                      |
 |       Users, Expenses, Budgets, Groups, Splits, Settlements                       |
 +-----------------------------------------------------------------------------------+`,
     modules: [
@@ -529,8 +529,8 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
         icon: "fa-network-wired"
       },
       {
-        title: "☁️ 24/7 Cloud Hosting on Render",
-        desc: "Containerized production deployment hosted on Render Cloud connected to Supabase PostgreSQL.",
+        title: "☁️ Hosted on Vercel",
+        desc: "Frontend and serverless API run in one Vercel project, connected to Supabase PostgreSQL.",
         icon: "fa-cloud-arrow-up"
       }
     ],
@@ -542,8 +542,8 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       },
       {
         layer: "⚙️ Backend",
-        technologies: ["Node.js", "Express.js", "tRPC 11", "Server-Sent Events (SSE)", "PDFKit", "Bcryptjs"],
-        role: "End-to-end type-safe API routing, rule-based financial health engine, SSE event dispatcher, and streaming PDF report engine."
+        technologies: ["Node.js", "Express.js", "tRPC 11", "PDFKit", "Bcryptjs"],
+        role: "End-to-end type-safe API routing, rule-based financial health scoring, and PDF settlement reports."
       },
       {
         layer: "🗄️ Database",
@@ -552,8 +552,8 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       },
       {
         layer: "🚀 Testing & DevOps",
-        technologies: ["Vitest (71 Tests)", "GitHub Actions CI/CD", "Git", "Render Cloud"],
-        role: "71 automated unit/integration tests across 13 test files, CI/CD pipeline type-checking, and 24/7 containerized cloud deployment."
+        technologies: ["Vitest (71 Tests)", "GitHub Actions CI/CD", "Git", "Vercel"],
+        role: "71 automated unit/integration tests across 13 test files, type-checking in GitHub Actions, and deployment on Vercel."
       }
     ],
     databaseSchema: {
@@ -592,11 +592,11 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
         desc: "Token-bucket rate limiting (10 req/min), multi-stage Docker GitHub Actions CI/CD, and 33 automated tests (11 JUnit 5, 12 Pytest, 10 Playwright)."
       }
     ],
-    role: "Full-Stack Software Engineer",
+    role: "Full-Stack Developer",
     methodology: "Microservices Architecture & Automated CI/CD",
     tags: ["Java 21", "Spring Boot 3", "Python 3.12", "FastAPI", "Next.js 14", "Google Gemini API", "Scikit-learn", "PostgreSQL", "Docker", "GitHub Actions", "JUnit 5", "Pytest"],
     description: "CareerFlow is a full-stack ATS resume analyzer and mock interview platform engineered with a decoupled microservices architecture uniting a Java 21 Spring Boot 3 gateway, a Python 3.12 FastAPI worker, and a Next.js 14 web client. It features a dual-scoring ATS resume audit engine using Scikit-learn TF-IDF vectorization & Cosine Similarity (0–100% job match scores and bullet rewrite suggestions), an interactive 5-round technical mock interview simulator powered by the Google Gemini API evaluating answers against STAR rubrics, token-bucket rate limiting (10 req/min), multi-stage Docker CI/CD via GitHub Actions, and 33 automated tests.",
-    problemStatement: "Over 75% of software engineering applications are rejected by Applicant Tracking Systems (ATS) due to unparsed multi-column layouts, missing job-description keyword density, or weak task-oriented bullet points without quantified impact.",
+    problemStatement: "Job seekers often cannot tell how well their CV matches a job description, or how to practise for the interview that follows.",
     solutionOverview: "Engineered a distributed cloud talent platform providing transparent ATS scoring, instant missing-keyword gap analysis, 1-page A4 Taleo-safe CV building, automated Google XYZ bullet point rewriting, and interactive 5-round technical mock interviews backed by persistent PostgreSQL history and client rate limiting.",
     architecture: `+-----------------------------------------------------------------------------------+
 |               Next.js 14 Web Frontend (React 18, Tailwind CSS, Lucide)            |
@@ -636,13 +636,13 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       {
         name: "Core API Gateway & Security",
         desc: "Java 21 Spring Boot 3 API gateway featuring token-bucket rate limiting (10 req/min/IP), OpenAPI / Swagger 3.0 documentation, and secure candidate session authentication.",
-        highlights: ["Sub-50MB memory footprint", "Token-bucket sliding window", "Full Swagger UI interactive docs"]
+        highlights: ["Token-bucket sliding window", "Full Swagger UI interactive docs"]
       }
     ],
     qaHighlights: [
       {
         title: "33 Automated Tests (11 JUnit, 12 Pytest, 10 Playwright)",
-        desc: "100% passing test suites across JUnit 5 (Spring Boot), Pytest (FastAPI NLP Worker), and Playwright (End-to-End browser flows).",
+        desc: "Test suites across JUnit 5 (Spring Boot), Pytest (FastAPI NLP Worker), and Playwright (End-to-End browser flows).",
         icon: "fa-vial-circle-check"
       },
       {
@@ -696,8 +696,8 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
     title: "Pulse AI Blog Engine — Content Publishing Platform & MVC Architecture",
     category: "Content Publishing Platform & MVC Architecture",
     typeLabel: "Individual Project | 2025 – 2026",
-    statusLabel: "Live demo (Render)",
-    role: "Full-Stack Software Engineer",
+    statusLabel: "Live demo (Azure)",
+    role: "Full-Stack Developer",
     methodology: "Clean MVC Pattern & Automated CodeQL CI/CD",
     tags: ["PHP 8", "MySQL", "SQLite (PDO)", "Google Gemini API", "Docker", "GitHub Actions", "CodeQL", "Tailwind CSS", "Web Speech API"],
     description: "Pulse AI Blog Engine is a PHP 8 MVC content publishing platform integrating the Google Gemini API for one-click summaries, article drafting, and automated taxonomy tagging. It includes an in-browser audio narration player with variable speed controls via the Web Speech API, and is secured against SQL injection and XSS using PDO prepared statements, session-based form protection, HTML sanitization, and automated CodeQL scanning via GitHub Actions.",
@@ -762,7 +762,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
         desc: "Containerized with Docker and protected by automated GitHub Actions CodeQL security scanning.",
         highlights: [
           "CodeQL Static Security Analysis: Automated semantic scanning on every commit and pull request.",
-          "Dockerized Deployment: Portable container deployment live on Render."
+          "Dockerized Deployment: Portable container deployment live on Azure."
         ]
       }
     ],
@@ -785,7 +785,7 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       {
         layer: "Data, Security & DevOps",
         technologies: ["MySQL", "SQLite (PDO)", "Docker", "GitHub Actions", "CodeQL"],
-        role: "PDO prepared statements, containerized Render deployment, and automated CodeQL security scanning."
+        role: "PDO prepared statements, Docker deployment on Azure, and automated CodeQL security scanning."
       }
     ],
     databaseSchema: {
@@ -924,8 +924,8 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
   },
   'swiftdrop': {
     title: "SwiftDrop — Microservices Logistics Platform",
-    category: "Microservices Architecture • Booking & Spatial Quoting",
-    typeLabel: "Group Project — Booking & Spatial Quoting (UoM FIT Group 03 Zentrix) | 2026",
+    category: "Microservices Architecture • Parcels & Pricing",
+    typeLabel: "Team Project — Parcels & Pricing (UoM FIT Group 03 Zentrix) | 2026",
     statusLabel: "Live (team deployment on Google Kubernetes Engine)",
     executiveHighlights: [
       {
@@ -946,15 +946,15 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
       {
         icon: "fa-solid fa-tower-broadcast",
         title: "Transactional Outbox & RabbitMQ Bus",
-        desc: "Asynchronous event publishing via RabbitMQ topic exchanges with transactional outbox guarantees, backed by 31 backend JUnit tests and 97 frontend Vitest tests."
+        desc: "Asynchronous event publishing via RabbitMQ topic exchanges with transactional outbox guarantees, covered by JUnit tests."
       }
     ],
-    role: "Booking & Spatial Quoting (Module 3)",
+    role: "Full-Stack Developer",
     methodology: "Microservices Architecture, Contract-First APIs & Agile Teamwork",
     tags: ["Java 21", "Spring Boot 3.5", "Spring Data JPA", "Next.js 15", "TypeScript", "PostgreSQL (PostGIS)", "RabbitMQ", "Docker Compose", "JUnit 5", "Vitest", "Tailwind CSS"],
-    description: "SwiftDrop is an island-wide parcel delivery and courier logistics management system designed and engineered to replace legacy manual dispatch operations. Built as a collaborative 10-person enterprise microservices platform, the system supports multi-role access (Customers, Approved Merchants, Couriers, and Dispatchers) with real-time tracking, automated assignment, and asynchronous notification workflows.",
+    description: "SwiftDrop is an island-wide parcel delivery and courier logistics management system designed and engineered to replace legacy manual dispatch operations. Built by a university team as a microservices platform, the system supports multi-role access (Customers, Approved Merchants, Couriers, and Dispatchers) with real-time tracking, automated assignment, and asynchronous notification workflows.",
     problemStatement: "Traditional courier operations suffer from manual phone bookings, lack of package visibility, uncoordinated courier dispatches, and loss of revenue due to inaccurate volumetric weight calculations and un-audited parcel status updates.",
-    solutionOverview: "Architected a decoupled microservices platform. Implemented a robust parcel service enforcing legal lifecycle transitions, volumetric pricing with PostGIS spatial geometry, automated ZXing QR shipping labels for mobile tracking, and transactional outbox event publishing to RabbitMQ for asynchronous notifications and webhooks.",
+    solutionOverview: "The team built a decoupled microservices platform. I worked on the parcel service: idempotency keys and a state machine across 7 parcel states, a quote engine with 3 pricing strategies, and 3 parcel event types recorded in a transactional outbox for RabbitMQ. Teammates built the PostGIS zones, QR labels and web tests.",
     architecture: `+-----------------------------------------------------------------------------------+
 |               Next.js 15 Client Applications (Customer / Merchant / Courier / Admin)|
 +-----------------------------------------------------------------------------------+

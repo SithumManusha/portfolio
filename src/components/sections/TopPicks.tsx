@@ -9,12 +9,12 @@ const certCount = allCertifications.length;
 
 /** Ranked highlights. Every line comes from the CV or the project data; keep it true. */
 const PICKS: Pick[] = [
-  { kicker: 'Flagship', title: 'Ruwanara Royal Majestry', sub: 'Hall reservations module, built end to end', project: 'ruwanara' },
-  { kicker: 'Offline-first', title: 'Super POS', sub: 'IndexedDB queue and a three-way conflict resolver', project: 'ryzera' },
-  { kicker: 'Live demo', title: 'SwiftDrop', sub: 'Spring Boot, RabbitMQ and PostGIS, with JUnit and Vitest tests', project: 'swiftdrop' },
-  { kicker: 'Microservices', title: 'CareerFlow', sub: 'Spring Boot gateway, FastAPI worker and Gemini mock interviews', project: 'careerflow' },
+  { kicker: 'Latest', title: 'Ruwanara Royal Majestry', sub: 'Hall module with double-booking prevention', project: 'ruwanara' },
+  { kicker: 'Microservices', title: 'SwiftDrop', sub: 'Spring Boot parcel service and pricing, with 26 JUnit tests', project: 'swiftdrop' },
+  { kicker: '33 tests', title: 'CareerFlow', sub: 'CV match scoring and Gemini mock interviews', project: 'careerflow' },
+  { kicker: '71 tests', title: 'Ledgerly', sub: 'Budgets, bill splitting and a financial health score', project: 'ledgerly' },
+  { kicker: 'Offline-first', title: 'Super POS', sub: 'Sync section, NestJS sync API and Socket.io notifications', project: 'ryzera' },
   { kicker: 'AI + PHP', title: 'Pulse AI Blog Engine', sub: 'Gemini API, Docker and GitHub Actions CI', project: 'pulse-ai' },
-  { kicker: '71 tests', title: 'Ledgerly', sub: 'Finance analytics with OpenAI insights and Vitest', project: 'ledgerly' },
   { kicker: 'Test automation', title: 'AutomationExercise QA', sub: 'Playwright with the Page Object Model, run in CI', project: 'automation-qa' },
   { kicker: 'Academics', title: 'University of Moratuwa', sub: 'B.Sc. (Hons) IT & Management, CGPA 3.23', section: 'education' },
   { kicker: 'Credentials', title: `${certCount} certificates`, sub: 'Testing, cloud and AI courses', section: 'certifications' },

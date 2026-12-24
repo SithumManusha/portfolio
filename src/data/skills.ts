@@ -105,9 +105,9 @@ export const skillsMetrics = [
   },
   {
     icon: 'fa-solid fa-vial-circle-check',
-    num: '232+',
+    num: '139',
     label: 'Automated Tests',
-    sub: '31 JUnit + 97 & 71 Vitest + 33 CI Tests'
+    sub: 'Ledgerly 71, CareerFlow 33, SwiftDrop 26, Ruwanara 9'
   },
   {
     icon: 'fa-solid fa-shield-halved',
@@ -118,7 +118,7 @@ export const skillsMetrics = [
 ];
 
 export const marqueeSkillsRow1 = [
-  { name: 'Java 21', tag: 'Backend Core', color: '#f89820' },
+  { name: 'Java', tag: 'Backend Core', color: '#f89820' },
   { name: 'Spring Boot', tag: 'REST APIs', color: '#6db33f' },
   { name: 'Next.js', tag: 'Full-Stack React', color: '#38bdf8' },
   { name: 'TypeScript', tag: 'Type Safety', color: '#3178c6' },

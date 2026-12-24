@@ -8,7 +8,7 @@ export const profile = {
   education: [
     'B.Sc. (Hons) in Information Technology & Management, University of Moratuwa, 2024 to present (3rd year), CGPA 3.23 / 4.0.',
     'Bachelor of Laws (LL.B.) Honours Degree Programme, Open University of Sri Lanka, 2025 to present.',
-    "G.C.E. A/L (2 A's and 1 B) and O/L (8 A's and 1 B), St. Joseph's Vaz College, Wennappuwa, 2009 to 2022."
+    "G.C.E. Advanced Level (2 A's and 1 B), St. Joseph's Vaz College, Wennappuwa, 2009 to 2022."
   ],
   contact: {
     email: 'appuhamysithum@gmail.com',

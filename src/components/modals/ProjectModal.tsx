@@ -44,7 +44,7 @@ export function ProjectModal() {
                           CareerFlow
                         </h3>
                         <p style={{ margin: 0, fontSize: '0.98rem', color: 'var(--primary-color)', fontWeight: 600, lineHeight: 1.4 }}>
-                          Full-Stack ATS Resume Analyzer &amp; Mock Interview Platform (Individual Project &bull; 2026)
+                          Resume Analyzer &amp; Mock Interview Platform (Individual Project &bull; 2026)
                         </p>
                       </div>
                       <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center' }}>
@@ -161,7 +161,7 @@ export function ProjectModal() {
                           Ledgerly
                         </h3>
                         <p style={{ margin: 0, fontSize: '0.98rem', color: 'var(--primary-color)', fontWeight: 600, lineHeight: 1.4 }}>
-                          Personal Finance Analytics &amp; Collaborative Ledger (Individual Project &bull; 2026)
+                          Personal Finance &amp; Shared Expense Tracker (Individual Project &bull; 2026)
                         </p>
                       </div>
                       <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center' }}>
@@ -183,11 +183,12 @@ export function ProjectModal() {
                         "Express",
                         "PostgreSQL",
                         "Drizzle ORM",
-                        "OpenAI API",
-                        "SSE",
+                        "tRPC",
+                        "Tailwind CSS",
                         "Recharts",
                         "Vitest (71 Tests)",
-                        "Render"
+                        "GitHub Actions",
+                        "Vercel"
                       ].map(tech => (
                         <span key={tech} style={{ 
                           fontSize: '0.8rem', 
@@ -290,7 +291,7 @@ export function ProjectModal() {
                           Ruwanara Royal Majestry
                         </h3>
                         <p style={{ margin: 0, fontSize: '0.98rem', color: 'var(--primary-color)', fontWeight: 600, lineHeight: 1.4 }}>
-                          Hotel &amp; Event Reservation Platform (Group Project &mdash; Hall Reservations &bull; 2026)
+                          Hotel &amp; Event Reservation Platform (Team Project &mdash; Full-Stack Developer &bull; 2026)
                         </p>
                       </div>
                       <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center' }}>
@@ -340,7 +341,7 @@ export function ProjectModal() {
                       boxShadow: '0 4px 12px rgba(0, 0, 0, 0.15)'
                     }}>
                       <p style={{ margin: 0 }}>
-                        <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Ruwanara Royal Majestry</strong> is a hotel and event reservation platform built as a <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>University of Moratuwa</strong> 3rd-year team project. I owned the <strong style={{ color: theme === 'light' ? 'var(--primary-color)' : '#38bdf8', fontWeight: 700 }}>wedding and conference hall module</strong> end to end.
+                        <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Ruwanara Royal Majestry</strong> is a hotel and event reservation platform built as a <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>University of Moratuwa</strong> 3rd-year team project. I built the <strong style={{ color: theme === 'light' ? 'var(--primary-color)' : '#38bdf8', fontWeight: 700 }}>wedding and conference hall module</strong> end to end.
                       </p>
                       <p style={{ margin: 0 }}>
                         The frontend uses <strong style={{ color: theme === 'light' ? 'var(--primary-color)' : '#38bdf8', fontWeight: 700 }}>React and Tailwind CSS</strong>, and the backend is a <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Node.js + Express</strong> REST API with <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>JWT</strong> role-based access, using <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Prisma ORM</strong> on a shared <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>PostgreSQL (Neon)</strong> database, deployed on <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Vercel</strong>.
@@ -358,9 +359,9 @@ export function ProjectModal() {
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
                       {[
                         { icon: "💍", title: "Hall Listings & Packages", desc: "Wedding and conference halls with Silver/Gold/Platinum per-plate packages, add-ons and live date availability" },
-                        { icon: "📅", title: "Book a Hall Visit", desc: "Customers pick an auto-confirmed time slot to see a hall before reserving it" },
+                        { icon: "📅", title: "Book a Hall Visit", desc: "Customers book one of 8 one-hour slots per day to see a hall before reserving it" },
                         { icon: "🧑‍💼", title: "Staff Reservation Dashboard", desc: "Role-protected (JWT) dashboard where staff turn visits into reservations" },
-                        { icon: "🔒", title: "No Double Bookings", desc: "Availability re-checked inside a database transaction; date locked after the PayHere advance payment" },
+                        { icon: "🔒", title: "No Double Bookings", desc: "The hall row is locked and time overlaps are re-checked in one Prisma transaction, with 9 automated tests covering overlap, pricing and input validation" },
                         { icon: "🌿", title: "Team Git Workflow", desc: "Feature branches and reviewed pull requests into a shared dev branch, deployed on Vercel" }
                       ].map((cap, capIdx) => (
                         <div key={capIdx} style={{ 
@@ -459,7 +460,7 @@ export function ProjectModal() {
                         The backend follows a clean <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Model-View-Controller (MVC)</strong> design pattern with dedicated controllers (<code style={{ background: theme === 'light' ? 'rgba(var(--primary-rgb), 0.1)' : 'rgba(255,255,255,0.08)', padding: '2px 6px', borderRadius: '4px', fontSize: '0.84rem', fontFamily: 'monospace', color: theme === 'light' ? '#059669' : '#a7f3d0' }}>PostController, AuthController, AIController</code>) and a database layer supporting <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>MySQL and SQLite via PDO prepared statements</strong>.
                       </p>
                       <p style={{ margin: 0 }}>
-                        For accessible, hands-free reading, it includes an in-browser <strong style={{ color: theme === 'light' ? 'var(--primary-color)' : '#38bdf8', fontWeight: 700 }}>Web Speech API audio narration player</strong> with variable speed controls. All endpoints are secured against SQL injection and XSS using PDO prepared statements, session-based form protection, HTML sanitization, containerized <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Docker</strong> deployment on Render, and automated <strong style={{ color: theme === 'light' ? 'var(--primary-color)' : '#38bdf8', fontWeight: 700 }}>CodeQL scanning</strong> via GitHub Actions.
+                        For accessible, hands-free reading, it includes an in-browser <strong style={{ color: theme === 'light' ? 'var(--primary-color)' : '#38bdf8', fontWeight: 700 }}>Web Speech API audio narration player</strong> with variable speed controls. All endpoints are secured against SQL injection and XSS using PDO prepared statements, session-based form protection, HTML sanitization, containerized <strong style={{ color: theme === 'light' ? '#0f172a' : '#ffffff', fontWeight: 700 }}>Docker</strong> deployment on Azure, and automated <strong style={{ color: theme === 'light' ? 'var(--primary-color)' : '#38bdf8', fontWeight: 700 }}>CodeQL scanning</strong> via GitHub Actions.
                       </p>
                     </div>
 
@@ -473,7 +474,7 @@ export function ProjectModal() {
                         { icon: "🎧", title: "In-Browser Audio Narration Player", desc: "Accessible, hands-free article reading with variable speed controls via the Web Speech API" },
                         { icon: "🏛️", title: "Clean PHP 8 MVC Architecture", desc: "Decoupled controllers, models, and views with MySQL and SQLite (PDO) support" },
                         { icon: "🛡️", title: "SQLi & XSS Defense Controls", desc: "PDO prepared statements, session-based form protection (CSRF), and HTML sanitization" },
-                        { icon: "🐳", title: "Docker & GitHub Actions CodeQL", desc: "Containerized Render deployment backed by automated CodeQL static security scanning" }
+                        { icon: "🐳", title: "Docker & GitHub Actions CodeQL", desc: "Docker container on Azure backed by automated CodeQL static security scanning" }
                       ].map((cap, capIdx) => (
                         <div key={capIdx} style={{ 
                           display: 'flex', 
@@ -680,7 +681,7 @@ export function ProjectModal() {
                           SwiftDrop
                         </h3>
                         <p style={{ margin: 0, fontSize: '0.98rem', color: theme === 'light' ? '#0d9488' : '#2dd4bf', fontWeight: 600, lineHeight: 1.4 }}>
-                          Microservices Logistics Platform (Group Project &mdash; Booking &amp; Spatial Quoting &bull; 2026)
+                          Microservices Logistics Platform (Team Project &mdash; Full-Stack Developer &bull; 2026)
                         </p>
                       </div>
                       <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center' }}>
@@ -704,8 +705,8 @@ export function ProjectModal() {
                         "PostgreSQL (PostGIS)",
                         "RabbitMQ",
                         "Docker Compose",
-                        "JUnit 5 (31 Tests)",
-                        "Vitest (97 Tests)",
+                        "JUnit 5",
+                        "Vitest",
                         "Tailwind CSS"
                       ].map(tech => (
                         <span key={tech} style={{ 
@@ -771,32 +772,28 @@ export function ProjectModal() {
                     }}>
                       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '8px', marginBottom: '14px' }}>
                         <span style={{ fontSize: '0.88rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: theme === 'light' ? '#0f766e' : '#5eead4' }}>
-                          <i className="fa-solid fa-crown" style={{ marginRight: '6px' }}></i> My Core Subsystem &amp; Direct Deliverables (Module 3)
+                          <i className="fa-solid fa-crown" style={{ marginRight: '6px' }}></i> My Contributions (Parcels &amp; Pricing)
                         </span>
                         <span style={{ fontSize: '0.75rem', fontWeight: 700, background: theme === 'light' ? '#ccfbf1' : 'rgba(45, 212, 191, 0.15)', color: theme === 'light' ? '#0f766e' : '#5eead4', padding: '3px 10px', borderRadius: '12px' }}>
-                          Booking &amp; Spatial Quoting (Module 3)
+                          Full-Stack Developer
                         </span>
                       </div>
                       <ul className="duo-scope-list" style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '14px' }}>
                         <li className="duo-scope-item">
                           <i className="fa-solid fa-circle-check" style={{ color: '#10b981', marginTop: '3px' }}></i>
-                          <span><strong style={{ color: 'var(--text-primary)' }}>Customer Parcel Booking &amp; Lifecycle APIs:</strong> Built primary <code>parcel-service</code> REST endpoints (<code>POST /api/v1/parcels</code>, <code>GET /api/v1/parcels/:id</code>) in Java 21 &amp; Spring Boot 3.5 with <code>Idempotency-Key</code> deduplication, status history audit trails, and state machine transitions (<code>CREATED &rarr; PICKED_UP &rarr; IN_TRANSIT &rarr; OUT_FOR_DELIVERY &rarr; DELIVERED / FAILED</code>).</span>
+                          <span><strong style={{ color: 'var(--text-primary)' }}>Parcel Lifecycle:</strong> Protected the parcel service against duplicate orders and invalid status changes across 7 parcel states by using idempotency keys and a state machine in Java Spring Boot.</span>
                         </li>
                         <li className="duo-scope-item">
                           <i className="fa-solid fa-circle-check" style={{ color: '#10b981', marginTop: '3px' }}></i>
-                          <span><strong style={{ color: 'var(--text-primary)' }}>Dynamic Volumetric Quoting Engine (L&times;W&times;H / 5000):</strong> Developed dynamic pricing algorithms integrated with PostGIS spatial point-in-polygon queries across island-wide delivery zones with fallback base rates.</span>
+                          <span><strong style={{ color: 'var(--text-primary)' }}>Price Quotes:</strong> Built a Spring Boot quote engine with 3 pricing strategies (flat, weight-tiered, express).</span>
                         </li>
                         <li className="duo-scope-item">
                           <i className="fa-solid fa-circle-check" style={{ color: '#10b981', marginTop: '3px' }}></i>
-                          <span><strong style={{ color: 'var(--text-primary)' }}>Automated QR Code Shipping Labels (ZXing) &amp; Public Tracking:</strong> Built backend ZXing QR code PDF shipping labels paired with Next.js 15 &amp; TypeScript waybill downloads and public mobile tracking timelines.</span>
+                          <span><strong style={{ color: 'var(--text-primary)' }}>Parcel Events:</strong> Recorded 3 parcel event types in a transactional outbox for RabbitMQ.</span>
                         </li>
                         <li className="duo-scope-item">
                           <i className="fa-solid fa-circle-check" style={{ color: '#10b981', marginTop: '3px' }}></i>
-                          <span><strong style={{ color: 'var(--text-primary)' }}>Transactional Outbox Event Publishing:</strong> Integrated a database transactional outbox table with Spring Data JPA and RabbitMQ <code>parcel.events</code> topic exchanges for reliable asynchronous event publishing.</span>
-                        </li>
-                        <li className="duo-scope-item">
-                          <i className="fa-solid fa-circle-check" style={{ color: '#10b981', marginTop: '3px' }}></i>
-                          <span><strong style={{ color: 'var(--text-primary)' }}>Automated Testing Suite:</strong> Backed by 31 backend JUnit 5 tests in <code>parcel-service</code> and 97 frontend Vitest tests covering booking flows, validation, and tracking.</span>
+                          <span><strong style={{ color: 'var(--text-primary)' }}>Tests:</strong> Wrote 26 JUnit tests for the parcel service.</span>
                         </li>
                       </ul>
                     </div>
@@ -812,7 +809,7 @@ export function ProjectModal() {
                         { icon: "📨", title: "Transactional Outbox & RabbitMQ", desc: "Commits outbox event rows within the same database transaction as parcel updates for reliable RabbitMQ topic exchange publishing" },
                         { icon: "🛡️", title: "Idempotent API Operations", desc: "Client-supplied Idempotency-Key headers prevent duplicate parcel creation on retried requests" },
                         { icon: "📱", title: "Automated QR Code Labels (ZXing)", desc: "Backend ZXing QR shipping labels linking parcel waybills directly to public Next.js tracking timelines" },
-                        { icon: "🧪", title: "Automated Test Coverage", desc: "31 backend JUnit 5 tests + 97 frontend Vitest tests verifying booking, quoting, state transitions, and tracking" }
+                        { icon: "🧪", title: "Automated Test Coverage", desc: "JUnit tests in the parcel service and Vitest tests in the web app, written across the team" }
                       ].map((cap, capIdx) => (
                         <div key={capIdx} style={{ 
                           display: 'flex', 
@@ -1002,7 +999,7 @@ export function ProjectModal() {
                           Super POS
                         </h3>
                         <p style={{ margin: 0, fontSize: '0.98rem', color: theme === 'light' ? '#0284c7' : '#38bdf8', fontWeight: 600, lineHeight: 1.4 }}>
-                          Multi-Branch Offline-First Retail POS (Group Project &mdash; Offline Sync &amp; Telemetry &bull; 2025 – 2026)
+                          Multi-Branch Offline-First Retail POS (Team Project &mdash; Full-Stack Developer &bull; 2025 – 2026)
                         </p>
                       </div>
                       <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center' }}>
@@ -1115,7 +1112,7 @@ export function ProjectModal() {
                           }}>
                             <span style={{ flexShrink: 0 }}>⚡</span>
                             <span>
-                              <strong style={{ color: theme === 'light' ? '#047857' : '#34d399' }}>Sync Module:</strong> Offline-first synchronization engine using IndexedDB &amp; PWA Service Workers (&lt;50ms billing during outages), 3-way conflict resolution engine (Last-Write-Wins &amp; Additive Stock Merging), real-time Socket.io terminal telemetry, and zero-trust remote kill-switch device management.
+                              <strong style={{ color: theme === 'light' ? '#047857' : '#34d399' }}>Sync Module:</strong> Offline queue in IndexedDB, Last-Write-Wins conflict resolution, retry of failed records, and real-time updates over Socket.io.
                               <span style={{ 
                                 display: 'inline-block',
                                 marginLeft: '8px',
@@ -1128,7 +1125,7 @@ export function ProjectModal() {
                                 textTransform: 'uppercase',
                                 letterSpacing: '0.04em'
                               }}>
-                                ★ My Module &amp; Core Architectural Contribution
+                                ★ The module I worked on
                               </span>
                             </span>
                           </div>
@@ -1166,41 +1163,29 @@ export function ProjectModal() {
                           textTransform: 'uppercase'
                         }}>
                           <i className="fa-solid fa-crown"></i>
-                          <span>My Core Subsystem &amp; Direct Deliverables (Sync Module)</span>
+                          <span>My Contributions (Offline Sync)</span>
                         </div>
                         <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#10b981', background: 'rgba(16, 185, 129, 0.12)', padding: '3px 10px', borderRadius: '6px', border: '1px solid rgba(16, 185, 129, 0.3)' }}>
-                          Offline Sync &amp; Telemetry
+                          Full-Stack Developer
                         </span>
                       </div>
 
                       <ul className="duo-scope-list" style={{ gap: '12px' }}>
                         <li className="duo-scope-item">
                           <i className="fa-solid fa-circle-check" style={{ color: '#10b981', marginTop: '3px' }}></i>
-                          <span><strong style={{ color: 'var(--text-primary)' }}>Offline-First Synchronization Engine:</strong> Architected browser <strong>IndexedDB local caching</strong> (<code>offlineQueue</code>) and PWA Service Worker background sync worker, delivering sub-50ms cashier billing during network outages with automated idempotent batch reconciliation to <strong>PostgreSQL</strong> upon reconnection.</span>
+                          <span><strong style={{ color: 'var(--text-primary)' }}>Offline Sync:</strong> Developed offline record tracking across 3 sync states (pending, synced, failed) by building the sync section frontend in Next.js and React, and a NestJS sync API with email alerts after 3 failed attempts.</span>
                         </li>
                         <li className="duo-scope-item">
                           <i className="fa-solid fa-circle-check" style={{ color: '#10b981', marginTop: '3px' }}></i>
-                          <span><strong style={{ color: 'var(--text-primary)' }}>3-Way Deterministic Conflict Engine:</strong> Engineered mathematical collision resolution across 3 domain policies: <strong>Trust Local (Branch Wins)</strong> for clearance sales, <strong>Trust Master (Cloud Authority)</strong> for corporate catalog updates, and <strong>Smart Field-Level Merging</strong> for concurrent stock counts with visual audit diffs.</span>
+                          <span><strong style={{ color: 'var(--text-primary)' }}>Offline Queue &amp; Conflicts:</strong> Contributed to the IndexedDB offline queue and Last-Write-Wins (LWW) conflict resolution.</span>
                         </li>
                         <li className="duo-scope-item">
                           <i className="fa-solid fa-circle-check" style={{ color: '#10b981', marginTop: '3px' }}></i>
-                          <span><strong style={{ color: 'var(--text-primary)' }}>Real-Time Edge Telemetry &amp; Mesh Radar:</strong> Built 7-node regional mesh visualizer (Colombo HQ, Kandy, Galle, Kurunegala, Negombo, Jaffna, Matara) with sub-20ms WebSocket heartbeat telemetry and live <strong>Socket.io</strong> latency tracking.</span>
+                          <span><strong style={{ color: 'var(--text-primary)' }}>Real-Time Notifications:</strong> Built a Socket.io gateway for in-app notifications, alongside NestJS endpoints for settings and backups.</span>
                         </li>
                         <li className="duo-scope-item">
                           <i className="fa-solid fa-circle-check" style={{ color: '#10b981', marginTop: '3px' }}></i>
-                          <span><strong style={{ color: 'var(--text-primary)' }}>Zero-Trust Terminal Fleet Console &amp; Remote Kill-Switch:</strong> Created real-time terminal fleet management dashboard tracking hardware battery health, Wi-Fi signal strength, and live connection states with 1-click remote security revocation (instant WebSocket termination and cryptographic JWT token invalidation).</span>
-                        </li>
-                        <li className="duo-scope-item">
-                          <i className="fa-solid fa-circle-check" style={{ color: '#10b981', marginTop: '3px' }}></i>
-                          <span><strong style={{ color: 'var(--text-primary)' }}>Centralized Runtime System Configuration:</strong> Engineered dynamic management of 44 system parameters (including Sri Lankan 15% VAT, LKR currency, and sync throttle intervals) applied live without server restarts.</span>
-                        </li>
-                        <li className="duo-scope-item">
-                          <i className="fa-solid fa-circle-check" style={{ color: '#10b981', marginTop: '3px' }}></i>
-                          <span><strong style={{ color: 'var(--text-primary)' }}>Executive Health Watchdog &amp; Compliance Exports:</strong> Implemented real-time 24-hour latency pulse tracking, automated dead-letter error quarantine with exponential backoff recovery, and instant client-side C-level compliance PDF report export via <strong>jsPDF</strong>.</span>
-                        </li>
-                        <li className="duo-scope-item">
-                          <i className="fa-solid fa-circle-check" style={{ color: '#10b981', marginTop: '3px' }}></i>
-                          <span><strong style={{ color: 'var(--text-primary)' }}>Relational Database Architecture:</strong> Designed normalized 3NF PostgreSQL relational schema (8 master tables: branches, registers, cashiers, products, inventory_ledger, sales_orders, sale_items, sync_events) with <strong>Prisma ORM</strong> and ACID transaction integrity.</span>
+                          <span><strong style={{ color: 'var(--text-primary)' }}>Team Workflow:</strong> Planned and tracked sprint tasks and bugs with the team in Jira.</span>
                         </li>
                       </ul>
                     </div>
@@ -1241,16 +1226,14 @@ export function ProjectModal() {
 
                     {/* Subsection 2: Distributed Sync & Edge Telemetry */}
                     <div style={{ fontSize: '0.92rem', fontWeight: 800, color: theme === 'light' ? '#0284c7' : '#38bdf8', marginBottom: '10px', textTransform: 'uppercase', letterSpacing: '0.5px', display: 'flex', alignItems: 'center', gap: '6px' }}>
-                      <i className="fa-solid fa-network-wired"></i> Distributed Synchronization &amp; Edge Telemetry (My Key Contribution):
+                      <i className="fa-solid fa-network-wired"></i> Offline Sync &amp; Real-Time Features (Team):
                     </div>
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
                       {[
-                        { icon: "⚡", title: "Offline-First Non-Blocking Billing", desc: "Continuous cashier sales processing backed by browser IndexedDB local persistence with 100% Zero Data Loss" },
-                        { icon: "🔄", title: "Smart Conflict Resolution Engine", desc: "Algorithmic resolution across domain policies (Additive Stock Merging, HQ Server Wins, and Last-Write-Wins) with an IDE-style visual diff" },
-                        { icon: "📡", title: "Live Edge Telemetry & Remote Kill-Switch", desc: "Real-time hardware fleet observability tracking terminal battery health, Wi-Fi signal strength, and a 1-click remote security revocation" },
-                        { icon: "🚀", title: "Sub-50ms Real-Time Push Broadcasting", desc: "Instant emergency notice dispatch powered by Socket.io WebSockets without page reloads" },
-                        { icon: "⚙️", title: "Centralized Runtime System Configuration", desc: "Dynamic management of 44 system parameters (including Sri Lankan 15% VAT and LKR currency) without server restarts" },
-                        { icon: "🩺", title: "Executive Health Watchdog", desc: "Real-time 24-hour latency pulse tracking, proactive error detection, and instant client-side C-level compliance PDF exports" }
+                        { icon: "⚡", title: "Billing During Outages", desc: "Sales are kept in a browser IndexedDB queue and synced when the connection returns" },
+                        { icon: "🔄", title: "Conflict Resolution", desc: "Last-Write-Wins detection with a resolver for records changed in more than one branch" },
+                        { icon: "📡", title: "Branch Monitoring", desc: "Live branch and device status over Socket.io" },
+                        { icon: "🔔", title: "Notifications & Alerts", desc: "In-app notifications over Socket.io, and email alerts after repeated sync failures" }
                       ].map((item, idx) => (
                         <div key={idx} style={{ 
                           display: 'flex', 
