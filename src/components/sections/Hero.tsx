@@ -28,7 +28,7 @@ export function Hero() {
             3rd-Year BSc (Hons) IT &amp; Management Student | University of Moratuwa
           </h2>
           <p className="hero-description" style={{ marginBottom: '28px', lineHeight: 1.7, maxWidth: '820px', width: '100%' }}>
-            Third-year undergraduate reading for a B.Sc. (Hons) in Information Technology and Management at the University of Moratuwa, with a strong interest in software engineering and full-stack web development. Experienced in designing, building and testing web applications through university team projects and individual work, using <strong style={{ color: 'var(--text-primary)' }}>React, Next.js, TypeScript, Java Spring Boot and Python FastAPI</strong>. Seeking a Software Engineering internship to learn from experienced engineers and contribute to reliable, useful software.
+            Third-year undergraduate reading for a B.Sc. (Hons) in Information Technology and Management at the University of Moratuwa, with a strong interest in software engineering and full-stack web development. Experienced in designing, building and testing web applications through university team projects and individual work. Seeking a Software Engineering internship to apply academic knowledge in a professional environment, learn from experienced engineers and contribute to reliable, useful software.
           </p>
           <div className="hero-actions">
             <a href="#projects" className="btn btn-primary">
