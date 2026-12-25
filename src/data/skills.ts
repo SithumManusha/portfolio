@@ -39,7 +39,7 @@ export const skillsCategories: SkillCategory[] = [
   },
   {
     id: 'backend',
-    title: 'Back-end & Messaging',
+    title: 'Back-end & APIs',
     icon: 'fa-solid fa-server',
     skills: [
       { name: 'Spring Boot', icon: 'fa-solid fa-leaf', color: '#6db33f' },
@@ -48,8 +48,7 @@ export const skillsCategories: SkillCategory[] = [
       { name: 'NestJS', icon: 'fa-solid fa-fire', color: '#e0234e' },
       { name: 'RESTful APIs', icon: 'fa-solid fa-network-wired', color: '#38bdf8' },
       { name: 'JWT', icon: 'fa-solid fa-key', color: '#f59e0b' },
-      { name: 'Socket.io', icon: 'fa-solid fa-plug', color: '#38bdf8' },
-      { name: 'RabbitMQ', icon: 'fa-solid fa-tower-broadcast', color: '#ff6600' }
+      { name: 'Socket.io', icon: 'fa-solid fa-plug', color: '#38bdf8' }
     ]
   },
   {
@@ -83,8 +82,7 @@ export const skillsCategories: SkillCategory[] = [
       { name: 'Docker', icon: 'fa-brands fa-docker', color: '#2496ed' },
       { name: 'Git & GitHub', icon: 'fa-brands fa-git-alt', color: '#f05032' },
       { name: 'GitHub Actions (CI/CD)', icon: 'fa-solid fa-gears', color: '#2088ff' },
-      { name: 'Jira', icon: 'fa-brands fa-jira', color: '#2684ff' },
-      { name: 'Google Gemini API', icon: 'fa-solid fa-wand-magic-sparkles', color: '#60a5fa' }
+      { name: 'Jira', icon: 'fa-brands fa-jira', color: '#2684ff' }
     ]
   }
 ];
@@ -123,7 +121,6 @@ export const marqueeSkillsRow1 = [
   { name: 'Next.js', tag: 'Full-Stack React', color: '#38bdf8' },
   { name: 'TypeScript', tag: 'Type Safety', color: '#3178c6' },
   { name: 'PostgreSQL', tag: 'Relational DB', color: '#336791' },
-  { name: 'RabbitMQ', tag: 'Event Messaging', color: '#ff6600' },
   { name: 'Docker', tag: 'Containerization', color: '#2496ed' },
   { name: 'React', tag: 'Component UI', color: '#61dafb' },
   { name: 'NestJS & Node.js', tag: 'Backend Services', color: '#22c55e' },
@@ -135,7 +132,6 @@ export const marqueeSkillsRow2 = [
   { name: 'JUnit & Pytest', tag: 'Backend Testing', color: '#25a162' },
   { name: 'Vitest & Playwright', tag: 'Frontend & E2E Tests', color: '#facc15' },
   { name: 'Socket.io', tag: 'Real-Time Updates', color: '#6366f1' },
-  { name: 'Google Gemini API', tag: 'AI Features', color: '#60a5fa' },
   { name: 'GitHub Actions', tag: 'CI/CD', color: '#f05032' },
   { name: 'Express & JWT', tag: 'REST & Auth', color: '#22c55e' },
   { name: 'MySQL & SQLite', tag: 'Relational DB', color: '#00758f' },

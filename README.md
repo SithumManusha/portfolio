@@ -34,9 +34,9 @@ The site also shows Pulse AI Blog Engine, AutomationExercise QA Framework and a 
 
 - **Languages:** Java, TypeScript, JavaScript, Python, PHP, SQL
 - **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS
-- **Backend:** Node.js, Express, NestJS, Spring Boot, FastAPI, REST APIs, JWT, Socket.io, RabbitMQ
+- **Backend:** Node.js, Express, NestJS, Spring Boot, FastAPI, REST APIs, JWT, Socket.io
 - **Databases:** PostgreSQL, MySQL, SQLite, Prisma
-- **Tools and Testing:** Git, GitHub Actions (CI/CD), Docker, JUnit, Vitest, Pytest, Playwright, Postman, Jira, Google Gemini API
+- **Tools and Testing:** Git, GitHub Actions (CI/CD), Docker, JUnit, Vitest, Pytest, Playwright, Postman, Jira
 
 ---
 
