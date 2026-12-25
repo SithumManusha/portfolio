@@ -2,7 +2,7 @@
  *  Used by the "Ask my portfolio" assistant and the terminal mode. Keep it true. */
 export const profile = {
   name: 'Sithum Manusha',
-  headline: 'Software Engineering Intern candidate (full-stack: Java Spring Boot, React/Next.js, Python FastAPI)',
+  headline: 'Software Engineering Intern and Full Stack Developer Intern candidate (Java Spring Boot, React/Next.js, Python FastAPI)',
   location: 'Sri Lanka',
   availability: 'Looking for a Software Engineering or Full Stack Developer internship. For start dates, please contact him directly.',
   education: [

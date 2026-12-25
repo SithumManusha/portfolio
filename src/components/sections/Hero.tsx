@@ -20,7 +20,7 @@ export function Hero() {
               <span className="radar-ping-ring"></span>
               <span className="radar-ping-dot"></span>
             </span>
-            Open to Software Engineering internships
+            Open to Software Engineering &amp; Full Stack Developer internships
           </div>
 
           <h1 className="hero-title">Hi, I'm <span className="gradient-text">Sithum Manusha</span></h1>

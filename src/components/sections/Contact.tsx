@@ -95,7 +95,7 @@ export function Contact() {
                 </div>
                 <p style={{ margin: '3px 0 0 0', fontWeight: 600, color: 'var(--text-primary)' }}>Moratuwa, Sri Lanka</p>
                 <p style={{ margin: '2px 0 0 0', fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-                  Open for On-site, Hybrid &amp; Remote Software Engineering Internships
+                  Open for On-site, Hybrid or Remote Software Engineering &amp; Full Stack Developer Internships
                 </p>
               </div>
             </div>
